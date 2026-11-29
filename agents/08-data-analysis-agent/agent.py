@@ -80,6 +80,7 @@ def main():
         df,
         verbose=False,
         allow_dangerous_code=args.allow_dangerous_code,
+        agent_executor_kwargs={"handle_parsing_errors": True},
     )
 
     if args.question:
