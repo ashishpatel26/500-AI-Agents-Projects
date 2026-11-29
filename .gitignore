@@ -1,0 +1,28 @@
+# Secrets — never commit API keys
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / web
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+*.log
+
+# Agent-generated sample outputs
+agents/*/demo.sqlite
+agents/*/sample_data.csv
+agents/*/meeting_notes.md
+agents/*/README_validators.md
+agents/*/documented_validators.py
+agents/*/test_shopping.py
