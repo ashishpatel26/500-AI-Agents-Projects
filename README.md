@@ -90,6 +90,7 @@ Choosing a framework? Here's when to use each:
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|
+| **Sol Next** | Mobile / Productivity | Fast, token-efficient open-source Rust + Kotlin Android AI agent (Android 10–16) with background virtual display, offline voice, BYOK/Ollama, and MCP server | [![GitHub](https://img.shields.io/badge/GitHub-Sol--Next-blue?logo=github)](https://github.com/chongyangzhang92-hub/Sol-Next) |
 | **HIA (Health Insights Agent)** | Healthcare | Analyses medical reports and provides health insights | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/harshhh28/hia) |
 | **AI Health Assistant** | Healthcare | Diagnoses and monitors diseases using patient data | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ahmadvh/AI-Agents-for-Medical-Diagnostics) |
 | **Automated Trading Bot** | Finance | Automates stock trading with real-time market analysis | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/MingyuJ666/Stockagent) |
