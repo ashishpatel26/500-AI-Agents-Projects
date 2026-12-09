@@ -1,0 +1,11 @@
+title: floo-app-builder-agent
+description: Connects to the Floo MCP server to list its tools and create and deploy an internal tool on Floo (hosting, Postgres, auth, cron, storage)
+author: patrick-donohoe
+language: python
+framework: other
+tags: [mcp, deployment, internal-tools, floo, hosting]
+industry: general
+difficulty: beginner
+llm: none
+entrypoint: agent.py
+requirements: requirements.txt
