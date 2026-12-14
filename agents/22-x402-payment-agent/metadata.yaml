@@ -1,0 +1,11 @@
+title: x402-payment-agent
+description: Calls a pay-per-request API and settles the HTTP 402 challenge in USDC — with a mock server that runs the whole flow offline
+author: ProtoJay4789
+language: python
+framework: other
+tags: [x402, payments, usdc, http-402, base, eip-3009]
+industry: finance
+difficulty: intermediate
+llm: none
+entrypoint: agent.py
+requirements: requirements.txt

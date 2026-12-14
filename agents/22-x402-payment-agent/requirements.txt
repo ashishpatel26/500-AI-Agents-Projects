@@ -1,0 +1,3 @@
+requests==2.34.2
+x402==2.30.0
+eth-account==0.14.0
