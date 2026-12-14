@@ -63,8 +63,11 @@ DETAIL  server reports success=true, tx 0xa3fe23f2a36841185c026ba985061a54d4a579
 BODY    {"symbol":"ETH","price":1448.25,"source":"coingecko"}
 ```
 
-That transcript is a **recorded run** stored in `captures/paid-run.txt`; the smoke test compares the block above to
-that file line for line and checks the transaction on Base. It cannot be reproduced without spending money.
+That transcript is a **recorded run** from one real paid call, made 2026-12-11. It is shipped as this README block and
+nothing else — there is no `captures/` file and no test fixture in this folder, because `CONTRIBUTION.md` allows exactly
+five files here. So treat it as a dated record and check the transaction rather than taking the block on faith — the
+`curl` below returns the real receipt. Checked 2026-12-14: `status: 0x1`, block `69031854`, to the USDC contract
+`0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`. It cannot be reproduced without spending money.
 
 ### What `paid` means
 
@@ -105,12 +108,18 @@ curl -X POST https://mainnet.base.org -H 'Content-Type: application/json' \
 
 Exactly five files, as `CONTRIBUTION.md` requires.
 
+**License.** MIT, under the repository root [`LICENSE`](../../LICENSE) — no licence file sits inside the folder because
+the five-file rule leaves no room for one, and nothing here is under a different licence. The pinned dependencies are
+Apache-2.0 (`requests` 2.34.2, `x402` 2.30.0) and MIT (`eth-account` 0.14.0), as published on PyPI.
+
 ## Runtime
 
-Measured 2026-12-11 with sockets disabled, three runs. The smoke test re-measures it on every run:
+Measured on a fresh clone, 2026-12-14, three runs, no network: median **0.62 s**, max 0.63 s (`--demo`, mock server).
 
 | run | median | max |
 |---|---|---|
-| `--demo` (mock, offline) | **0.5 s** | 0.5 s |
+| `--demo` (mock, offline) | **0.62 s** | 0.63 s |
 
-The smoke test re-measures the mock demo on every run and requires it to reproduce the figure above within 40%.
+That is a dated measurement, not a threshold any test enforces: this folder ships no test runner, because the five-file
+rule leaves no room for one. Re-measure it yourself with `time python3 agent.py --demo` — a cold interpreter or a slow
+box will move the number.
