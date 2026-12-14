@@ -90,6 +90,7 @@ curl -X POST https://mainnet.base.org -H 'Content-Type: application/json' \
 | assume every asset has USDC's six decimals | decimals come from the challenge or a recognised asset, else the raw amount is shown and said to be raw |
 | pay a chain or an asset it cannot | `unpayable`, decided before any signing happens |
 | pay an amount that is zero, negative or unreadable | only a positive integer minor-unit amount is payable |
+| pay over plain HTTP, including after a redirect | refused before anything is signed; `X402_ALLOW_HTTP=1` is the explicit opt-out for a local test endpoint |
 
 ## Requirements
 

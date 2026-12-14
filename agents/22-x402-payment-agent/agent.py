@@ -286,6 +286,13 @@ def call(url: str, signer: Any | None = None, transport: Any | None = None) -> d
         probe = requests.get(url, timeout=TIMEOUT, headers={"Accept": "application/json"})
     except Exception as e:                                        # noqa: BLE001
         return {"outcome": "error", "status": 0, "body": "", "detail": f"pre-payment probe failed: {type(e).__name__}: {e}"}
+    # A REDIRECT IS A URL TOO (Sourcery 2026-12-11, re-checked 2026-12-14): the first version checked only the URL it
+    # was handed, so an HTTPS endpoint that answered `302 → http://…` passed the guard and the payment went out in the
+    # clear. Check where the probe actually LANDED, not where it started.
+    if _require_https(probe.url or url):
+        return {"outcome": "error", "status": probe.status_code, "body": _short(probe),
+                "detail": f"probe ended on plain HTTP ({probe.url}) after a redirect — refusing to pay: "
+                          f"the payment would be sent unencrypted"}
     if probe.status_code != 402:
         # A 5xx or 4xx probe is a FAILURE, not "free" (Sourcery 2026-12-11). Only a clean non-402 2xx means the
         # endpoint simply has nothing to charge for.
