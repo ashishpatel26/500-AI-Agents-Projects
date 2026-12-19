@@ -117,6 +117,7 @@ Choosing a framework? Here's when to use each:
 | **Lina Egyptian Medical Chatbot** | Healthcare | Egyptian medical assistant chatbot | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/dina-khalid/Lina-Egyptian-Medical-Chatbot) |
 | **NextRole (AI Career Assistant)** | Human Resources | Tailors a resume to a job description and generates interview prep plus a day-of battlecard via a multi-agent system | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/tam159/next-role) |
 | **PII Sanitization Agent** | Privacy/Compliance | Redacts PII (emails, phones, national IDs, bank accounts, API keys) from text before it reaches an LLM; fail-closed, multilingual, on-chain proof via TrustBoost | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/teodorofodocrispin-cmyk/TrustBoost-PII-Sanitizer) |
+| **Freight AI Governance & Intelligence Agent** | Transportation / Supply Chain | Deterministic 12-factor TMS AI governance scorer and zero-auth Freight MCP toolkit (X12 EDI, EIA diesel FSC, FMCSA USDOT vetting) by [Strong Tower Consulting](https://strongtoweronline.com/ai-consulting) | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/stjmelliott/freight-ai-governance-framework) |
 
 ---
 
