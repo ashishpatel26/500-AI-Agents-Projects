@@ -1,6 +1,7 @@
-// Builds the animated README poster and the per-industry icons.
+// Builds the animated README poster, the industry mind map and the per-industry icons.
 //   node scripts/industry-art.mjs
-// Output: images/ai-agent-use-cases.svg and images/industries/<id>.svg
+// Output: images/ai-agent-use-cases.svg, images/industry-mind-map.svg and
+// images/industries/<id>.svg
 //
 // GitHub shows README SVGs as images: no scripts, no web fonts. So motion is CSS
 // inside each file, and text is drawn as outlines (industry-art-glyphs.json).
@@ -123,11 +124,12 @@ const industries = [
     + [[94, 76, 1.1, 0], [104, 64, 0.8, 1], [90, 56, 0.7, 2]].map(([x, y, s, o]) => A('rise', '', heart(x, y, s), { t: '3s', o: `${-o}s` })).join('')],
 ];
 
-const text = (str, cx, y, size, cls) => {
+// align: 0 starts at x, .5 centres on it, 1 ends at it.
+const text = (str, cx, y, size, cls, align = 0.5) => {
   const k = size / font.unitsPerEm;
   let x = 0;
   const glyphs = [...str].map((c) => { const [w, d] = font.glyphs[c]; const g = d && `<path transform="translate(${x})" d="${d}"/>`; x += w; return g; }).join('');
-  return `<g class="${cls}" transform="translate(${(cx - (x * k) / 2).toFixed(1)} ${y}) scale(${k.toFixed(4)} ${(-k).toFixed(4)})">${glyphs}</g>`;
+  return `<g class="${cls}" transform="translate(${(cx - x * k * align).toFixed(1)} ${y}) scale(${k.toFixed(4)} ${(-k).toFixed(4)})">${glyphs}</g>`;
 };
 const svg = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${title}"><title>${title}</title><style>${CSS}</style>${body}</svg>\n`;
 
@@ -164,4 +166,78 @@ writeFileSync(new URL('images/ai-agent-use-cases.svg', root), svg(W, H, 'Awesome
   + `<path class="s sy a" style="--k:run;--v:-100;--t:14s;--e:linear" stroke-width="6" pathLength="100" stroke-dasharray="1.5 23.5" d="${circuit}"/>`
   + ribbon + cells));
 
-console.log(`Wrote poster and ${industries.length} icons.`);
+const MAP_CSS = `.sb{stroke:#2f7fb8}
+@keyframes send{0%{stroke-dashoffset:16}8%,100%{stroke-dashoffset:-101}}
+@keyframes land{0%,6%,14%,100%{transform:scale(1)}9%{transform:scale(1.16)}}
+.bd{font:17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#17384a}.ex{font-weight:700;fill:#a93020}`.replace(/\n/g, '');
+
+// Mind map: what agents do in each industry, plus one project from the README table.
+const info = {
+  healthcare: ['Medical diagnosis, patient care and health monitoring', 'AI Health Assistant'],
+  finance: ['Trading, fraud detection and automated financial advising', 'Automated Trading Bot'],
+  education: ['Personalized learning experiences and virtual tutors', 'Virtual AI Tutor'],
+  'customer-service': ['Chatbots and virtual assistants that handle customer queries efficiently', '24/7 AI Chatbot'],
+  retail: ['Personalized shopping, inventory management and recommendations', 'Product Recommendation Agent'],
+  transportation: ['Route optimization, autonomous driving and logistics', 'Self-Driving Delivery Agent'],
+  manufacturing: ['Predictive maintenance, quality assurance and robotics', 'Factory Process Monitoring Agent'],
+  'real-estate': ['Property search, pricing analysis and virtual tours', 'Property Pricing Agent'],
+  agriculture: ['Precision farming, crop monitoring and yield prediction', 'Smart Farming Assistant'],
+  energy: ['Grid management, renewable energy optimization and consumption analysis', 'Energy Demand Forecasting Agent'],
+  entertainment: ['Content creation, recommendations and personalized media experiences', 'Content Personalization Agent'],
+  legal: ['Legal research, document review and contract analysis', 'Legal Document Review Assistant'],
+  'human-resources': ['Talent acquisition, employee training and workforce management', 'Recruitment Recommendation Agent'],
+  hospitality: ['Booking management, personalized travel suggestions and customer experience', 'Virtual Travel Assistant'],
+  gaming: ['NPC behavior, game design and real-time player assistance', 'AI Game Companion Agent'],
+  cybersecurity: ['Threat detection, incident response and vulnerability management', 'Real-Time Threat Detection Agent'],
+  'e-commerce': ['Dynamic pricing, product recommendations and customer insights', 'E-commerce Personal Shopper Agent'],
+  'supply-chain': ['Inventory optimization, demand forecasting and route planning', 'Logistics Optimization Agent'],
+  'software-development': ['Coding agent fleets, orchestration and shared agent memory', 'Citadel'],
+  'data-science': ['Data cleaning, feature engineering, modeling and visualization', 'AI Data Science Team'],
+  travel: ['Trip planning, and flight and hotel search and booking', 'Azure AI Travel Agents'],
+  construction: ['Measuring and quantity takeoff from PDF plans', 'OpenTakeoff'],
+  devops: ['Incident investigation and CI/CD reliability', 'OpenSRE'],
+  'social-media': ['Sourcing, curating and scheduling posts with human approval', 'Social Media Agent'],
+};
+const wrap = (str, max) => str.split(' ').reduce((ls, word) => {
+  if (`${ls.at(-1)} ${word}`.length <= max) ls.push(`${ls.pop()} ${word}`); else ls.push(word);
+  return ls;
+}, ['']).map((l) => l.trim()).filter(Boolean);
+
+// Narrowest wrap that needs no extra line, so no word is left on its own.
+const balance = (str, max) => {
+  const n = wrap(str, max).length;
+  while (wrap(str, max - 1).length === n) max -= 1;
+  return wrap(str, max);
+};
+
+// The hub signals one industry at a time, clockwise: down the right side, up the left.
+const MW = 1400, STEP = 116, MH = STEP * 12 + 40, MX = MW / 2, MY = MH / 2, SIDE = industries.length / 2, BEAT = 0.7;
+const cycle = industries.length * BEAT;
+const branches = industries.map(([id, name, draw], i) => {
+  const s = i < SIDE ? 1 : -1;
+  const row = i < SIDE ? i : industries.length - 1 - i;
+  const cy = 20 + STEP * (row + 0.5), ix = MX + s * 238, tx = MX + s * 292;
+  const from = MX + s * (112 - Math.abs(row - (SIDE - 1) / 2) * 16);
+  const d = `M${from} ${MY}C${from} ${cy} ${MX + s * 130} ${cy} ${ix - s * 42} ${cy}`;
+  const v = { t: `${cycle.toFixed(1)}s`, o: `${(i * BEAT - cycle).toFixed(1)}s`, e: 'linear' };
+  const [what, example] = info[id];
+  const lines = balance(what, 42);
+  const top = cy - (lines.length * 21 + 21) / 2 + 2;
+  const anchor = s > 0 ? 'start' : 'end';
+  return {
+    line: S(['sr', 'sy', 'sg', 'sb'][i % 4], 5, d) + `<path class="s sn a" style="--k:send;--t:${v.t};--o:${v.o};--e:linear" stroke-width="7" pathLength="100" stroke-dasharray="15 300" stroke-dashoffset="16" d="${d}"/>`,
+    node: A('land', `${ix} ${cy}`, `<circle cx="${ix}" cy="${cy}" r="46" fill="#7db3be"/><g transform="translate(${ix - 30} ${cy - 31}) scale(.5)">${draw()}</g>`, v)
+      + text(name, tx, top, 25, 'n', s > 0 ? 0 : 1)
+      + lines.map((l, j) => `<text class="bd" x="${tx}" y="${top + 22 + j * 21}" text-anchor="${anchor}">${l}</text>`).join('')
+      + `<text class="bd ex" x="${tx}" y="${top + 23 + lines.length * 21}" text-anchor="${anchor}">Example: ${example}</text>`,
+  };
+});
+const hub = R('n', MX - 128, MY - 122, 256, 244, 26)
+  + S('sw', 5, `M${MX} ${MY - 96}V${MY - 78}`) + A('beat', `${MX} ${MY - 100}`, C('y', MX, MY - 100, 7), { t: '1.4s' })
+  + R('w', MX - 44, MY - 80, 88, 64, 18) + R('r', MX - 54, MY - 60, 10, 24, 4) + R('r', MX + 44, MY - 60, 10, 24, 4)
+  + A('blink', '', C('n', MX - 18, MY - 52, 8) + C('n', MX + 18, MY - 52, 8), { t: '3.5s' }) + S('sn', 4, `M${MX - 14} ${MY - 32}Q${MX} ${MY - 24} ${MX + 14} ${MY - 32}`)
+  + text('Industry', MX, MY + 24, 32, 'w') + text('applications of', MX, MY + 60, 32, 'w') + text('AI agents', MX, MY + 96, 32, 'w');
+writeFileSync(new URL('images/industry-mind-map.svg', root), svg(MW, MH, 'Mind map of AI agent applications in 24 industries, with an example project for each',
+  `<rect width="${MW}" height="${MH}" fill="#fff8ec"/><style>${MAP_CSS}</style>${branches.map((b) => b.line).join('')}${branches.map((b) => b.node).join('')}${hub}`));
+
+console.log(`Wrote poster, mind map and ${industries.length} icons.`);

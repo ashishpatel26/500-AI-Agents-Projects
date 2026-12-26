@@ -126,7 +126,7 @@ Pick an industry to jump to its agents.
   </tr>
 </table>
 
-![Industry Mind Map](images/industry_usecase1.png)
+![Animated mind map: what AI agents do in each of 24 industries, with an example project](images/industry-mind-map.svg)
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|
