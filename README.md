@@ -126,7 +126,9 @@ Pick an industry to jump to its agents.
   </tr>
 </table>
 
-![Animated mind map: what AI agents do in each of 24 industries, with an example project](images/industry-mind-map.svg)
+<p align="center">
+  <img src="images/industry-mind-map.svg" width="100%" alt="Animated mind map: what AI agents do in each of 24 industries, with an example project">
+</p>
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|

@@ -166,10 +166,12 @@ writeFileSync(new URL('images/ai-agent-use-cases.svg', root), svg(W, H, 'Awesome
   + `<path class="s sy a" style="--k:run;--v:-100;--t:14s;--e:linear" stroke-width="6" pathLength="100" stroke-dasharray="1.5 23.5" d="${circuit}"/>`
   + ribbon + cells));
 
-const MAP_CSS = `.sb{stroke:#2f7fb8}
+const MAP_CSS = `
 @keyframes send{0%{stroke-dashoffset:16}8%,100%{stroke-dashoffset:-101}}
-@keyframes land{0%,6%,14%,100%{transform:scale(1)}9%{transform:scale(1.16)}}
-.bd{font:17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#17384a}.ex{font-weight:700;fill:#a93020}`.replace(/\n/g, '');
+@keyframes land{0%,6%,14%,100%{transform:scale(1)}9%{transform:scale(1.12)}}
+@keyframes ping{0%,7%{transform:scale(1);opacity:0}8%{opacity:.9}18%,100%{transform:scale(1.24);opacity:0}}
+.pg{opacity:0}@keyframes halo{0%{transform:scale(1);opacity:.55}100%{transform:scale(1.3);opacity:0}}
+.bd{font:17px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#d5e6ea}.ex{font-weight:700;fill:#f7c548}`.replace(/\n/g, '');
 
 // Mind map: what agents do in each industry, plus one project from the README table.
 const info = {
@@ -216,7 +218,7 @@ const cycle = industries.length * BEAT;
 const branches = industries.map(([id, name, draw], i) => {
   const s = i < SIDE ? 1 : -1;
   const row = i < SIDE ? i : industries.length - 1 - i;
-  const cy = 20 + STEP * (row + 0.5), ix = MX + s * 238, tx = MX + s * 292;
+  const cy = 20 + STEP * (row + 0.5), ix = MX + s * 238, tx = MX + s * 300;
   const from = MX + s * (112 - Math.abs(row - (SIDE - 1) / 2) * 16);
   const d = `M${from} ${MY}C${from} ${cy} ${MX + s * 130} ${cy} ${ix - s * 42} ${cy}`;
   const v = { t: `${cycle.toFixed(1)}s`, o: `${(i * BEAT - cycle).toFixed(1)}s`, e: 'linear' };
@@ -224,20 +226,26 @@ const branches = industries.map(([id, name, draw], i) => {
   const lines = balance(what, 42);
   const top = cy - (lines.length * 21 + 21) / 2 + 2;
   const anchor = s > 0 ? 'start' : 'end';
+  const hue = ['#f0624d', '#f7c548', '#5cc48d', '#5fb3e6'][i % 4];
+  const ring = (fill) => `<circle cx="${ix}" cy="${cy}" r="46" fill="${fill}" stroke="${hue}" stroke-width="5"/>`;
   return {
-    line: S(['sr', 'sy', 'sg', 'sb'][i % 4], 5, d) + `<path class="s sn a" style="--k:send;--t:${v.t};--o:${v.o};--e:linear" stroke-width="7" pathLength="100" stroke-dasharray="15 300" stroke-dashoffset="16" d="${d}"/>`,
-    node: A('land', `${ix} ${cy}`, `<circle cx="${ix}" cy="${cy}" r="46" fill="#7db3be"/><g transform="translate(${ix - 30} ${cy - 31}) scale(.5)">${draw()}</g>`, v)
-      + text(name, tx, top, 25, 'n', s > 0 ? 0 : 1)
+    line: `<path class="s" stroke="${hue}" stroke-width="5" d="${d}"/><path class="s sw a" style="--k:send;--t:${v.t};--o:${v.o};--e:linear" stroke-width="8" pathLength="100" stroke-dasharray="15 300" stroke-dashoffset="16" d="${d}"/>`,
+    node: A('ping', `${ix} ${cy}`, ring('none'), v).replace('class="a"', 'class="a pg"')
+      + A('land', `${ix} ${cy}`, `${ring('#7db3be')}<g transform="translate(${ix - 30} ${cy - 31}) scale(.5)">${draw()}</g>`, v)
+      + text(name, tx, top, 25, 'w', s > 0 ? 0 : 1)
       + lines.map((l, j) => `<text class="bd" x="${tx}" y="${top + 22 + j * 21}" text-anchor="${anchor}">${l}</text>`).join('')
       + `<text class="bd ex" x="${tx}" y="${top + 23 + lines.length * 21}" text-anchor="${anchor}">Example: ${example}</text>`,
   };
 });
-const hub = R('n', MX - 128, MY - 122, 256, 244, 26)
-  + S('sw', 5, `M${MX} ${MY - 96}V${MY - 78}`) + A('beat', `${MX} ${MY - 100}`, C('y', MX, MY - 100, 7), { t: '1.4s' })
-  + R('w', MX - 44, MY - 80, 88, 64, 18) + R('r', MX - 54, MY - 60, 10, 24, 4) + R('r', MX + 44, MY - 60, 10, 24, 4)
-  + A('blink', '', C('n', MX - 18, MY - 52, 8) + C('n', MX + 18, MY - 52, 8), { t: '3.5s' }) + S('sn', 4, `M${MX - 14} ${MY - 32}Q${MX} ${MY - 24} ${MX + 14} ${MY - 32}`)
-  + text('Industry', MX, MY + 24, 32, 'w') + text('applications of', MX, MY + 60, 32, 'w') + text('AI agents', MX, MY + 96, 32, 'w');
+const HUB = 148;
+const hub = [0, 1].map((i) => A('halo', `${MX} ${MY}`, C('r', MX, MY, HUB), { t: '4s', e: 'ease-out', o: `${-i * 2}s` }).replace('class="a"', 'class="a pg"')).join('')
+  + C('w', MX, MY, HUB + 7) + C('r', MX, MY, HUB)
+  + S('sw', 5, `M${MX} ${MY - 106}V${MY - 88}`) + A('beat', `${MX} ${MY - 110}`, C('y', MX, MY - 110, 8), { t: '1.4s' })
+  + R('w', MX - 46, MY - 90, 92, 68, 20) + R('y', MX - 57, MY - 69, 11, 26, 4) + R('y', MX + 46, MY - 69, 11, 26, 4)
+  + A('blink', '', C('n', MX - 19, MY - 60, 8.5) + C('n', MX + 19, MY - 60, 8.5), { t: '3.5s' }) + S('sn', 4, `M${MX - 14} ${MY - 40}Q${MX} ${MY - 31} ${MX + 14} ${MY - 40}`)
+  + text('Industry', MX, MY + 20, 34, 'w') + text('applications of', MX, MY + 57, 34, 'w') + text('AI agents', MX, MY + 94, 34, 'w');
+const orbits = [230, 330, 430, 530, 630].map((q) => `<circle cx="${MX}" cy="${MY}" r="${q}" fill="none" stroke="#21495e" stroke-width="2" stroke-dasharray="2 12" stroke-linecap="round"/>`).join('');
 writeFileSync(new URL('images/industry-mind-map.svg', root), svg(MW, MH, 'Mind map of AI agent applications in 24 industries, with an example project for each',
-  `<rect width="${MW}" height="${MH}" fill="#fff8ec"/><style>${MAP_CSS}</style>${branches.map((b) => b.line).join('')}${branches.map((b) => b.node).join('')}${hub}`));
+  `<rect width="${MW}" height="${MH}" rx="32" fill="#17384a"/><style>${MAP_CSS}</style>${orbits}${branches.map((b) => b.line).join('')}${branches.map((b) => b.node).join('')}${hub}`));
 
 console.log(`Wrote poster, mind map and ${industries.length} icons.`);
