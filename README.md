@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<a href="https://trendshift.io/repositories/14410"><img src="https://trendshift.io/api/badge/trendshift/repositories/14410/daily" width="250" height="55" alt="Trendshift: #1 Repository of the Day"></a>
+
 [![GitHub Stars](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=yellow)](https://github.com/ashishpatel26/500-AI-Agents-Projects/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=blue)](https://github.com/ashishpatel26/500-AI-Agents-Projects/network/members)
 [![Contributors](https://img.shields.io/github/contributors/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=green)](https://github.com/ashishpatel26/500-AI-Agents-Projects/graphs/contributors)
