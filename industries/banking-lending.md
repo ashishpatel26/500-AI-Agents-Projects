@@ -1,5 +1,11 @@
 # Banking & Lending
 
+<p align="center">
+  <img src="../images/industries/banking.svg" width="160" alt="Banking &amp; Lending, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Banks spend most of their operating effort on financial-crime compliance (AML, sanctions, KYC), credit origination and monitoring, payments operations (disputes, trade documents) and recurring regulatory reporting. Manual work concentrates where an analyst must pull evidence from several systems, apply a policy or rulebook, and write a defensible narrative: alert dispositions, file review, memos, discrepancy notices. Every decision needs an audit trail and a named human approver.
 

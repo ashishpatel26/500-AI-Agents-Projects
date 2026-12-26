@@ -1,5 +1,11 @@
 # Media, Entertainment & Gaming
 
+<p align="center">
+  <img src="../images/industries/entertainment.svg" width="160" alt="Media, Entertainment &amp; Gaming, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Studios, labels, platforms, broadcasters and game publishers spend effort on rights and royalty accounting, content-policy enforcement, localization and compliance. Manual work concentrates in matching usage to rights holders across fragmented databases, per-decision reasoning for moderation and takedowns, and reconciling money flows between partners.
 

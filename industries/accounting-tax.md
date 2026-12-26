@@ -1,5 +1,11 @@
 # Accounting & Tax
 
+<p align="center">
+  <img src="../images/industries/accounting.svg" width="160" alt="Accounting &amp; Tax, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Finance, audit and tax teams spend effort on period close, reconciliations, payables control, audit evidence, and multi-jurisdiction tax compliance. Manual work concentrates in matching documents to ledger entries, reading contracts and notices, and compiling evidence for reviewers. Everything is subject to internal controls and auditor or tax-authority scrutiny.
 

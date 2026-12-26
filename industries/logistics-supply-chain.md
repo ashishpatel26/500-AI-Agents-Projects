@@ -1,5 +1,11 @@
 # Logistics & Supply Chain
 
+<p align="center">
+  <img src="../images/industries/supply-chain.svg" width="160" alt="Logistics &amp; Supply Chain, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Logistics spends most of its manual effort on documents that must agree with each other (commercial invoice, packing list, bill of lading, carrier invoice, customs entry) and on rules that change often (tariff actions, sanctions lists, carrier tariffs, FMC and FMCSA rules). Work concentrates in customs brokerage, trade-compliance teams, freight audit and payment, claims desks and carrier-management teams. Most decisions carry a statutory liability (penalties, bond claims, loss of refund rights), so a human sign-off is normal.
 

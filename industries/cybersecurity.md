@@ -1,5 +1,11 @@
 # Cybersecurity
 
+<p align="center">
+  <img src="../images/industries/cybersecurity.svg" width="160" alt="Cybersecurity, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Security operations teams spend effort on alert triage, vulnerability prioritisation, detection upkeep, identity hygiene and regulator/customer-facing evidence. Manual work concentrates where an analyst pivots across five or six consoles per decision and then writes it up. Every case keeps a human approving any containment, patch, filing or access change. Alert content is attacker-controlled, so prompt-injection resistance and least-privilege tool scopes apply to all.
 

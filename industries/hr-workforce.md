@@ -1,5 +1,11 @@
 # HR & Workforce
 
+<p align="center">
+  <img src="../images/industries/human-resources.svg" width="160" alt="HR &amp; Workforce, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 HR and payroll teams spend effort on compliance-driven reconciliation: hiring records, work-authorization paperwork, pay calculations, leave and injury logs, and responses to regulators. Manual work concentrates in cross-checking HRIS, ATS, payroll and timekeeping data, and in documenting decisions for audits. Hiring and employee-decision use cases carry fairness and legal exposure, so every agent here keeps a human decision-maker.
 

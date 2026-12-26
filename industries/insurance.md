@@ -1,5 +1,11 @@
 # Insurance
 
+<p align="center">
+  <img src="../images/industries/insurance.svg" width="160" alt="Insurance, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Property and casualty, life and health insurers spend most operating effort on moving documents and decisions between intake, underwriting, claims and finance. Manual work concentrates in claims handling (first notice, investigation, recovery), commercial underwriting submissions, reinsurance reporting, and regulatory filings. Decisions are regulated by unfair-claims-practices law, so agents should prepare and recommend while licensed adjusters and underwriters decide.
 

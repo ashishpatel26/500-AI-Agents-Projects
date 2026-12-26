@@ -1,5 +1,11 @@
 # Agriculture & Food
 
+<p align="center">
+  <img src="../images/industries/agriculture.svg" width="160" alt="Agriculture &amp; Food, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Growers, insurers, food manufacturers and importers spend effort on traceability, safety plans, labeling, certifications and supply-chain due diligence. Manual work concentrates in reconciling supplier documents, lot codes and field records across ERP, email and paper, then assembling evidence for regulators or certifiers. Errors lead to recalls, denied claims or market-access loss.
 

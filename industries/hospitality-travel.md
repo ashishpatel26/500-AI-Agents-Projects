@@ -1,5 +1,11 @@
 # Hospitality & Travel
 
+<p align="center">
+  <img src="../images/industries/hospitality.svg" width="160" alt="Hospitality &amp; Travel, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Airlines, hotels, tour operators and corporate travel managers spend effort on irregular operations, passenger-rights claims, settlement and reconciliation between carriers, agencies and platforms, and compliance reporting. Manual work concentrates in cross-system case handling (PSS, PMS, GDS, payments) where rules differ by jurisdiction and every payout or rejection must be explainable.
 

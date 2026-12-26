@@ -1,5 +1,11 @@
 # Telecom & Networks
 
+<p align="center">
+  <img src="../images/industries/telecom.svg" width="160" alt="Telecom &amp; Networks, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Telecom operators spend manual effort on network operations (alarm triage, change control, energy), subscriber protection (SIM-swap, fraud, robocalls) and regulatory work (outage reporting, broadband maps, legal demands, pole attachments). Work concentrates in NOCs, fraud and revenue-assurance teams, regulatory and legal departments, and network engineering. Networks are safety-relevant, so almost every automated action needs change control and a human approval gate.
 

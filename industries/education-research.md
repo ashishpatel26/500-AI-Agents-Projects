@@ -1,5 +1,11 @@
 # Education & Research
 
+<p align="center">
+  <img src="../images/industries/education.svg" width="160" alt="Education &amp; Research, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Education institutions and research enterprises spend effort on compliance-bound administration: aid verification, special-education documentation, accreditation, sponsored-research compliance and review logistics. Manual work concentrates in reading student or research records across systems, matching them to federal rules, and producing documentation that auditors, regulators or courts may later examine. Student-facing tutoring and consumer study apps are out of scope.
 

@@ -1,5 +1,11 @@
 # Manufacturing & Industrial
 
+<p align="center">
+  <img src="../images/industries/manufacturing.svg" width="160" alt="Manufacturing &amp; Industrial, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Plants spend effort on uptime, quality records, supplier management, product-compliance paperwork and safety/environmental reporting. Manual work concentrates where one engineer must join evidence from many systems (CMMS, QMS, ERP, PLM, historian) and write a signed record: CAPA files, supplier corrective actions, change-impact reviews, material declarations and regulatory filings. Most of these end in a human signature, which is why agents (retrieve, cross-check, draft, route for approval) fit better than a single model call.
 

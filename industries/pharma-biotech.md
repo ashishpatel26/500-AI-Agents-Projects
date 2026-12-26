@@ -1,5 +1,11 @@
 # Pharma, Biotech & Life Sciences
 
+<p align="center">
+  <img src="../images/industries/pharma.svg" width="160" alt="Pharma, Biotech &amp; Life Sciences, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Drug and device developers spend most non-laboratory effort on documents and compliance: safety case processing, trial operations, regulatory dossiers and quality records. Work concentrates in pharmacovigilance, clinical operations, regulatory affairs and quality assurance, where every step must be traceable and validated. Fixed regulatory clocks (for example expedited safety reports) and very expensive failures (the FY2027 PDUFA application fee with clinical data is $4,600,753, confirmed on RAPS) make errors costly, so agents must keep humans in the approval loop.
 

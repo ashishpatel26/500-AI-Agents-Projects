@@ -1,5 +1,11 @@
 # Healthcare Providers & Payers
 
+<p align="center">
+  <img src="../images/industries/healthcare.svg" width="160" alt="Healthcare Providers &amp; Payers, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Hospitals, physician groups and health plans spend a large share of staff time on administrative work that sits between the clinical record and the payment: prior authorization, coding, claims denials, credentialing, quality reporting and directory upkeep. The work is manual because it needs unstructured clinical text, payer-specific rules and portal or fax submission, and each step has regulatory clocks. Manual effort concentrates in revenue cycle, utilization management and quality/compliance teams. CAQH 2023 Index (opened, PDF): medical-industry administrative spend $82.7B and $16.4B of savings available from full electronic processing [Verified, https://www.caqh.org/hubfs/drupal/2024-01/CAQH_IndexReport_2023_FINAL.pdf].
 

@@ -1,5 +1,11 @@
 # Capital Markets & Asset Management
 
+<p align="center">
+  <img src="../images/industries/finance.svg" width="160" alt="Capital Markets &amp; Asset Management, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Broker-dealers, banks' markets divisions, custodians and asset managers spend effort on post-trade operations (matching, settlement, collateral, corporate actions), fund accounting and NAV control, regulatory reporting and surveillance. Manual work concentrates in exception queues: a trade or position does not agree across two systems or counterparties, and an operations analyst must find out why, contact the counterparty and fix the record before a deadline.
 

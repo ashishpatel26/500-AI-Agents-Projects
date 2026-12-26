@@ -1,5 +1,11 @@
 # Retail & E-commerce
 
+<p align="center">
+  <img src="../images/industries/e-commerce.svg" width="160" alt="Retail &amp; E-commerce, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Retailers and marketplaces spend manual effort on exceptions: returns that may be fraudulent, disputed card payments, supplier deductions, product-safety and chemical rules, seller verification and recalls. Work concentrates in loss prevention, payments/dispute operations, vendor compliance, trust-and-safety and regulatory-affairs teams. Each case needs evidence pulled from several systems (order, carrier, payment, catalog, ERP), and many have regulatory clocks or financial penalties.
 

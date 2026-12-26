@@ -1,5 +1,11 @@
 # Real Estate
 
+<p align="center">
+  <img src="../images/industries/real-estate.svg" width="160" alt="Real Estate, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Real estate work is document-heavy and transaction-driven: leases, title chains, loan files, appraisals, plan sets and draw packages are read, cross-checked and re-keyed by people before money moves or a filing is accepted. Manual effort concentrates at the handoffs between systems (lease admin to ERP, title plant to underwriter, LOS to investor, plan portal to code library). Errors are costly because they become financial-reporting misstatements, defective loans, fair-housing liability, or stolen closing funds.
 

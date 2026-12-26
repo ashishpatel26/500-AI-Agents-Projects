@@ -1,5 +1,11 @@
 # Energy & Utilities
 
+<p align="center">
+  <img src="../images/industries/energy.svg" width="160" alt="Energy &amp; Utilities, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Electric, gas and water utilities and the developers who connect to them spend most effort on regulatory filings, interconnection and permitting studies, asset-inspection records, and compliance evidence for auditors. Manual work concentrates where engineers move data between studies, GIS/asset systems and PDF filings (spreadsheets, shared drives, email), then a licensed or accountable person signs. Timelines are set by tariffs, statutes and regulator data requests, so delay has a direct cost.
 

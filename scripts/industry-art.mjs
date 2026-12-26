@@ -124,6 +124,31 @@ const industries = [
     + [[94, 76, 1.1, 0], [104, 64, 0.8, 1], [90, 56, 0.7, 2]].map(([x, y, s, o]) => A('rise', '', heart(x, y, s), { t: '3s', o: `${-o}s` })).join('')],
 ];
 
+// Icons for the industry pages only; the poster and mind map keep to the 24 above.
+const pageIcons = [
+  ['accounting', 'Accounting', () => R('n', 24, 6, 72, 106, 9) + R('l', 33, 15, 54, 24, 3) + A('type', '39 24', R('b', 39, 24, 42, 6, 3), { t: '3s' })
+    + range(12).map((i) => { const [x, y] = [33 + (i % 3) * 20, 48 + Math.floor(i / 3) * 15]; return A('blink', '', R(i === 11 ? 'r' : i % 3 === 2 ? 'y' : 'w', x, y, 14, 10, 2), { t: '3s', o: `${((i * 5) % 12) * 0.25}s` }); }).join('')],
+  ['automotive', 'Automotive', () => A('move', '', '<path class="w" stroke="#17384a" stroke-width="2" stroke-linejoin="round" transform="translate(-24 9)" d="M82 14C80 11 74 11 70 11L58-1H52L58 11H49L45 6H41L44 14 41 22H45L49 17H58L52 29H58L70 17C74 17 80 17 82 14z"/>', { x: '42px', y: '-4px', t: '5s' })
+    + A('move', '', P('b', 'M4 88C4 74 12 70 26 68L42 50H78L96 68C110 70 116 76 116 88V98H4z') + P('l', 'M35 68 46 56H58V68zM63 56H75L87 68H63z') + R('y', 109, 78, 7, 7, 2) + R('r', 4, 78, 6, 7, 2), { y: '-2px', t: '.7s' })
+    + wheel(28, 98, 13) + wheel(92, 98, 13)],
+  ['banking', 'Banking', () => P('n', 'M60 12 112 42H8z') + A('beat', '60 31', C('y', 60, 31, 7), { t: '2s' }) + R('n', 14, 44, 92, 7)
+    + range(4).map((i) => A('grow', `0 98`, R('w', 20 + i * 23, 53, 12, 45, 2), { v: 0.9, t: '3s', o: `${-i * 0.4}s` })).join('') + R('n', 12, 98, 96, 6) + R('r', 6, 104, 108, 8, 2)],
+  ['government', 'Government', () => S('sn', 3, 'M60 6V36') + A('sway', '61 14', P('r', 'M61 6H86L80 13.5 86 21H61z'), { v: '7deg', t: '1.8s' })
+    + P('b', 'M32 64A28 30 0 0 1 88 64z') + R('n', 24, 62, 72, 6, 2) + R('w', 12, 68, 96, 34) + range(6).map((i) => R('b', 19 + i * 15, 74, 7, 28, 2)).join('') + R('n', 6, 102, 108, 9, 2)],
+  ['insurance', 'Insurance', () => [[12, 22, 0], [30, 10, 0.7], [92, 12, 0.4], [109, 26, 1.1]].map(([x, y, o]) => A('drop', '', P('b', `M${x} ${y - 8}C${x + 8} ${y + 3} ${x + 5} ${y + 9} ${x} ${y + 9}C${x - 5} ${y + 9} ${x - 8} ${y + 3} ${x} ${y - 8}z`), { t: '1.8s', o: `${o}s` })).join('')
+    + R('w', 70, 84, 34, 28) + P('n', 'M87 66 109 86H65z') + R('b', 82, 96, 10, 16)
+    + A('sway', '56 104', S('sn', 5, 'M56 18V98C56 112 38 112 38 100') + P('r', 'M6 62A50 46 0 0 1 106 62Q97 53 89 62Q81 53 72 62Q64 53 56 62Q48 53 40 62Q31 53 23 62Q15 53 6 62z') + P('y', 'M40 62Q40 34 56 17Q72 34 72 62Q64 53 56 62Q48 53 40 62z'), { v: '2.5deg', t: '3s' })],
+  ['nonprofit', 'Nonprofit', () => A('beat', '62 40', heart(62, 42, 2.5), { t: '1.6s' }) + [[24, 40, 0], [100, 34, 1.2]].map(([x, y, o]) => A('rise', '', heart(x, y, 0.8), { t: '3.6s', o: `${-o}s` })).join('')
+    + R('b', 4, 74, 18, 36, 3) + P('w', 'M22 78C36 72 48 80 58 84H76C86 84 86 95 76 95H60L78 96 100 80C110 74 116 84 108 91L84 109C80 112 76 112 70 112H22z') + S('sn', 3, 'M54 95H76')],
+  ['oil-gas', 'Oil and gas', () => R('n', 4, 105, 112, 7, 2) + S('sn', 7, 'M60 42 40 104M60 42 80 104M50 78H70') + R('n', 88, 78, 24, 28, 3)
+    + A('sway', '60 42', S('sn', 3, 'M15 58V88M98 42V84') + R('y', 18, 37, 88, 10, 3) + P('r', 'M28 26C10 30 6 50 10 64L30 58z'), { v: '7deg', t: '2.6s' })
+    + C('n', 60, 42, 6) + A('spin', '98 88', C('r', 98, 88, 12) + R('w', 96, 78, 4, 10, 2), { t: '2.6s', e: 'linear' }) + R('n', 9, 84, 12, 22, 2)],
+  ['pharma', 'Pharma', () => P('w', 'M46 14H74V46L104 98C108 106 102 112 95 112H25C18 112 12 106 16 98L46 46z') + P('g', 'M36 72H84L98 97C101 103 98 107 93 107H27C22 107 19 103 22 97z') + R('n', 40, 6, 40, 10, 4)
+    + [[46, 96, 4, 0], [62, 100, 5.5, 1], [74, 94, 3.5, 2]].map(([x, y, q, o]) => A('rise', '', C('w', x, y, q), { t: '3s', o: `${-o}s` })).join('') + S('sr', 4, 'M64 54H72M64 64H76')],
+  ['telecom', 'Telecom', () => S('sn', 6, 'M60 40 34 110M60 40 86 110') + S('sn', 4, 'M51 64 75 80M69 64 45 80M45 80 81 96M75 80 39 96') + A('beat', '60 34', C('r', 60, 34, 8), { t: '1.6s' })
+    + ['M44 20A21 21 0 0 0 44 48M76 20A21 21 0 0 1 76 48', 'M32 10A36 36 0 0 0 32 58M88 10A36 36 0 0 1 88 58', 'M20 0A52 52 0 0 0 20 68M100 0A52 52 0 0 1 100 68'].map((d, i) => A('blink', '', S('sy', 5, d), { t: '1.8s', o: `${i * 0.25}s` })).join('') + R('n', 26, 107, 68, 6, 2)],
+];
+
 // align: 0 starts at x, .5 centres on it, 1 ends at it.
 const text = (str, cx, y, size, cls, align = 0.5) => {
   const k = size / font.unitsPerEm;
@@ -135,7 +160,7 @@ const svg = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" view
 
 // Single icons sit on a disc so they stay legible on GitHub's light and dark themes.
 mkdirSync(new URL('images/industries/', root), { recursive: true });
-for (const [id, name, draw] of industries) {
+for (const [id, name, draw] of [...industries, ...pageIcons]) {
   writeFileSync(new URL(`images/industries/${id}.svg`, root),
     svg(160, 160, `${name}, animated icon`, `<circle cx="80" cy="80" r="80" fill="#7db3be"/><g transform="translate(28 26) scale(.87)">${draw()}</g>`));
 }
@@ -248,4 +273,4 @@ const orbits = [230, 330, 430, 530, 630].map((q) => `<circle cx="${MX}" cy="${MY
 writeFileSync(new URL('images/industry-mind-map.svg', root), svg(MW, MH, 'Mind map of AI agent applications in 24 industries, with an example project for each',
   `<rect width="${MW}" height="${MH}" rx="32" fill="#17384a"/><style>${MAP_CSS}</style>${orbits}${branches.map((b) => b.line).join('')}${branches.map((b) => b.node).join('')}${hub}`));
 
-console.log(`Wrote poster, mind map and ${industries.length} icons.`);
+console.log(`Wrote poster, mind map and ${industries.length + pageIcons.length} icons.`);

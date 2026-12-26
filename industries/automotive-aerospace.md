@@ -1,5 +1,11 @@
 # Automotive & Aerospace
 
+<p align="center">
+  <img src="../images/industries/automotive.svg" width="160" alt="Automotive &amp; Aerospace, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 OEMs, suppliers and MRO shops spend effort on field quality, certification evidence, supplier quality gates and maintenance-record integrity. Manual work concentrates where regulated documents must be cross-checked against standards and history: warranty and recall analysis, airworthiness records, nonconformance dispositions, type-approval dossiers and PPAP packages. Errors carry regulator action (recalls, certificate revocation), so every use case ends with a qualified human signature.
 

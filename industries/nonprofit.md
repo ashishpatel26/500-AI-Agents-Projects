@@ -1,5 +1,11 @@
 # Nonprofit & Social Impact
 
+<p align="center">
+  <img src="../images/industries/nonprofit.svg" width="160" alt="Nonprofit &amp; Social Impact, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Nonprofits and NGOs spend a large share of staff time on funder-driven compliance (grant reporting, audits, registrations), casework intake, and reconciling data between field systems and finance. Manual work concentrates in eligibility screening, document chasing, and turning program data into regulator- or funder-ready reports. Consumer-facing benefits navigation was deliberately excluded; every use case below has an organizational buyer (legal-aid org, CoC lead agency, international NGO, foundation, charity finance team).
 

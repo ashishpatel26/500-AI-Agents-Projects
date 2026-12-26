@@ -1,5 +1,11 @@
 # Oil, Gas & Mining
 
+<p align="center">
+  <img src="../images/industries/oil-gas.svg" width="160" alt="Oil, Gas &amp; Mining, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Operators in upstream oil and gas, pipelines and mining spend heavy effort on safety and environmental compliance, permits, and reserve/regulatory reporting. Manual work concentrates in reading inspection and incident narratives, assembling filings from field and geoscience systems, and tracking regulator deadlines. Errors carry criminal or large civil exposure, so humans sign.
 

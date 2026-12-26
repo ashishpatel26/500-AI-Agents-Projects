@@ -1,5 +1,11 @@
 # Construction & Engineering
 
+<p align="center">
+  <img src="../images/industries/construction.svg" width="160" alt="Construction &amp; Engineering, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Owners, general contractors and engineering firms spend effort on permits, document control (RFIs, submittals, change orders), cost control, payment compliance and safety. Manual work concentrates in reading drawings and specs against codes and contracts, and in compiling evidence for payment, claims and closeout. Most outputs carry legal or contractual consequences, so a licensed or accountable human approves.
 

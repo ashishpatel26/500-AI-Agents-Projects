@@ -1,5 +1,11 @@
 # Software Development & DevOps
 
+<p align="center">
+  <img src="../images/industries/devops.svg" width="160" alt="Software Development &amp; DevOps, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Large engineering organisations spend effort on keeping a huge estate current (dependencies, language versions, legacy code), keeping production up (incidents, CI health), and proving control (change approval, code review). Manual work concentrates in repetitive, multi-repo changes and in evidence gathering across CI/CD, ITSM and observability tools. In all ten cases an engineer or change board approves merges, deploys or deletions.
 

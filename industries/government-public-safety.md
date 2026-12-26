@@ -1,5 +1,11 @@
 # Government & Public Safety
 
+<p align="center">
+  <img src="../images/industries/government.svg" width="160" alt="Government &amp; Public Safety, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Government agencies spend effort on adjudicating claims and benefits, producing records and rulemaking files, and proving compliance. Manual work concentrates in reading evidence, applying statute or policy to each case, redacting records, and documenting decisions for appeal or audit. Every outcome is reviewable (appeals, litigation, IG audits), so agents must assist officials who keep decision authority. Safety-critical real-time functions (for example 911 dispatch) are deliberately excluded.
 

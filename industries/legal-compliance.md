@@ -1,5 +1,11 @@
 # Legal & Compliance
 
+<p align="center">
+  <img src="../images/industries/legal.svg" width="160" alt="Legal &amp; Compliance, animated icon">
+</p>
+
+[← All industries](../README.md#-industry-use-cases)
+
 ## Overview
 Corporate legal, privacy and compliance teams spend most effort on document-heavy review (contracts, e-discovery, vendor paper), deadline-driven obligations (DSARs, holds, regulator responses, IP renewals) and tracking regulatory change. Manual work concentrates where facts sit in many systems (email, DMS, CLM, HR, ERP) and a lawyer must still sign. All ten cases below keep a lawyer or DPO as the approver; none gives the agent legal judgement.
 
