@@ -61,6 +61,7 @@ python agent.py
 | Understand which framework to use | [Framework Comparison](#-framework-comparison) |
 | Add my own agent | [Contributing](CONTRIBUTION.md) |
 | Learn with a course | [`crewai_mcp_course/`](crewai_mcp_course/) |
+| Learn the concepts visually | [Agentic AI Visual Guide](https://github.com/ashishpatel26/agentic-ai-visual-guide): 128 topics, one picture each |
 
 ---
 
