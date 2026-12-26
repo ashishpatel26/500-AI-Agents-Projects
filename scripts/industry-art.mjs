@@ -1,49 +1,14 @@
 // Builds the animated README poster, the industry mind map and the per-industry icons.
 //   node scripts/industry-art.mjs
-// Output: images/ai-agent-use-cases.svg, images/industry-mind-map.svg and
-// images/industries/<id>.svg
+// Output: images/ai-agent-use-cases.svg, images/industry-mind-map.svg,
+// images/industries/<id>.svg. The use-case diagrams have their own script,
+// use-case-diagrams.mjs.
 //
 // GitHub shows README SVGs as images: no scripts, no web fonts. So motion is CSS
 // inside each file, and text is drawn as outlines (industry-art-glyphs.json).
 // Every icon must also read correctly at rest, for prefers-reduced-motion.
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
-
-const root = new URL('..', import.meta.url);
-const font = JSON.parse(readFileSync(new URL('scripts/industry-art-glyphs.json', root)));
-
-const CSS = `
-.n{fill:#17384a}.r{fill:#d8432f}.y{fill:#f7c548}.g{fill:#3f9b6b}.w{fill:#fff8ec}.b{fill:#2f7fb8}.l{fill:#cfe5e8}.d{fill:#a93020}
-.s{fill:none;stroke-linecap:round;stroke-linejoin:round}
-.sn{stroke:#17384a}.sr{stroke:#d8432f}.sy{stroke:#f7c548}.sg{stroke:#3f9b6b}.sw{stroke:#fff8ec}.sl{stroke:#cfe5e8}
-.a{animation:var(--k) var(--t,4s) var(--e,ease-in-out) var(--o,0s) infinite}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes back{to{transform:rotate(-360deg)}}
-@keyframes sway{0%,100%{transform:rotate(calc(var(--v)*-1))}50%{transform:rotate(var(--v))}}
-@keyframes move{0%,100%{transform:translate(0,0)}50%{transform:translate(var(--x,0px),var(--y,0px))}}
-@keyframes belt{to{transform:translateX(54px)}}
-@keyframes grow{0%,100%{transform:scaleY(1)}50%{transform:scaleY(var(--v))}}
-@keyframes type{0%{transform:scaleX(0)}45%,100%{transform:scaleX(1)}}
-@keyframes blink{0%,55%,100%{opacity:1}75%{opacity:.15}}
-@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.25)}}
-@keyframes draw{0%{stroke-dashoffset:100}65%,100%{stroke-dashoffset:0}}
-@keyframes run{to{stroke-dashoffset:var(--v)}}
-@keyframes clap{0%,60%,100%{transform:rotate(0)}30%{transform:rotate(-24deg)}42%{transform:rotate(2deg)}}
-@keyframes rise{0%{transform:translateY(8px);opacity:0}25%{opacity:1}100%{transform:translateY(-34px);opacity:0}}
-@keyframes drop{0%{transform:translateY(-30px);opacity:0}30%,85%{transform:translateY(0);opacity:1}100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.a{animation:none}}
-`.replace(/\n/g, '');
-
-// Animated group: keyframe name, transform origin "x y", and optional variables.
-const A = (k, origin, inner, v = {}) => {
-  const vars = Object.entries(v).map(([p, x]) => `--${p}:${x}`).join(';');
-  const o = origin ? `;transform-origin:${origin.split(' ').map((n) => `${n}px`).join(' ')}` : '';
-  return `<g class="a" style="--k:${k}${vars && `;${vars}`}${o}">${inner}</g>`;
-};
-const R = (c, x, y, w, h, r = 0) => `<rect class="${c}" x="${x}" y="${y}" width="${w}" height="${h}"${r ? ` rx="${r}"` : ''}/>`;
-const C = (c, x, y, r) => `<circle class="${c}" cx="${x}" cy="${y}" r="${r}"/>`;
-const P = (c, d) => `<path class="${c}" d="${d}"/>`;
-const S = (c, w, d, extra = '') => `<path class="s ${c}" stroke-width="${w}" d="${d}"${extra}/>`;
-const range = (n) => [...Array(n).keys()];
+import { mkdirSync, writeFileSync } from 'node:fs';
+import { A, C, P, R, S, balance, range, root, svg, text } from './svg-kit.mjs';
 
 const wheel = (x, y, r) => C('n', x, y, r) + A('spin', `${x} ${y}`, S('sl', 2.5, `M${x - r + 4} ${y}H${x + r - 4}M${x} ${y - r + 4}V${y + r - 4}`), { t: '1.6s', e: 'linear' }) + C('l', x, y, 2.5);
 const gear = (c, x, y, r, teeth, phase) => range(teeth).map((i) =>
@@ -149,15 +114,6 @@ const pageIcons = [
     + ['M44 20A21 21 0 0 0 44 48M76 20A21 21 0 0 1 76 48', 'M32 10A36 36 0 0 0 32 58M88 10A36 36 0 0 1 88 58', 'M20 0A52 52 0 0 0 20 68M100 0A52 52 0 0 1 100 68'].map((d, i) => A('blink', '', S('sy', 5, d), { t: '1.8s', o: `${i * 0.25}s` })).join('') + R('n', 26, 107, 68, 6, 2)],
 ];
 
-// align: 0 starts at x, .5 centres on it, 1 ends at it.
-const text = (str, cx, y, size, cls, align = 0.5) => {
-  const k = size / font.unitsPerEm;
-  let x = 0;
-  const glyphs = [...str].map((c) => { const [w, d] = font.glyphs[c]; const g = d && `<path transform="translate(${x})" d="${d}"/>`; x += w; return g; }).join('');
-  return `<g class="${cls}" transform="translate(${(cx - x * k * align).toFixed(1)} ${y}) scale(${k.toFixed(4)} ${(-k).toFixed(4)})">${glyphs}</g>`;
-};
-const svg = (w, h, title, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${title}"><title>${title}</title><style>${CSS}</style>${body}</svg>\n`;
-
 // Single icons sit on a disc so they stay legible on GitHub's light and dark themes.
 mkdirSync(new URL('images/industries/', root), { recursive: true });
 for (const [id, name, draw] of [...industries, ...pageIcons]) {
@@ -225,18 +181,6 @@ const info = {
   devops: ['Incident investigation and CI/CD reliability', 'OpenSRE'],
   'social-media': ['Sourcing, curating and scheduling posts with human approval', 'Social Media Agent'],
 };
-const wrap = (str, max) => str.split(' ').reduce((ls, word) => {
-  if (`${ls.at(-1)} ${word}`.length <= max) ls.push(`${ls.pop()} ${word}`); else ls.push(word);
-  return ls;
-}, ['']).map((l) => l.trim()).filter(Boolean);
-
-// Narrowest wrap that needs no extra line, so no word is left on its own.
-const balance = (str, max) => {
-  const n = wrap(str, max).length;
-  while (wrap(str, max - 1).length === n) max -= 1;
-  return wrap(str, max);
-};
-
 // The hub signals one industry at a time, clockwise: down the right side, up the left.
 const MW = 1400, STEP = 116, MH = STEP * 12 + 40, MX = MW / 2, MY = MH / 2, SIDE = industries.length / 2, BEAT = 0.7;
 const cycle = industries.length * BEAT;

@@ -1,10 +1,27 @@
 # Education & Research
 
+<!-- icon: education -->
+
 <p align="center">
-  <img src="../images/industries/education.svg" width="160" alt="Education &amp; Research, animated icon">
+  <img src="../images/use-cases/education-research/banner.svg" width="100%" alt="Education &amp; Research: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Systematic-review screening and data extraction](#1-systematic-review-screening-and-data-extraction) | Two reviewers |
+| [2. Research-integrity screening (paper mills, image/data manipulation)](#2-research-integrity-screening-paper-mills-imagedata-manipulation) | Editor and integrity panel |
+| [3. Special-education IEP drafting and compliance tracking](#3-special-education-iep-drafting-and-compliance-tracking) | IEP team and parents |
+| [4. Federal student-aid verification and improper-payment detection](#4-federal-student-aid-verification-and-improper-payment-detection) | Financial aid officer |
+| [5. Grant peer-review logistics (reviewer matching, conflicts)](#5-grant-peer-review-logistics-reviewer-matching-conflicts) | Review officer |
+| [6. Transfer-credit evaluation and articulation](#6-transfer-credit-evaluation-and-articulation) | Registrar or department |
+| [7. Clery Act annual security report compilation](#7-clery-act-annual-security-report-compilation) | Compliance officer |
+| [8. IRB protocol pre-review and completeness checks](#8-irb-protocol-pre-review-and-completeness-checks) | IRB chair or analyst |
+| [9. Sponsored-research proposal and post-award compliance checks](#9-sponsored-research-proposal-and-post-award-compliance-checks) | Sponsored research officer |
+| [10. Accreditation self-study evidence compilation](#10-accreditation-self-study-evidence-compilation) | Accreditation liaison |
 
 ## Overview
 Education institutions and research enterprises spend effort on compliance-bound administration: aid verification, special-education documentation, accreditation, sponsored-research compliance and review logistics. Manual work concentrates in reading student or research records across systems, matching them to federal rules, and producing documentation that auditors, regulators or courts may later examine. Student-facing tutoring and consumer study apps are out of scope.
@@ -17,6 +34,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 ## Use cases
 
 ### 1. Systematic-review screening and data extraction
+
+<p align="center">
+  <img src="../images/use-cases/education-research/1.svg" width="100%" alt="Systematic-review screening and data extraction. The agent reads: PubMed and OpenAlex, Paper PDFs, Review criteria. It works through: Search the literature, Screen with reasons, Extract study data. Two reviewers: resolve disagreements.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (a duration, no dollar or volume figure)
 - **Enterprise check:** Buyer is a university, guideline body or HTA agency; systems are reference managers, PubMed/Embase, Covidence; PRISMA/Cochrane reproducibility; reviewers adjudicate.
 - **Problem and today's workflow:** Teams screen thousands of abstracts in duplicate, then extract data and assess bias.
@@ -27,6 +49,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Research-integrity screening (paper mills, image/data manipulation)
+
+<p align="center">
+  <img src="../images/use-cases/education-research/2.svg" width="100%" alt="Research-integrity screening (paper mills, image/data manipulation). The agent reads: Submitted manuscripts, Figures and images, Author networks. It works through: Analyse the text, Detect image reuse, Check author links. Editor and integrity panel: decide any action.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer is a publisher or institution research-integrity office; systems are manuscript systems, ORCID, image tools; COPE process, defamation risk; editor decides.
 - **Problem and today's workflow:** Integrity staff check submissions for tortured phrases, fabricated authors and reused images.
@@ -37,6 +64,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 3. Special-education IEP drafting and compliance tracking
+
+<p align="center">
+  <img src="../images/use-cases/education-research/3.svg" width="100%" alt="Special-education IEP drafting and compliance tracking. The agent reads: Student assessments, Goal banks, IEP timelines. It works through: Find assessments, Suggest goals, Check the timeline. IEP team and parents: approve the plan.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (hours per IEP only, dated)
 - **Enterprise check:** Buyer is a school district; systems are IEP system and SIS; IDEA, FERPA, parental consent; IEP team approves.
 - **Problem and today's workflow:** Case managers draft present levels and goals and track service minutes and legal timelines.
@@ -47,6 +79,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Federal student-aid verification and improper-payment detection
+
+<p align="center">
+  <img src="../images/use-cases/education-research/4.svg" width="100%" alt="Federal student-aid verification and improper-payment detection. The agent reads: Student aid records, Tax documents, Enrolment data. It works through: Parse the aid record, Find conflicting data, Draft student outreach. Financial aid officer: resolves each case.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (no dollar volume confirmed)
 - **Enterprise check:** Buyer is a college financial-aid office or FSA contractor; systems are COD, NSLDS, SIS, IRS data exchange; Title IV, FERPA, FTI; aid officer decides.
 - **Problem and today's workflow:** Staff verify FAFSA data and collect documents for flagged applications.
@@ -57,6 +94,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Verified (search excerpt), repos checked yes
 
 ### 5. Grant peer-review logistics (reviewer matching, conflicts)
+
+<p align="center">
+  <img src="../images/use-cases/education-research/5.svg" width="100%" alt="Grant peer-review logistics (reviewer matching, conflicts). The agent reads: Grant applications, Reviewer publications, Affiliation data. It works through: Match the expertise, Check for conflicts, Suggest reviewers. Review officer: finalizes the panel.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (volumes only, no cost figure for this task)
 - **Enterprise check:** Buyer is a funding agency or foundation; systems are eRA/proposal system and publication databases; confidentiality rules; review officer assigns.
 - **Problem and today's workflow:** Review officers match applications to reviewers and screen conflicts.
@@ -67,6 +109,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 6. Transfer-credit evaluation and articulation
+
+<p align="center">
+  <img src="../images/use-cases/education-research/6.svg" width="100%" alt="Transfer-credit evaluation and articulation. The agent reads: Student transcripts, Course catalogs, Articulation records. It works through: Parse the transcript, Compare syllabi, Simulate degree audit. Registrar or department: approves equivalencies.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (43% is a rate, not dollars)
 - **Enterprise check:** Buyer is a registrar or state higher-ed system; systems are SIS, degree-audit (Degree Works), catalogs; accreditation and Title IV satisfactory-progress rules; registrar/faculty approve.
 - **Problem and today's workflow:** Evaluators compare outside syllabi and descriptions to local courses and set equivalencies.
@@ -77,6 +124,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Verified, repos checked no (earlier search only, not re-run)
 
 ### 7. Clery Act annual security report compilation
+
+<p align="center">
+  <img src="../images/use-cases/education-research/7.svg" width="100%" alt="Clery Act annual security report compilation. The agent reads: Campus police logs, Title IX cases, Authority reports. It works through: Parse the logs, Map the locations, Classify offences, Remove duplicates. Compliance officer: signs the statistics.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (per-violation fine only)
 - **Enterprise check:** Buyer is a campus safety/compliance office; systems are police logs, Title IX case system, campus-security-authority reports; Clery Act, fines per violation; compliance officer certifies.
 - **Problem and today's workflow:** Staff collect crime reports from many sources, classify by geography and category and publish by Oct 1.
@@ -87,6 +139,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 8. IRB protocol pre-review and completeness checks
+
+<p align="center">
+  <img src="../images/use-cases/education-research/8.svg" width="100%" alt="IRB protocol pre-review and completeness checks. The agent reads: Study protocol, Consent forms, IRB rules. It works through: Parse the protocol, Check consent elements, Draft correspondence. IRB chair or analyst: approves the protocol.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (turnaround days only, second-hand)
 - **Enterprise check:** Buyer is a university or hospital IRB office; systems are IRB system and sponsor protocol; Common Rule, FDA 21 CFR 56; IRB chair decides.
 - **Problem and today's workflow:** Analysts check submissions against checklists, flag consent issues and route by review category.
@@ -97,6 +154,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 9. Sponsored-research proposal and post-award compliance checks
+
+<p align="center">
+  <img src="../images/use-cases/education-research/9.svg" width="100%" alt="Sponsored-research proposal and post-award compliance checks. The agent reads: Funding notice, Proposal budget, Grants accounting. It works through: Parse the notice, Check the budget, Query the ledger. Sponsored research officer: approves submission.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer is a university research office; systems are proposal systems, ERP/grants accounting, effort reporting; 2 CFR 200, sponsor NOFO rules; sponsored-programs officer submits.
 - **Problem and today's workflow:** Staff check proposals against solicitations, review budgets and costs allowability.
@@ -107,6 +169,11 @@ Education institutions and research enterprises spend effort on compliance-bound
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 10. Accreditation self-study evidence compilation
+
+<p align="center">
+  <img src="../images/use-cases/education-research/10.svg" width="100%" alt="Accreditation self-study evidence compilation. The agent reads: Accreditor standards, Student and course data, Document archives. It works through: Map to standards, Find the evidence, Pull the data. Accreditation liaison: approves the narratives.">
+</p>
+
 - **Tier:** B Enterprise: needs figure
 - **Enterprise check:** Buyer is a college or program; systems are SIS, LMS, assessment, document repositories; accreditor standards and Dept. of Education recognition; accreditation liaison signs.
 - **Problem and today's workflow:** Staff map evidence to standards across departments.

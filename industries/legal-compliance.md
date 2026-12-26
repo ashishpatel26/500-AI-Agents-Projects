@@ -1,10 +1,27 @@
 # Legal & Compliance
 
+<!-- icon: legal -->
+
 <p align="center">
-  <img src="../images/industries/legal.svg" width="160" alt="Legal &amp; Compliance, animated icon">
+  <img src="../images/use-cases/legal-compliance/banner.svg" width="100%" alt="Legal &amp; Compliance: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. GDPR data subject access request (DSAR) fulfilment](#1-gdpr-data-subject-access-request-dsar-fulfilment) | Data protection officer |
+| [2. Post-signature contract obligation tracking and value leakage](#2-post-signature-contract-obligation-tracking-and-value-leakage) | Counsel |
+| [3. Privilege review in e-discovery](#3-privilege-review-in-e-discovery) | Supervising attorney |
+| [4. Regulatory change management and obligation mapping](#4-regulatory-change-management-and-obligation-mapping) | Control owner |
+| [5. Third-party / vendor privacy and security due diligence (GDPR Art. 28, DORA)](#5-third-party--vendor-privacy-and-security-due-diligence-gdpr-art-28-dora) | Risk owner |
+| [6. Contract review against a negotiation playbook](#6-contract-review-against-a-negotiation-playbook) | Attorney |
+| [7. Litigation hold issuance and preservation tracking](#7-litigation-hold-issuance-and-preservation-tracking) | Counsel |
+| [8. Trademark and patent prosecution docketing and deadline management](#8-trademark-and-patent-prosecution-docketing-and-deadline-management) | IP attorney |
+| [9. Regulatory examination and subpoena response assembly](#9-regulatory-examination-and-subpoena-response-assembly) | Counsel |
+| [10. Outside counsel invoice review against billing guidelines](#10-outside-counsel-invoice-review-against-billing-guidelines) | Matter manager |
 
 ## Overview
 Corporate legal, privacy and compliance teams spend most effort on document-heavy review (contracts, e-discovery, vendor paper), deadline-driven obligations (DSARs, holds, regulator responses, IP renewals) and tracking regulatory change. Manual work concentrates where facts sit in many systems (email, DMS, CLM, HR, ERP) and a lawyer must still sign. All ten cases below keep a lawyer or DPO as the approver; none gives the agent legal judgement.
@@ -24,6 +41,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 ## Use cases
 
 ### 1. GDPR data subject access request (DSAR) fulfilment
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/1.svg" width="100%" alt="GDPR data subject access request (DSAR) fulfilment. The agent reads: Access requests, CRM and email, HR and data stores. It works through: Verify identity, Search every system, Propose redactions, Assemble the package. Data protection officer: approves the release.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: privacy office/DPO at any EU-exposed enterprise. Systems: CRM, HRIS, ticketing, email, data warehouse, DMS. Regulation: GDPR Arts. 12 and 15, one-month deadline. Human: DPO approves exemptions and final release.
 - **Problem and today's workflow:** Privacy analysts email system owners, search each store by name and identifiers, redact third-party data and compile the response by hand within a month.
@@ -34,6 +56,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, search done yes
 
 ### 2. Post-signature contract obligation tracking and value leakage
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/2.svg" width="100%" alt="Post-signature contract obligation tracking and value leakage. The agent reads: Signed contracts, Billing data, Service-level data. It works through: Extract obligations, Compare to billing, Flag shortfalls, Draft the claim. Counsel: approves before anything is sent.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: legal ops/commercial finance. Systems: CLM, ERP/billing, procurement. Regulation: contractual and revenue-recognition audit trail. Human: counsel approves any notice or claim.
 - **Problem and today's workflow:** Obligations (rebates, SLA credits, renewal notice windows, price indexation) sit in PDFs; staff rarely reconcile them with invoices.
@@ -44,6 +71,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Corrected, search done yes
 
 ### 3. Privilege review in e-discovery
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/3.svg" width="100%" alt="Privilege review in e-discovery. The agent reads: Email archives, Document systems, Review protocol. It works through: Pre-classify files, Sample for accuracy, Draft the log, Route unclear items. Supervising attorney: signs the privilege log.">
+</p>
+
 - **Tier:** B (classification is model work; agent runs QC loops and privilege log) | Enterprise: needs figure
 - **Enterprise check:** Buyer: litigation counsel/corporate legal. Systems: e-discovery platform, DMS, email archive. Regulation: FRCP 26, FRE 502 (waiver). Human: attorney decides every privilege call.
 - **Problem and today's workflow:** Contract reviewers read millions of documents for responsiveness and privilege; senior lawyers QC samples and write the log.
@@ -54,6 +86,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 4. Regulatory change management and obligation mapping
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/4.svg" width="100%" alt="Regulatory change management and obligation mapping. The agent reads: Regulator feeds, Policy library, Control register. It works through: Monitor the feeds, Compare versions, Map to controls, Open tickets. Control owner: approves each mapping.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: compliance function at a regulated firm. Systems: regulator feeds, policy library, GRC control register, Jira/ServiceNow. Regulation: whichever regime applies; audit trail of versioned citations. Human: compliance owner approves applicability and control changes.
 - **Problem and today's workflow:** Analysts read regulator publications, decide applicability, map to policies and raise remediation tickets in spreadsheets.
@@ -64,6 +101,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 5. Third-party / vendor privacy and security due diligence (GDPR Art. 28, DORA)
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/5.svg" width="100%" alt="Third-party / vendor privacy and security due diligence (GDPR Art. 28, DORA). The agent reads: Vendor documents, Contracts, Control checklist. It works through: Map to controls, Find the gaps, Ask follow-ups, Suggest a risk tier. Risk owner: decides on the vendor.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: procurement, privacy, security. Systems: TPRM/GRC platform, contract repository, vendor portal, DORA register of information. Regulation: GDPR Art. 28; DORA third-party provisions. Human: risk owner approves; no automated approval of high-risk vendors.
 - **Problem and today's workflow:** Staff read questionnaires, SOC 2 reports and DPAs, compare against requirements, chase follow-ups.
@@ -74,6 +116,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Contract review against a negotiation playbook
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/6.svg" width="100%" alt="Contract review against a negotiation playbook. The agent reads: Draft contracts, Negotiation playbook, CRM deal data. It works through: Split into clauses, Compare to playbook, Propose redlines, Route escalations. Attorney: approves the redlines.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: in-house legal/sales ops. Systems: CLM, DMS, CRM (Salesforce), e-signature. Regulation: audit trail of approved deviations, delegation-of-authority policy. Human: attorney approves redlines and any fallback beyond delegated authority.
 - **Problem and today's workflow:** Lawyers read inbound third-party paper, compare each clause to the playbook, redline and escalate, often with a backlog before quarter end.
@@ -84,6 +131,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 7. Litigation hold issuance and preservation tracking
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/7.svg" width="100%" alt="Litigation hold issuance and preservation tracking. The agent reads: Matter facts, Custodian records, Mail and chat systems. It works through: Propose custodians, Draft the notices, Apply the holds, Track replies. Counsel: approves scope and release.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: general counsel. Systems: legal hold tool, HRIS (custodians), M365/Google Vault, Slack/Teams, backup/retention systems, matter management. Regulation: FRCP 37(e); duty arising once litigation is reasonably anticipated (Zubulake line of cases). Human: counsel approves custodian list, scope and release.
 - **Problem and today's workflow:** Paralegals identify custodians from org charts and interviews, send notices, chase acknowledgements, ask IT to suspend auto-deletion and re-issue as scope changes.
@@ -94,6 +146,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 8. Trademark and patent prosecution docketing and deadline management
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/8.svg" width="100%" alt="Trademark and patent prosecution docketing and deadline management. The agent reads: Office actions, Patent and mark status, Docket system. It works through: Check the status, Compute deadlines, Update the docket, Draft client reports. IP attorney: approves every filing.">
+</p>
+
 - **Tier:** B (deadline rules are deterministic; agent handles office actions and intake) | Enterprise: needs figure
 - **Enterprise check:** Buyer: IP department or firm. Systems: IP management system (Anaqua, CPA), USPTO Patent Center / TSDR, WIPO, correspondence email. Regulation: statutory response and maintenance deadlines; missed deadlines can abandon rights. Human: attorney approves every filing and instruction.
 - **Problem and today's workflow:** Docketers read office actions and notices, calculate deadlines, enter them, and prepare instruction emails to outside counsel across jurisdictions.
@@ -104,6 +161,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 9. Regulatory examination and subpoena response assembly
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/9.svg" width="100%" alt="Regulatory examination and subpoena response assembly. The agent reads: Regulator request, Document archives, Core system reports. It works through: Split into items, Assign owners, Find documents, Cross-check answers. Counsel: approves every submission.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: compliance/legal at a regulated firm (bank, broker-dealer, insurer). Systems: document request tracker, DMS, email archive, core systems for reports, GRC. Regulation: examiner requests carry deadlines; production must be complete and consistent. Human: counsel reviews privilege and approves every submission.
 - **Problem and today's workflow:** A request list with dozens of items is split across business owners; staff collect documents, reconcile answers across items and format responses.
@@ -114,6 +176,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 10. Outside counsel invoice review against billing guidelines
+
+<p align="center">
+  <img src="../images/use-cases/legal-compliance/10.svg" width="100%" alt="Outside counsel invoice review against billing guidelines. The agent reads: Law firm invoices, Billing guidelines, Matter budget. It works through: Parse the invoice, Check the guidelines, Explain each flag, Draft adjustments. Matter manager: approves the adjustments.">
+</p>
+
 - **Tier:** B (rules engines already flag; agent adds reasoning and dispute drafting) | Enterprise: pass
 - **Enterprise check:** Buyer: legal operations. Systems: e-billing (LEDES), matter management, ERP AP. Regulation: audit trail for spend approval. Human: matter manager approves reductions and disputes.
 - **Problem and today's workflow:** Reviewers read time entries for block billing, duplicate work, unapproved staffing and rate breaches, then negotiate cuts.

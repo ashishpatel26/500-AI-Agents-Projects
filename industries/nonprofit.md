@@ -1,10 +1,27 @@
 # Nonprofit & Social Impact
 
+<!-- icon: nonprofit -->
+
 <p align="center">
-  <img src="../images/industries/nonprofit.svg" width="160" alt="Nonprofit &amp; Social Impact, animated icon">
+  <img src="../images/use-cases/nonprofit/banner.svg" width="100%" alt="Nonprofit &amp; Social Impact: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Legal-aid intake, triage and referral](#1-legal-aid-intake-triage-and-referral) | Attorney |
+| [2. Humanitarian needs assessment and appeal prioritization](#2-humanitarian-needs-assessment-and-appeal-prioritization) | Humanitarian coordinator |
+| [3. Homelessness coordinated entry and housing placement](#3-homelessness-coordinated-entry-and-housing-placement) | Prioritization committee |
+| [4. Federal-grant compliance and Single Audit readiness](#4-federal-grant-compliance-and-single-audit-readiness) | Controller |
+| [5. Funder reporting and outcomes consolidation](#5-funder-reporting-and-outcomes-consolidation) | Program director |
+| [6. Cash-assistance registration, deduplication and payment reconciliation](#6-cash-assistance-registration-deduplication-and-payment-reconciliation) | Programme officer |
+| [7. Form 990 preparation and multi-state charity registration](#7-form-990-preparation-and-multi-state-charity-registration) | Officer and CPA |
+| [8. UK Gift Aid claim preparation and donor-declaration audit](#8-uk-gift-aid-claim-preparation-and-donor-declaration-audit) | Finance lead |
+| [9. Partner and vendor due diligence with sanctions screening for international NGOs](#9-partner-and-vendor-due-diligence-with-sanctions-screening-for-international-ngos) | Compliance officer |
+| [10. Foundation cross-border grant due diligence (equivalency determination)](#10-foundation-cross-border-grant-due-diligence-equivalency-determination) | Grants officer and counsel |
 
 ## Overview
 Nonprofits and NGOs spend a large share of staff time on funder-driven compliance (grant reporting, audits, registrations), casework intake, and reconciling data between field systems and finance. Manual work concentrates in eligibility screening, document chasing, and turning program data into regulator- or funder-ready reports. Consumer-facing benefits navigation was deliberately excluded; every use case below has an organizational buyer (legal-aid org, CoC lead agency, international NGO, foundation, charity finance team).
@@ -17,6 +34,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 ## Use cases
 
 ### 1. Legal-aid intake, triage and referral
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/1.svg" width="100%" alt="Legal-aid intake, triage and referral. The agent reads: Client intake, Conflicts database, Court notices. It works through: Take the intake, Check eligibility, Search for conflicts, Extract deadlines. Attorney: accepts or declines every matter.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: legal-aid org / LSC grantee. Systems: case management (LegalServer), conflicts DB, court e-filing calendars. Regulation: LSC eligibility rules (45 CFR 1611), attorney-client confidentiality, UPL limits. Human gate: attorney accepts or declines every matter.
 - **Problem and today's workflow:** Intake staff phone-screen callers for income eligibility, issue type and conflicts, then manually compute deadlines (e.g., eviction answer dates) and refer. Most callers are turned away or under-served for lack of capacity.
@@ -27,6 +49,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Humanitarian needs assessment and appeal prioritization
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/2.svg" width="100%" alt="Humanitarian needs assessment and appeal prioritization. The agent reads: Field surveys, Humanitarian data, Funding tracker. It works through: Pull the datasets, Align area codes, Draft severity tables, Cite the sources. Humanitarian coordinator: signs the plan.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: OCHA cluster lead / international NGO. Systems: KoBo/ODK, HDX, 3W databases, Financial Tracking Service. Regulation/audit: IASC data responsibility, donor reporting, do-no-harm. Human gate: humanitarian coordinator and cluster leads sign the HNRP.
 - **Problem and today's workflow:** Analysts consolidate heterogeneous assessments, displacement figures and 3W data into severity tables and funding appeals, largely in spreadsheets, under tight annual cycle deadlines.
@@ -37,6 +64,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Homelessness coordinated entry and housing placement
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/3.svg" width="100%" alt="Homelessness coordinated entry and housing placement. The agent reads: Housing records, Vacancy lists, Client documents. It works through: Flag missing documents, Draft the outreach, Schedule follow-ups. Prioritization committee: decides; the agent never ranks.">
+</p>
+
 - **Tier:** B (matching rules are mostly deterministic; agent handles document chase and case follow-up) Enterprise: needs figure (headcount only; no cost-per-case or dollar figure)
 - **Enterprise check:** Buyer: CoC lead agency. Systems: HMIS, housing-provider vacancy lists, ID/document stores. Regulation: HUD CoC/HMIS standards, VAWA confidentiality, consent. Human gate: case manager and CoC prioritization committee decide placement.
 - **Problem and today's workflow:** Staff assess households, track documents (ID, income, disability verification), prioritize by vulnerability and phone landlords, in HMIS plus spreadsheets.
@@ -47,6 +79,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Verified (search excerpt), repos checked yes
 
 ### 4. Federal-grant compliance and Single Audit readiness
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/4.svg" width="100%" alt="Federal-grant compliance and Single Audit readiness. The agent reads: Ledger by grant, Payroll and timesheets, Procurement files. It works through: Test allowability, Find missing support, Draft the schedules. Controller: approves adjustments.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: nonprofit finance/controller. Systems: GL/ERP, payroll and timekeeping, procurement, grants system. Regulation: 2 CFR 200, Single Audit at $1,000,000+ federal spend, False Claims Act. Human gate: controller and auditor sign-off.
 - **Problem and today's workflow:** Finance staff match ledger entries to award terms and supporting documents (time allocations, procurement files) and compile schedules of expenditures of federal awards by hand before audit.
@@ -57,6 +94,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 5. Funder reporting and outcomes consolidation
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/5.svg" width="100%" alt="Funder reporting and outcomes consolidation. The agent reads: Case records, Survey results, Funder requirements. It works through: Map the indicators, Query the systems, Draft the narrative, Flag the gaps. Program director: certifies every report.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (only an unsourced percentage)
 - **Enterprise check:** Buyer: program/MEL team. Systems: case management, CRM, survey tools, funder portals. Regulation/audit: grant agreements, data-sharing and privacy terms. Human gate: program director certifies every report.
 - **Problem and today's workflow:** Each funder wants a different template; staff re-key program outputs and narratives from several systems quarterly.
@@ -67,6 +109,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Verified (unsourced claim), repos checked yes
 
 ### 6. Cash-assistance registration, deduplication and payment reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/6.svg" width="100%" alt="Cash-assistance registration, deduplication and payment reconciliation. The agent reads: Beneficiary registry, Payment files, Complaint hotline. It works through: Match households, Explain each match, Reconcile payments, Queue exceptions. Programme officer: approves payment lists.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: humanitarian agency / cash working group. Systems: beneficiary registries (SCOPE, proGres), mobile-money/FSP payment files, complaint hotlines. Regulation: donor audit, data-protection policies, sanctions. Human gate: programme officer approves payment lists and exclusions.
 - **Problem and today's workflow:** Overlapping partners register the same households; staff dedupe lists in Excel and reconcile FSP payment files against targeted lists.
@@ -77,6 +124,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Corrected (search excerpts), repos checked yes
 
 ### 7. Form 990 preparation and multi-state charity registration
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/7.svg" width="100%" alt="Form 990 preparation and multi-state charity registration. The agent reads: General ledger, Donor records, State requirements. It works through: Map to Form 990, Check state rules, Assemble packets, Track the deadlines. Officer and CPA: review and sign.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: charity finance/compliance. Systems: GL, donor CRM (state-level solicitation data), registration portals. Regulation: IRS Form 990 series; state charitable solicitation statutes. Human gate: officer and CPA sign.
 - **Problem and today's workflow:** Staff rebuild 990 schedules from the ledger and file state registrations/renewals with differing forms and due dates.
@@ -87,6 +139,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 8. UK Gift Aid claim preparation and donor-declaration audit
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/8.svg" width="100%" alt="UK Gift Aid claim preparation and donor-declaration audit. The agent reads: Donor records, Payment exports, Gift declarations. It works through: Validate declarations, Reconcile payments, Draft the claim, List exceptions. Finance lead: submits the claim.">
+</p>
+
 - **Tier:** B Enterprise: pass
 - **Enterprise check:** Buyer: UK charity. Systems: donor CRM, payment processors, HMRC Charities Online. Regulation: Gift Aid declaration rules; HMRC audit. Human gate: finance lead submits claim.
 - **Problem and today's workflow:** Teams match donations to valid declarations, fix address/name mismatches and submit claims; errors cause clawback.
@@ -97,6 +154,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 9. Partner and vendor due diligence with sanctions screening for international NGOs
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/9.svg" width="100%" alt="Partner and vendor due diligence with sanctions screening for international NGOs. The agent reads: Vendor records, Sanctions lists, Adverse media. It works through: Match the names, Research ownership, Write the risk memo. Compliance officer: clears or rejects.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: NGO compliance/finance. Systems: ERP vendor master, sub-award system, OFAC/UN/EU lists, adverse media. Regulation: OFAC, donor flow-down clauses, counter-terrorism financing rules. Human gate: compliance officer clears or rejects.
 - **Problem and today's workflow:** Staff screen sub-recipients and vendors by name against lists, research ownership, and document the decision for donors.
@@ -107,6 +169,11 @@ Nonprofits and NGOs spend a large share of staff time on funder-driven complianc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 10. Foundation cross-border grant due diligence (equivalency determination)
+
+<p align="center">
+  <img src="../images/use-cases/nonprofit/10.svg" width="100%" alt="Foundation cross-border grant due diligence (equivalency determination). The agent reads: Grantee documents, Translations, Legal checklist. It works through: Translate documents, Check for gaps, Draft a cited memo. Grants officer and counsel: approve the grant.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (no cross-border volume)
 - **Enterprise check:** Buyer: private foundation / DAF sponsor. Systems: grants management, foreign-entity document store. Regulation: IRC 4945 expenditure responsibility, IRS equivalency rules, OFAC. Human gate: grants officer and counsel approve.
 - **Problem and today's workflow:** Staff collect foreign charity documents, compare governance and charitable-purpose requirements to US equivalents, and draft a determination memo.
