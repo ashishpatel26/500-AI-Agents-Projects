@@ -344,9 +344,9 @@ See [CONTRIBUTION.md](CONTRIBUTION.md) for full requirements (metadata.yaml, req
 
 ## Star History
 
-[![Star History Chart](images/star-history.svg)](https://star-history.com/#ashishpatel26/500-AI-Agents-Projects&Date)
+[![Star History Chart](https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/star-chart/star-history.svg)](https://star-history.com/#ashishpatel26/500-AI-Agents-Projects&Date)
 
-<sub>Regenerated weekly from the GitHub API by [`.github/workflows/star-history.yml`](.github/workflows/star-history.yml). Click the chart for the interactive version.</sub>
+<sub>Updates automatically with each new star, using [`.github/workflows/star-history.yml`](.github/workflows/star-history.yml). Click the chart for the interactive version.</sub>
 
 ---
 

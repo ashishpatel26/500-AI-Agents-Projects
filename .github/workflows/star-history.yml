@@ -1,16 +1,22 @@
 name: Star History
 
+# The chart lives on its own branch, star-chart: main is protected, so a push
+# there is rejected, and this keeps a commit per star out of its history.
 on:
+  watch:
+    types: [started]  # fires on every new star
   schedule:
-    - cron: '30 2 * * 1'  # Mondays, 02:30 UTC
+    - cron: '30 2 * * *'  # daily, to catch unstars and log the day's total
   workflow_dispatch:
 
 permissions:
   contents: write
 
+# During a burst of stars, let the current run finish and keep only the newest
+# waiting run: it reads the latest total anyway.
 concurrency:
   group: star-history
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   regenerate:
@@ -25,20 +31,29 @@ jobs:
       - name: Verify the generator still works
         run: node scripts/star-history.mjs --self-check
 
+      # Fails rather than reseeding if the branch exists but cannot be fetched:
+      # history.json holds daily totals that GitHub cannot give us again.
+      - name: Load the star log
+        run: |
+          mkdir -p "$RUNNER_TEMP/chart"
+          refs="$(git ls-remote --heads origin star-chart)"
+          if [ -n "$refs" ]; then
+            git fetch --depth=1 origin star-chart
+            git show FETCH_HEAD:history.json > "$RUNNER_TEMP/chart/history.json"
+          fi
+
       - name: Regenerate chart
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: node scripts/star-history.mjs "$GITHUB_REPOSITORY" images/star-history.svg
+        run: node scripts/star-history.mjs "$GITHUB_REPOSITORY" "$RUNNER_TEMP/chart/star-history.svg" "$RUNNER_TEMP/chart/history.json"
 
-      - name: Commit if the chart changed
+      - name: Publish to the star-chart branch
         run: |
-          if git diff --quiet -- images/star-history.svg; then
-            echo "No change in star history, nothing to commit."
-            exit 0
-          fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add images/star-history.svg
-          # Signed off so the DCO check stays satisfied on any PR that includes this.
-          git commit -s -m "chore: refresh star history chart [skip ci]"
-          git push
+          git checkout --orphan star-chart-new
+          git rm -rfq --cached .
+          cp "$RUNNER_TEMP/chart/star-history.svg" "$RUNNER_TEMP/chart/history.json" .
+          git add -f star-history.svg history.json
+          git commit -q -m "chore: refresh star history chart"
+          git push --force origin HEAD:star-chart

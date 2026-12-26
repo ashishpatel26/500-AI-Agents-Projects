@@ -10,17 +10,25 @@
  * points describe the shape as well as tens of thousands would. That keeps this
  * to ~40 API calls instead of ~350.
  *
- *   GITHUB_TOKEN=... node scripts/star-history.mjs owner/repo images/star-history.svg
+ * GitHub refuses to list stargazers past the 40,000th, so sampling only seeds
+ * the curve. Each run then logs the exact current total in the history file,
+ * which is what draws everything after that - at one API call per run.
+ *
+ *   GITHUB_TOKEN=... node scripts/star-history.mjs owner/repo star-history.svg history.json
  *   node scripts/star-history.mjs --self-check
  */
 
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
 const API = 'https://api.github.com';
 const SAMPLES = 40;
+const MAX_LISTED = 40000; // stargazers beyond this return HTTP 422
+const FRAMES = 60; // steps in the count-up
 const W = 800, H = 400;
+const STAR = 'M0-12 3.5-4 12-3.7 5.3 1.5 7.6 10 0 5.2-7.6 10-5.3 1.5-12-3.7-3.5-4z';
+const LOOP_S = 12, DRAW_PCT = 55; // animation: loop length, share spent drawing
 const PAD_L = 70, PAD_R = 30, PAD_T = 30, PAD_B = 50;
 
 async function get(url, token, accept = 'application/vnd.github+json') {
@@ -40,9 +48,8 @@ async function get(url, token, accept = 'application/vnd.github+json') {
 // (like /repos/{repo}) is undocumented behaviour we shouldn't rely on.
 const STAR_JSON = 'application/vnd.github.star+json';
 
-export async function fetchPoints(repo, token, samples = SAMPLES) {
-  const meta = await get(`${API}/repos/${repo}`, token);
-  const total = meta.stargazers_count;
+export async function fetchPoints(repo, token, stars, samples = SAMPLES) {
+  const total = Math.min(stars, MAX_LISTED);
   if (!total) return [];
 
   // Evenly spaced 1-based indices, always including the first and last star.
@@ -62,8 +69,7 @@ export async function fetchPoints(repo, token, samples = SAMPLES) {
     try {
       page = await get(`${API}/repos/${repo}/stargazers?per_page=1&page=${n}`, token, STAR_JSON);
     } catch (e) {
-      // GitHub caps deep pagination on some endpoints. A gap mid-curve is
-      // survivable, so skip rather than abort the whole run.
+      // A gap mid-curve is survivable, so skip rather than abort the whole run.
       console.error(`  skip index ${n}: ${e.message}`);
       continue;
     }
@@ -73,6 +79,12 @@ export async function fetchPoints(repo, token, samples = SAMPLES) {
 
   points.sort((a, b) => a[0] - b[0]);
   return points;
+}
+
+/** Log today's exact total, replacing any earlier reading from the same UTC day. */
+export function record(points, total, now) {
+  const day = (d) => d.toISOString().slice(0, 10);
+  return [...points.filter(([d]) => day(d) !== day(now)), [now, total]];
 }
 
 /** Round the axis maximum up to a readable step (1/2/2.5/5 x 10^n). */
@@ -124,7 +136,39 @@ export function renderSvg(points, repo) {
     return `<text x="${px(d).toFixed(1)}" y="${H - PAD_B + 22}" class="lbl" text-anchor="middle">${monthYear(d)}</text>`;
   }).join('\n');
 
-  const stars = points[points.length - 1][1].toLocaleString('en-US');
+  // One loop: the star climbs the curve while a clip uncovers the line behind
+  // it, then the finished chart holds. Both run linearly on x so they stay in
+  // step. Unanimated, the SVG is the complete chart (prefers-reduced-motion).
+  const at = (d) => (((d - t0) / span) * DRAW_PCT).toFixed(2);
+  const pos = ([d, v]) => `translate(${px(d).toFixed(1)}px,${py(v).toFixed(1)}px)`;
+  const last = points[points.length - 1];
+  const climb = points.map((p) => `${at(p[0])}%{transform:${pos(p)}}`).join('') + `100%{transform:${pos(last)}}`;
+
+  // Each axis step the curve has passed pops in as the star reaches it.
+  const passed = ticks.slice(1).map((t) => points.find(([, v]) => v >= t)).filter(Boolean);
+  const pops = passed.map(([d], i) =>
+    `@keyframes m${i}{0%,${at(d)}%{transform:scale(0)}${(+at(d) + 3).toFixed(2)}%{transform:scale(1.5)}${(+at(d) + 5).toFixed(2)}%,100%{transform:scale(1)}}`
+  ).join('\n  ');
+  const marks = passed.map(([d, v], i) => {
+    const x = px(d).toFixed(1), y = py(v).toFixed(1);
+    return `<g class="an" style="animation-name:m${i};transform-origin:${x}px ${y}px"><circle cx="${x}" cy="${y}" r="5" class="mk"/><text x="${(+x - 10).toFixed(1)}" y="${(+y - 8).toFixed(1)}" class="ttl" text-anchor="end">${fmt(ticks[i + 1])}</text></g>`;
+  }).join('\n');
+
+  const stars = last[1].toLocaleString('en-US');
+
+  // The counter is a strip of numbers behind a one-line window. It steps in time
+  // with the star, reading each value off the curve at the star's position.
+  const valueAt = (t) => {
+    const i = points.findIndex(([d]) => d >= t);
+    if (i <= 0) return points[Math.max(i, 0)][1];
+    const [[d0, v0], [d1, v1]] = [points[i - 1], points[i]];
+    return Math.round(v0 + ((v1 - v0) * (t - d0)) / Math.max(d1 - d0, 1));
+  };
+  const counts = Array.from({ length: FRAMES }, (_, i) =>
+    i === FRAMES - 1 ? last[1] : valueAt(new Date(t0.getTime() + (span * i) / (FRAMES - 1))));
+  const strip = counts.map((n, i) => `<text x="126" y="${102 + i * 50}" class="cn">${n.toLocaleString('en-US')}</text>`).join('');
+  const roll = counts.map((_, i) => `${((i / (FRAMES - 1)) * DRAW_PCT).toFixed(2)}%{transform:translateY(${-50 * i}px)}`).join('')
+    + `100%{transform:translateY(${-50 * (FRAMES - 1)}px)}`;
   const updated = `${new Date().getUTCDate()} ${monthYear(new Date())}`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Star history for ${repo}">
@@ -134,14 +178,34 @@ export function renderSvg(points, repo) {
   .ttl{fill:#1f2328;font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
   .ln{fill:none;stroke:#ffc107;stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
   .ar{fill:#ffc107;opacity:.15}
+  .mk{fill:#ffffff;stroke:#ffc107;stroke-width:2.5} .st{fill:#ffc107;stroke:#ffffff;stroke-width:1.5;stroke-linejoin:round}
+  .an{animation:${LOOP_S}s linear infinite}
+  .rv{animation-name:reveal;transform-origin:${PAD_L}px 0} .cl{animation-name:climb}
+  .cn{fill:#1f2328;font:700 38px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+  .ro{animation-name:roll;animation-timing-function:step-end}
+  .pu{animation:pulse 1.5s ease-in-out infinite}
+  @keyframes reveal{0%{transform:scaleX(0)}${DRAW_PCT}%,100%{transform:scaleX(1)}}
+  @keyframes climb{${climb}}
+  @keyframes roll{${roll}}
+  @keyframes pulse{50%{transform:scale(1.25)}}
+  ${pops}
   @media (prefers-color-scheme: dark){
-    .bg{fill:#0d1117} .grid{stroke:#30363d} .lbl{fill:#8b949e} .ttl{fill:#e6edf3}
+    .bg{fill:#0d1117} .grid{stroke:#30363d} .lbl{fill:#8b949e} .ttl,.cn{fill:#e6edf3} .mk{fill:#0d1117} .st{stroke:#0d1117}
   }
+  @media (prefers-reduced-motion: reduce){ .an,.pu{animation:none} }
 </style>
 <rect width="${W}" height="${H}" class="bg"/>
 ${grid}
+<clipPath id="reveal"><rect x="${PAD_L}" y="0" width="${W - PAD_L - PAD_R}" height="${H}" class="an rv"/></clipPath>
+<g clip-path="url(#reveal)">
 <polygon points="${area}" class="ar"/>
 <polyline points="${line}" class="ln"/>
+</g>
+${marks}
+<clipPath id="window"><rect x="80" y="64" width="260" height="50"/></clipPath>
+<path class="st" transform="translate(104 89) scale(1.3)" d="${STAR}"/>
+<g clip-path="url(#window)"><g class="an ro" transform="translate(0 ${-50 * (FRAMES - 1)})">${strip}</g></g>
+<g class="an cl" transform="translate(${px(t1).toFixed(1)} ${py(last[1]).toFixed(1)})"><path class="st pu" d="${STAR}"/></g>
 ${ylab}
 ${xlab}
 <text x="${PAD_L}" y="20" class="ttl">${repo} &#183; ${stars} stars</text>
@@ -163,6 +227,17 @@ function selfCheck() {
   ok(svg.startsWith('<svg'), 'must emit an svg root');
   ok(svg.includes('1,000 stars'), 'final count must be rendered');
   ok(svg.includes('polyline'), 'curve must be drawn');
+
+  ok(svg.includes(`y="${102 + 50 * (FRAMES - 1)}" class="cn">1,000<`), 'counter must finish on the live total');
+  const t1 = new Date('2025-01-01T09:00:00Z');
+  ok(record(pts, 1005, t1).length === 3 && record(pts, 1005, t1)[2][1] === 1005, 'same-day reading is replaced');
+  ok(record(pts, 1005, new Date('2025-01-02T00:00:00Z')).length === 4, 'new day is appended');
+
+  // Animation: the star must finish on the last point, and be switch-off-able.
+  const end = svg.match(/<polyline points="([^"]+)"/)[1].split(' ').pop().split(',');
+  ok(svg.includes(`100%{transform:translate(${end[0]}px,${end[1]}px)}`), 'star must finish on the last point');
+  ok(svg.includes('prefers-reduced-motion'), 'motion must be optional');
+  ok(!svg.includes('NaN') && !renderSvg(pts.slice(0, 1), 'x/y').includes('NaN'), 'no NaN, even with one star');
 
   // Monotonic time must map to monotonic x, and stay inside the plot area.
   const xs = svg.match(/<polyline points="([^"]+)"/)[1]
@@ -190,20 +265,31 @@ async function main() {
   const repo = process.argv[2] || process.env.GITHUB_REPOSITORY;
   const out = process.argv[3] || 'images/star-history.svg';
   if (!repo) {
-    console.error('usage: star-history.mjs owner/repo [out.svg]');
+    console.error('usage: star-history.mjs owner/repo [out.svg] [history.json]');
     return 2;
   }
 
-  console.log(`sampling ${repo} ...`);
-  const points = await fetchPoints(repo, process.env.GITHUB_TOKEN);
+  const token = process.env.GITHUB_TOKEN;
+  const log = process.argv[4];
+  const { stargazers_count: total } = await get(`${API}/repos/${repo}`, token);
+
+  let points;
+  if (log && existsSync(log)) {
+    points = JSON.parse(readFileSync(log, 'utf8')).map(([d, n]) => [new Date(d), n]);
+  } else {
+    console.log(`sampling ${repo} ...`);
+    points = await fetchPoints(repo, token, total);
+  }
   if (!points.length) {
     console.error('no stargazer data returned');
     return 1;
   }
+  points = record(points, total, new Date());
+  if (log) writeFileSync(log, `${JSON.stringify(points)}\n`, 'utf8');
 
   mkdirSync(dirname(out) || '.', { recursive: true });
   writeFileSync(out, renderSvg(points, repo), 'utf8');
-  console.log(`wrote ${out} from ${points.length} sampled points, ${points[points.length - 1][1]} stars`);
+  console.log(`wrote ${out} from ${points.length} points, ${points[points.length - 1][1]} stars`);
   return 0;
 }
 
