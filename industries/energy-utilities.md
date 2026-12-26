@@ -1,10 +1,27 @@
 # Energy & Utilities
 
+<!-- icon: energy -->
+
 <p align="center">
-  <img src="../images/industries/energy.svg" width="160" alt="Energy &amp; Utilities, animated icon">
+  <img src="../images/use-cases/energy-utilities/banner.svg" width="100%" alt="Energy &amp; Utilities: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Generator interconnection study screening and queue management](#1-generator-interconnection-study-screening-and-queue-management) | Transmission engineer |
+| [2. NEPA environmental review drafting and consistency checking for energy infrastructure](#2-nepa-environmental-review-drafting-and-consistency-checking-for-energy-infrastructure) | Agency authors |
+| [3. Lead service line inventory resolution and replacement planning](#3-lead-service-line-inventory-resolution-and-replacement-planning) | Utility director |
+| [4. Utility wildfire mitigation plan evidence assembly](#4-utility-wildfire-mitigation-plan-evidence-assembly) | Safety officer |
+| [5. NERC CIP compliance evidence collection and gap review](#5-nerc-cip-compliance-evidence-collection-and-gap-review) | Compliance officer |
+| [6. Rate case filing support and regulatory data-request response](#6-rate-case-filing-support-and-regulatory-data-request-response) | Subject expert |
+| [7. Distributed energy resource (DER) interconnection application review](#7-distributed-energy-resource-der-interconnection-application-review) | Distribution engineer |
+| [8. Nuclear corrective action program condition-report screening](#8-nuclear-corrective-action-program-condition-report-screening) | Screening committee |
+| [9. Power plant emissions (CEMS) data validation and Part 75 quarterly reporting](#9-power-plant-emissions-cems-data-validation-and-part-75-quarterly-reporting) | Designated representative |
+| [10. Transmission and pipeline right-of-way permit and easement tracking](#10-transmission-and-pipeline-right-of-way-permit-and-easement-tracking) | Land counsel |
 
 ## Overview
 Electric, gas and water utilities and the developers who connect to them spend most effort on regulatory filings, interconnection and permitting studies, asset-inspection records, and compliance evidence for auditors. Manual work concentrates where engineers move data between studies, GIS/asset systems and PDF filings (spreadsheets, shared drives, email), then a licensed or accountable person signs. Timelines are set by tariffs, statutes and regulator data requests, so delay has a direct cost.
@@ -17,6 +34,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 ## Use cases
 
 ### 1. Generator interconnection study screening and queue management
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/1.svg" width="100%" alt="Generator interconnection study screening and queue management. The agent reads: Study reports, Queue data, Power-flow models. It works through: Parse the reports, Run screening cases, Recompute cost shares, Draft deficiency letters. Transmission engineer: certifies before release.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: transmission owners/ISOs and developers; systems: interconnection portal, PSS/E models, queue spreadsheets; FERC Order 2023 study deadlines, penalties for late studies; engineer certifies study results.
 - **Problem and today's workflow:** Planners and developers run cluster studies, allocate network-upgrade costs and re-study after withdrawals, mostly with spreadsheets and PDF reports. Each withdrawal cascades into re-study.
@@ -27,6 +49,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Verified, repos checked: none listed, search run
 
 ### 2. NEPA environmental review drafting and consistency checking for energy infrastructure
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/2.svg" width="100%" alt="NEPA environmental review drafting and consistency checking for energy infrastructure. The agent reads: Past impact statements, GIS and species data, Public comments. It works through: Find precedents, Draft cited sections, Cluster comments, Flag inconsistencies. Agency authors: own and sign the record.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: federal agencies (FERC, DOE, BLM) and consultants for pipelines, transmission, solar; systems: EIS documents, GIS, species databases, comment-management tools; Administrative Procedure Act litigation exposure; agency decision-maker signs.
 - **Problem and today's workflow:** Staff assemble EIS text from specialist studies and prior documents, and match thousands of public comments to consistent responses.
@@ -37,6 +64,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 3. Lead service line inventory resolution and replacement planning
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/3.svg" width="100%" alt="Lead service line inventory resolution and replacement planning. The agent reads: Service line records, Permit archives, Material predictions. It works through: Reconcile records, Rank digs to verify, Draft public notices. Utility director: approves the plan.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: water utilities; systems: GIS, CIS/billing, permit archives, work-order system; LCRI requires inventories and replacement plans, public notice; utility director and state agency approve.
 - **Problem and today's workflow:** Engineers classify "unknown" material service lines using records, historical permits and field verification, then schedule excavations.
@@ -47,6 +79,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 4. Utility wildfire mitigation plan evidence assembly
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/4.svg" width="100%" alt="Utility wildfire mitigation plan evidence assembly. The agent reads: Vegetation inspections, Asset records, Weather data. It works through: Pull the metrics, Fill the plan tables, Track data requests, Draft the narrative. Safety officer: signs the plan.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: California electric utilities; systems: GIS, vegetation inspection database, LiDAR, weather data, EAM; Energy Safety review and data requests; safety officer signs.
 - **Problem and today's workflow:** Teams compile annual plan updates from risk models, inspection results and progress metrics, then answer regulator data requests.
@@ -57,6 +94,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 5. NERC CIP compliance evidence collection and gap review
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/5.svg" width="100%" alt="NERC CIP compliance evidence collection and gap review. The agent reads: Asset inventory, Patch and access tools, Security tickets. It works through: Query each system, Assemble evidence, Flag missed deadlines. Compliance officer: reviews each packet.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: bulk-electric-system owners/operators; systems: asset inventory/CMDB, patch tools, access-control and ticketing systems, SIEM; NERC CIP audits by regional entities with monetary penalties; compliance officer attests.
 - **Problem and today's workflow:** Analysts hand-collect screenshots, logs and tickets to prove patch evaluation, access reviews and baseline changes across thousands of cyber assets.
@@ -67,6 +109,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (description only)
 
 ### 6. Rate case filing support and regulatory data-request response
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/6.svg" width="100%" alt="Rate case filing support and regulatory data-request response. The agent reads: Prior responses, Ledger data, Rate testimony. It works through: Find past exhibits, Query the figures, Draft the answers, Check against testimony. Subject expert: approves and signs testimony.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: investor-owned utilities; systems: general ledger/ERP, FERC Form 1 data, work management, regulator filing portals; commission proceedings with discovery deadlines; regulatory counsel signs testimony.
 - **Problem and today's workflow:** Hundreds of data requests per case require analysts to locate prior responses, pull ledger data and keep answers consistent with testimony.
@@ -77,6 +124,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 7. Distributed energy resource (DER) interconnection application review
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/7.svg" width="100%" alt="Distributed energy resource (DER) interconnection application review. The agent reads: Interconnection requests, Equipment datasheets, Feeder models. It works through: Check completeness, Extract the specs, Run power-flow screens, Draft the reply. Distribution engineer: signs off the decision.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: distribution utilities; systems: application portal, GIS/ADMS feeder model, hosting-capacity maps; IEEE 1547-2018 and state rules (CPUC Rule 21) with timelines; utility engineer approves.
 - **Problem and today's workflow:** Engineers check completeness of solar/storage applications, run supplemental screens against feeder models and request corrections by email.
@@ -87,6 +139,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 8. Nuclear corrective action program condition-report screening
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/8.svg" width="100%" alt="Nuclear corrective action program condition-report screening. The agent reads: Condition reports, Work orders, Past events. It works through: Classify the report, Link similar events, Propose significance. Screening committee: decides the classification.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: nuclear plant operators; systems: CAP database, work orders, procedures; 10 CFR 50 Appendix B requires corrective actions; NRC inspections; screening committee approves classification.
 - **Problem and today's workflow:** Staff screen thousands of condition reports per year for significance, duplicates and trending.
@@ -97,6 +154,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 9. Power plant emissions (CEMS) data validation and Part 75 quarterly reporting
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/9.svg" width="100%" alt="Power plant emissions (CEMS) data validation and Part 75 quarterly reporting. The agent reads: Hourly emissions data, Quality tests, Maintenance records. It works through: Detect gaps, Fill missing data by rule, Pre-check the report. Designated representative: certifies the submission.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: fossil generators; systems: DAHS/CEMS, EPA ECMPS, maintenance records; 40 CFR Part 75 e-reporting with certification by designated representative; false-statement liability.
 - **Problem and today's workflow:** Environmental staff review hourly data, substitute missing data per rules, reconcile QA tests and submit quarterly files.
@@ -107,6 +169,11 @@ Electric, gas and water utilities and the developers who connect to them spend m
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 10. Transmission and pipeline right-of-way permit and easement tracking
+
+<p align="center">
+  <img src="../images/use-cases/energy-utilities/10.svg" width="100%" alt="Transmission and pipeline right-of-way permit and easement tracking. The agent reads: Easement scans, GIS parcels, Permit portals. It works through: Extract the terms, Link to parcels, Flag expirations, Draft notices. Land counsel: approves the notices.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: transmission owners; systems: land-rights database, GIS, permit portals; state/federal permits, audit trail for easements; land agent and counsel approve.
 - **Problem and today's workflow:** Land agents track expiring easements, encroachments and permit conditions across PDFs and county records.

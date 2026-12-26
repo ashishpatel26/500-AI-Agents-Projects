@@ -1,10 +1,26 @@
 # Telecom & Networks
 
+<!-- icon: telecom -->
+
 <p align="center">
-  <img src="../images/industries/telecom.svg" width="160" alt="Telecom &amp; Networks, animated icon">
+  <img src="../images/use-cases/telecom/banner.svg" width="100%" alt="Telecom &amp; Networks: 9 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Network fault root-cause analysis from alarm storms](#1-network-fault-root-cause-analysis-from-alarm-storms) | Network engineer |
+| [2. SIM-swap and port-out fraud authentication](#2-sim-swap-and-port-out-fraud-authentication) | Fraud supervisor |
+| [3. Telecom fraud and revenue-assurance investigation (IRSF, Wangiri, bypass)](#3-telecom-fraud-and-revenue-assurance-investigation-irsf-wangiri-bypass) | Fraud analyst |
+| [4. Broadband availability map challenge adjudication](#4-broadband-availability-map-challenge-adjudication) | Network engineer |
+| [5. Robocall mitigation filing and traceback response](#5-robocall-mitigation-filing-and-traceback-response) | Compliance officer |
+| [6. Legal-demand (subpoena and warrant) response processing](#6-legal-demand-subpoena-and-warrant-response-processing) | Counsel |
+| [7. Network change-request validation](#7-network-change-request-validation) | Change board |
+| [8. Pole-attachment and make-ready application management](#8-pole-attachment-and-make-ready-application-management) | Pole engineer |
+| [9. Outage-reporting (NORS) determination and filing](#9-outage-reporting-nors-determination-and-filing) | Regulatory lead |
 
 ## Overview
 Telecom operators spend manual effort on network operations (alarm triage, change control, energy), subscriber protection (SIM-swap, fraud, robocalls) and regulatory work (outage reporting, broadband maps, legal demands, pole attachments). Work concentrates in NOCs, fraud and revenue-assurance teams, regulatory and legal departments, and network engineering. Networks are safety-relevant, so almost every automated action needs change control and a human approval gate.
@@ -23,6 +39,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 ## Use cases
 
 ### 1. Network fault root-cause analysis from alarm storms
+
+<p align="center">
+  <img src="../images/use-cases/telecom/1.svg" width="100%" alt="Network fault root-cause analysis from alarm storms. The agent reads: Network alarms, Topology map, Change log. It works through: Cluster the alarms, Suggest causes, Test with queries, Propose a fix. Network engineer: approves any config change.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is an operator NOC. Systems: alarm manager, topology/inventory, KPI store, ticketing, change records. Service-level and outage-reporting obligations apply; engineers approve any remediation.
 - **Problem and today's workflow:** NOC engineers triage thousands of correlated RAN, transport and core alarms by hand to find the failing element or recent change.
@@ -33,6 +54,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. SIM-swap and port-out fraud authentication
+
+<p align="center">
+  <img src="../images/use-cases/telecom/2.svg" width="100%" alt="SIM-swap and port-out fraud authentication. The agent reads: SIM change requests, Device signals, Customer history. It works through: Score the request, Choose the check, Hold or release. Fraud supervisor: approves exceptions.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a carrier's retail/care and fraud team. Systems: CRM, SIM/eSIM provisioning, number-portability gateway, device/risk data. FCC 23-95 requires secure authentication and notifications; CPNI privacy rules apply; a fraud supervisor approves exceptions.
 - **Problem and today's workflow:** Agents verify callers before SIM changes or ports; fraudsters social-engineer them. Step-up checks vary by channel.
@@ -43,6 +69,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 3. Telecom fraud and revenue-assurance investigation (IRSF, Wangiri, bypass)
+
+<p align="center">
+  <img src="../images/use-cases/telecom/3.svg" width="100%" alt="Telecom fraud and revenue-assurance investigation (IRSF, Wangiri, bypass). The agent reads: Call records, Number intelligence, Partner contracts. It works through: Confirm the anomaly, Size the loss, Propose a block, Draft the dispute. Fraud analyst: approves the blocks.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a carrier fraud-management team. Systems: CDR/mediation, signalling probes, billing, interconnect contracts. GDPR/CPNI apply; analyst approves blocks and partner disputes.
 - **Problem and today's workflow:** Analysts review anomaly alerts, check number ranges, block routes and negotiate disputes.
@@ -53,6 +84,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only)
 
 ### 4. Broadband availability map challenge adjudication
+
+<p align="center">
+  <img src="../images/use-cases/telecom/4.svg" width="100%" alt="Broadband availability map challenge adjudication. The agent reads: Challenged addresses, Network maps, Subscriber records. It works through: Test serviceability, Gather the proof, Draft the reply. Network engineer: approves each submission.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is an ISP or state broadband office. Systems: GIS, subscriber/billing records, propagation models, FCC BDC portal. False certification carries FCC penalties; an engineer certifies.
 - **Problem and today's workflow:** Staff review location-level challenges and assemble engineering evidence or concede.
@@ -63,6 +99,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 5. Robocall mitigation filing and traceback response
+
+<p align="center">
+  <img src="../images/use-cases/telecom/5.svg" width="100%" alt="Robocall mitigation filing and traceback response. The agent reads: Traceback requests, Call records, Customer identity data. It works through: Trace the call path, Find the source, Draft the response. Compliance officer: approves filings and blocks.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a voice provider compliance team. Systems: Robocall Mitigation Database filings, SBC/CDR logs, traceback portal (ITG), customer KYC. TRACED Act and FCC rules; compliance officer approves filings and blocks.
 - **Problem and today's workflow:** Staff keep RMD filings accurate, answer traceback requests and vet upstream customers.
@@ -73,6 +114,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 6. Legal-demand (subpoena and warrant) response processing
+
+<p align="center">
+  <img src="../images/use-cases/telecom/6.svg" width="100%" alt="Legal-demand (subpoena and warrant) response processing. The agent reads: Subpoenas and warrants, Billing records, Call archive. It works through: Validate the demand, Scope the request, Collect the records, Draft the response. Counsel: approves every release.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a carrier legal-compliance team. Systems: intake queue, CRM/billing, CDR archive, case management. Stored Communications Act and CALEA; counsel approves each release.
 - **Problem and today's workflow:** Analysts validate legal process, scope the data, pull records, redact and respond within deadlines.
@@ -83,6 +129,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 7. Network change-request validation
+
+<p align="center">
+  <img src="../images/use-cases/telecom/7.svg" width="100%" alt="Network change-request validation. The agent reads: Config changes, Network topology, Past incidents. It works through: Compare configs, Map who is affected, Score the risk, Require safety checks. Change board: approves the change.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is operator network operations. Systems: change-management tool, NCM, topology, lab. Outage-reporting duties follow failures; change board approves.
 - **Problem and today's workflow:** Engineers assess change risk, review method-of-procedure steps and set rollback plans manually.
@@ -93,6 +144,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 8. Pole-attachment and make-ready application management
+
+<p align="center">
+  <img src="../images/use-cases/telecom/8.svg" width="100%" alt="Pole-attachment and make-ready application management. The agent reads: Attachment requests, GIS maps, Contractor schedules. It works through: Check completeness, Track the clocks, Escalate overruns. Pole engineer: approves submissions.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a fiber builder or utility. Systems: pole-attachment portal, GIS, permitting, contractor management. FCC timelines apply; engineer approves.
 - **Problem and today's workflow:** Teams track applications, surveys, estimates and make-ready steps manually.
@@ -103,6 +159,11 @@ Telecom operators spend manual effort on network operations (alarm triage, chang
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only)
 
 ### 9. Outage-reporting (NORS) determination and filing
+
+<p align="center">
+  <img src="../images/use-cases/telecom/9.svg" width="100%" alt="Outage-reporting (NORS) determination and filing. The agent reads: Outage timeline, Affected customers, Reporting rules. It works through: Calculate the impact, Check the rules, Draft the report, Track deadlines. Regulatory lead: approves each filing.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is operator regulatory affairs. Systems: ticketing, monitoring, NORS portal. 47 CFR Part 4 sets reporting triggers; regulatory lead approves each filing.
 - **Problem and today's workflow:** Staff decide whether an incident meets thresholds and compile notifications and final reports.

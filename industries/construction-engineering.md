@@ -1,10 +1,26 @@
 # Construction & Engineering
 
+<!-- icon: construction -->
+
 <p align="center">
-  <img src="../images/industries/construction.svg" width="160" alt="Construction &amp; Engineering, animated icon">
+  <img src="../images/use-cases/construction-engineering/banner.svg" width="100%" alt="Construction &amp; Engineering: 9 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Building permit plan-check and resubmittal cycles](#1-building-permit-plan-check-and-resubmittal-cycles) | Licensed plans examiner |
+| [2. RFI and submittal triage across drawings, specs and contracts](#2-rfi-and-submittal-triage-across-drawings-specs-and-contracts) | Project engineer |
+| [3. Delay and entitlement analysis for construction claims](#3-delay-and-entitlement-analysis-for-construction-claims) | Claims expert |
+| [4. Site safety observation and incident triage](#4-site-safety-observation-and-incident-triage) | Competent person |
+| [5. Quantity takeoff and bid estimate from drawings](#5-quantity-takeoff-and-bid-estimate-from-drawings) | Senior estimator |
+| [6. Pay application and lien-waiver compliance review](#6-pay-application-and-lien-waiver-compliance-review) | Project manager |
+| [7. Davis-Bacon certified payroll review](#7-davis-bacon-certified-payroll-review) | Compliance officer |
+| [8. Change-order pricing and entitlement review](#8-change-order-pricing-and-entitlement-review) | Project manager and owner |
+| [9. Closeout, as-built and O&M documentation turnover](#9-closeout-as-built-and-om-documentation-turnover) | Owner's representative |
 
 ## Overview
 Owners, general contractors and engineering firms spend effort on permits, document control (RFIs, submittals, change orders), cost control, payment compliance and safety. Manual work concentrates in reading drawings and specs against codes and contracts, and in compiling evidence for payment, claims and closeout. Most outputs carry legal or contractual consequences, so a licensed or accountable human approves.
@@ -17,6 +33,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 ## Use cases
 
 ### 1. Building permit plan-check and resubmittal cycles
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/1.svg" width="100%" alt="Building permit plan-check and resubmittal cycles. The agent reads: Permit drawings, BIM models, Building codes. It works through: Extract sheet data, Test each code item, Draft cited comments. Licensed plans examiner: issues corrections and approval.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: city permit department or architect/applicant firms. Systems: permit system, PDF/BIM drawings, code libraries. Regulation: adopted building/fire/zoning codes. Human gate: licensed plans examiner issues corrections and approval.
 - **Problem and today's workflow:** Reviewers check sheets against code by hand across departments; applicants cycle through correction rounds.
@@ -27,6 +48,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 2. RFI and submittal triage across drawings, specs and contracts
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/2.svg" width="100%" alt="RFI and submittal triage across drawings, specs and contracts. The agent reads: Drawings and specs, Past RFIs, Project schedule. It works through: Detect conflicts, Draft the RFI, Route it, Track schedule impact. Project engineer: approves the RFI or submittal.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: general contractor. Systems: Procore/ACC, drawings, specs, schedule. Regulation: contractual notice and response clauses. Human gate: project engineer approves RFI/submittal action; engineer of record answers.
 - **Problem and today's workflow:** Engineers hunt for conflicts across documents, write RFIs, route and track responses.
@@ -37,6 +63,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Delay and entitlement analysis for construction claims
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/3.svg" width="100%" alt="Delay and entitlement analysis for construction claims. The agent reads: Schedule updates, Daily logs, Letters and changes. It works through: Compare schedules, Link events to evidence, Draft delay analysis. Claims expert: reviews every citation and signs.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: contractors, owners, claims consultants. Systems: P6/XER schedules, daily logs, correspondence, change orders. Regulation: contract notice provisions; expert admissibility. Human gate: expert/attorney signs.
 - **Problem and today's workflow:** Consultants reconstruct schedule updates and assign delay responsibility across thousands of documents.
@@ -47,6 +78,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 4. Site safety observation and incident triage
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/4.svg" width="100%" alt="Site safety observation and incident triage. The agent reads: Site photos, Inspection apps, OSHA rules. It works through: Classify hazards, Cite the rule, Assign the action, Follow up. Competent person: signs corrective actions.">
+</p>
+
 - **Tier:** B | Enterprise: pass
 - **Enterprise check:** Buyer: contractor EHS. Systems: inspection apps, photos, incident logs, schedule. Regulation: OSHA 29 CFR 1926 (Subpart M); recordkeeping 1904. Human gate: competent person signs corrective actions.
 - **Problem and today's workflow:** Safety managers review photos and reports, write JHAs and track actions.
@@ -57,6 +93,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 5. Quantity takeoff and bid estimate from drawings
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/5.svg" width="100%" alt="Quantity takeoff and bid estimate from drawings. The agent reads: Drawings and BIM, Cost databases, Vendor quotes. It works through: Extract quantities, Price the items, Flag assumptions. Senior estimator: signs the bid.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: contractor estimating. Systems: drawings/BIM, cost databases, vendor quotes. Regulation: bid is binding. Human gate: senior estimator signs bid.
 - **Problem and today's workflow:** Estimators measure quantities manually and price from quotes.
@@ -67,6 +108,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Pay application and lien-waiver compliance review
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/6.svg" width="100%" alt="Pay application and lien-waiver compliance review. The agent reads: Pay applications, Schedule of values, Lien waivers. It works through: Check percent complete, Verify retainage, Check waivers, Draft the memo. Project manager: approves payment with accounting.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: GC finance / owner. Systems: ERP job cost, project management, schedule of values, subcontract ledger. Regulation: state prompt-payment and lien statutes; AIA G702/G703. Human gate: project manager and accountant approve payment.
 - **Problem and today's workflow:** Staff reconcile subs' billings to SOV, stored materials, change orders and waivers before releasing payment.
@@ -77,6 +123,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Verified, repos checked: none listed, search run
 
 ### 7. Davis-Bacon certified payroll review
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/7.svg" width="100%" alt="Davis-Bacon certified payroll review. The agent reads: Payroll export, Wage determinations, Worker roles. It works through: Classify workers, Compare wage rates, Flag shortfalls, Draft the statement. Compliance officer: signs the payroll statement.">
+</p>
+
 - **Tier:** B | Enterprise: pass
 - **Enterprise check:** Buyer: contractors and agencies on federal work. Systems: payroll, SAM.gov wage determinations, WH-347. Regulation: Davis-Bacon Act; 2023 final rule. Human gate: compliance officer signs payroll statements.
 - **Problem and today's workflow:** Staff match worker classifications and hours to wage determinations and fringe benefits weekly.
@@ -87,6 +138,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Corrected, repos checked: none listed, search run
 
 ### 8. Change-order pricing and entitlement review
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/8.svg" width="100%" alt="Change-order pricing and entitlement review. The agent reads: Change-order requests, Contract clauses, Pricing database. It works through: Check the notice, Link to the scope, Test the markup, Draft a recommendation. Project manager and owner: approve the change.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: GC and owner. Systems: project management, contracts, cost ledger, schedule. Regulation: contract change clauses. Human gate: PM and owner approve.
 - **Problem and today's workflow:** Staff verify scope, notice timing, markup and time impact of proposed changes.
@@ -97,6 +153,11 @@ Owners, general contractors and engineering firms spend effort on permits, docum
 - **Verification:** 2026-11-06, Verified, repos checked: none listed, search run
 
 ### 9. Closeout, as-built and O&M documentation turnover
+
+<p align="center">
+  <img src="../images/use-cases/construction-engineering/9.svg" width="100%" alt="Closeout, as-built and O&amp;M documentation turnover. The agent reads: Closeout specs, Submittal log, Warranty records. It works through: List required documents, Match the files, Chase what is missing, Draft the package. Owner's representative: accepts the turnover.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: GC and owner. Systems: document control, commissioning records, submittal log, warranty tracker. Regulation: contract closeout requirements; permit sign-offs. Human gate: owner's representative accepts.
 - **Problem and today's workflow:** Teams assemble warranties, manuals, as-builts and test records against spec requirements before final payment.

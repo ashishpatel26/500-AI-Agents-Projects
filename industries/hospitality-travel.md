@@ -1,10 +1,27 @@
 # Hospitality & Travel
 
+<!-- icon: hospitality -->
+
 <p align="center">
-  <img src="../images/industries/hospitality.svg" width="160" alt="Hospitality &amp; Travel, animated icon">
+  <img src="../images/use-cases/hospitality-travel/banner.svg" width="100%" alt="Hospitality &amp; Travel: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Airline irregular operations (IROPS) passenger rebooking](#1-airline-irregular-operations-irops-passenger-rebooking) | Duty manager |
+| [2. EU261/UK261 and DOT compensation claim adjudication](#2-eu261uk261-and-dot-compensation-claim-adjudication) | Claims reviewer |
+| [3. Short-term rental registration compliance (EU 2024/1028)](#3-short-term-rental-registration-compliance-eu-20241028) | Compliance reviewer |
+| [4. Baggage irregularity tracing and claims (WorldTracer)](#4-baggage-irregularity-tracing-and-claims-worldtracer) | Claims handler |
+| [5. BSP settlement and agency debit memo (ADM) dispute handling](#5-bsp-settlement-and-agency-debit-memo-adm-dispute-handling) | Agency accountant |
+| [6. Aviation emissions MRV (EU ETS / CORSIA)](#6-aviation-emissions-mrv-eu-ets--corsia) | Verifier |
+| [7. Multi-site food-safety compliance and inspection remediation](#7-multi-site-food-safety-compliance-and-inspection-remediation) | Food-safety manager |
+| [8. Corporate travel policy compliance and expense reconciliation](#8-corporate-travel-policy-compliance-and-expense-reconciliation) | Travel manager |
+| [9. OTA virtual-card chargeback and dispute response for hotels](#9-ota-virtual-card-chargeback-and-dispute-response-for-hotels) | Hotel finance team |
+| [10. Border-system disruption planning (EU Entry/Exit System)](#10-border-system-disruption-planning-eu-entryexit-system) | Operations manager |
 
 ## Overview
 Airlines, hotels, tour operators and corporate travel managers spend effort on irregular operations, passenger-rights claims, settlement and reconciliation between carriers, agencies and platforms, and compliance reporting. Manual work concentrates in cross-system case handling (PSS, PMS, GDS, payments) where rules differ by jurisdiction and every payout or rejection must be explainable.
@@ -17,6 +34,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 ## Use cases
 
 ### 1. Airline irregular operations (IROPS) passenger rebooking
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/1.svg" width="100%" alt="Airline irregular operations (IROPS) passenger rebooking. The agent reads: Disruption feed, Passenger bookings, Seat inventory. It works through: Read the disruption, Find rebook options, Check entitlements, Draft the offers. Duty manager: approves exceptions.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: airline OCC/customer ops. Systems: PSS, crew/aircraft recovery, partner inventory, hotel/meal vouchers. Regulation: DOT refund rule, EU261 care duties, crew duty limits. Human gate: duty manager approves policy exceptions and mass rebook plans.
 - **Problem and today's workflow:** After cancellations, agents and controllers rebook thousands of passengers across flights, partners and hotels under fare and entitlement rules.
@@ -27,6 +49,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. EU261/UK261 and DOT compensation claim adjudication
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/2.svg" width="100%" alt="EU261/UK261 and DOT compensation claim adjudication. The agent reads: Flight logs, Weather records, Passenger claims. It works through: Pull actual times, Apply the rules, Draft the decision. Claims reviewer: approves every rejection.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (dated enforcement event, no claim volume or dollar figure)
 - **Enterprise check:** Buyer: airline customer relations. Systems: flight ops logs, weather/maintenance records, CRM. Regulation: EU261, UK CAA enforcement, GDPR. Human gate: reviewer approves every rejection.
 - **Problem and today's workflow:** Handlers establish arrival delay, distance band and "extraordinary circumstances" evidence, then pay or reject with reasons.
@@ -37,6 +64,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Short-term rental registration compliance (EU 2024/1028)
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/3.svg" width="100%" alt="Short-term rental registration compliance (EU 2024/1028). The agent reads: Property listings, National registers, Host details. It works through: Match the addresses, Validate the numbers, Draft host notices. Compliance reviewer: approves any delisting.">
+</p>
+
 - **Tier:** B Enterprise: needs figure
 - **Enterprise check:** Buyer: platform, property manager or tourism authority. Systems: national registers, listing databases. Regulation: Regulation (EU) 2024/1028 from 20 May 2026. Human gate: review before suspension.
 - **Problem and today's workflow:** Staff match listings to registration numbers and flag invalid ones across jurisdictions.
@@ -47,6 +79,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 4. Baggage irregularity tracing and claims (WorldTracer)
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/4.svg" width="100%" alt="Baggage irregularity tracing and claims (WorldTracer). The agent reads: Tracing files, Bag scans, Passenger claims. It works through: Match files to scans, Draft delivery orders, Assess the claim. Claims handler: approves payments.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: airline/handler baggage services. Systems: WorldTracer, DCS bag tags, claims/finance. Regulation: Montreal Convention liability limits. Human gate: claims handler approves payments.
 - **Problem and today's workflow:** Agents match files, contact passengers, authorize delivery and settle claims.
@@ -57,6 +94,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. BSP settlement and agency debit memo (ADM) dispute handling
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/5.svg" width="100%" alt="BSP settlement and agency debit memo (ADM) dispute handling. The agent reads: Debit memos, Ticket records, Fare data. It works through: Find the ticket data, Test the reason, Draft the dispute. Agency accountant: approves and files.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: airline revenue accounting or travel agency. Systems: BSPlink, ticketing/PSS, GDS. Regulation: IATA Resolution 850m. Human gate: accountant approves disputes/acceptances.
 - **Problem and today's workflow:** Staff examine ADMs against fare rules and tickets and file disputes within short windows.
@@ -67,6 +109,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Aviation emissions MRV (EU ETS / CORSIA)
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/6.svg" width="100%" alt="Aviation emissions MRV (EU ETS / CORSIA). The agent reads: Fuel records, Flight logs, Emissions registries. It works through: Match fuel to flights, Flag the gaps, Draft the report. Verifier: signs with the compliance lead.">
+</p>
+
 - **Tier:** B Enterprise: needs figure
 - **Enterprise check:** Buyer: airline sustainability/finance. Systems: flight ops fuel data, registries. Regulation: EU ETS MRV, CORSIA (19-month MRV cycle). Human gate: verifier and compliance lead sign.
 - **Problem and today's workflow:** Analysts reconcile fuel uplift and flight lists into annual emissions reports.
@@ -77,6 +124,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Corrected (search excerpt), repos checked yes
 
 ### 7. Multi-site food-safety compliance and inspection remediation
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/7.svg" width="100%" alt="Multi-site food-safety compliance and inspection remediation. The agent reads: Temperature sensors, Inspection reports, QA tools. It works through: Collect the logs, Rank the risks, Draft action plans. Food-safety manager: closes the actions.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (public-health counts, no operator-level dollar figure)
 - **Enterprise check:** Buyer: hotel/restaurant group. Systems: temperature sensors, inspection reports, QA tools. Regulation: FDA Food Code, HACCP. Human gate: food-safety manager closes actions.
 - **Problem and today's workflow:** Managers track logs and inspection findings across sites.
@@ -87,6 +139,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 8. Corporate travel policy compliance and expense reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/8.svg" width="100%" alt="Corporate travel policy compliance and expense reconciliation. The agent reads: Travel bookings, Expense reports, Card feeds. It works through: Match trips to expenses, Flag leakage, Draft traveler queries. Travel manager: approves exceptions.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (survey percentages, no dollar figure)
 - **Enterprise check:** Buyer: corporate travel manager. Systems: TMC booking data, expense (Concur), card feeds. Regulation: audit, duty of care, tax. Human gate: manager approves exceptions.
 - **Problem and today's workflow:** Staff match bookings to receipts and chase out-of-policy trips.
@@ -97,6 +154,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Verified (search excerpt), repos checked yes
 
 ### 9. OTA virtual-card chargeback and dispute response for hotels
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/9.svg" width="100%" alt="OTA virtual-card chargeback and dispute response for hotels. The agent reads: Hotel bookings, Payment records, Travel site portal. It works through: Assemble the evidence, Map the reason code, Draft the rebuttal. Hotel finance team: approves and submits.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: hotel finance. Systems: PMS, payments, OTA extranet. Regulation: PCI-DSS, card-network rules. Human gate: finance approves responses.
 - **Problem and today's workflow:** Staff gather folios and no-show proof per network deadline.
@@ -107,6 +169,11 @@ Airlines, hotels, tour operators and corporate travel managers spend effort on i
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 10. Border-system disruption planning (EU Entry/Exit System)
+
+<p align="center">
+  <img src="../images/use-cases/hospitality-travel/10.svg" width="100%" alt="Border-system disruption planning (EU Entry/Exit System). The agent reads: Border queue feeds, Flight schedules, Booking data. It works through: Combine the feeds, Propose new timings, Draft the notices. Operations manager: approves re-timings.">
+</p>
+
 - **Tier:** B Enterprise: needs figure
 - **Enterprise check:** Buyer: airport, airline, tour operator. Systems: queue feeds, flight/booking data. Regulation: passenger-rights duty of care, GDPR. Human gate: ops manager approves re-timings.
 - **Problem and today's workflow:** Teams forecast queues and rebook connections with patchy data.

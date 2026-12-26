@@ -1,10 +1,27 @@
 # Retail & E-commerce
 
+<!-- icon: e-commerce -->
+
 <p align="center">
-  <img src="../images/industries/e-commerce.svg" width="160" alt="Retail &amp; E-commerce, animated icon">
+  <img src="../images/use-cases/retail-ecommerce/banner.svg" width="100%" alt="Retail &amp; E-commerce: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Returns processing and returns-fraud adjudication](#1-returns-processing-and-returns-fraud-adjudication) | Returns specialist |
+| [2. Card-payment chargeback representment](#2-card-payment-chargeback-representment) | Disputes analyst |
+| [3. EU GPSR marketplace product-safety compliance](#3-eu-gpsr-marketplace-product-safety-compliance) | Compliance officer |
+| [4. Store inventory shrink and record-accuracy investigation](#4-store-inventory-shrink-and-record-accuracy-investigation) | Store investigator |
+| [5. Counterfeit and IP notice-and-takedown handling for marketplaces](#5-counterfeit-and-ip-notice-and-takedown-handling-for-marketplaces) | Counsel |
+| [6. Vendor deduction and OTIF fine dispute](#6-vendor-deduction-and-otif-fine-dispute) | Finance team |
+| [7. Product recall execution and effectiveness tracking](#7-product-recall-execution-and-effectiveness-tracking) | Recall coordinator |
+| [8. High-volume seller verification (INFORM Consumers Act)](#8-high-volume-seller-verification-inform-consumers-act) | Compliance lead |
+| [9. Product chemical-restriction and Prop 65 compliance](#9-product-chemical-restriction-and-prop-65-compliance) | Compliance lead |
+| [10. FSMA 204 food traceability record assembly](#10-fsma-204-food-traceability-record-assembly) | QA lead |
 
 ## Overview
 Retailers and marketplaces spend manual effort on exceptions: returns that may be fraudulent, disputed card payments, supplier deductions, product-safety and chemical rules, seller verification and recalls. Work concentrates in loss prevention, payments/dispute operations, vendor compliance, trust-and-safety and regulatory-affairs teams. Each case needs evidence pulled from several systems (order, carrier, payment, catalog, ERP), and many have regulatory clocks or financial penalties.
@@ -23,6 +40,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 ## Use cases
 
 ### 1. Returns processing and returns-fraud adjudication
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/1.svg" width="100%" alt="Returns processing and returns-fraud adjudication. The agent reads: Order history, Return scans, Item photos. It works through: Gather the signals, Compare the items, Recommend an action. Returns specialist: approves any denial.">
+</p>
+
 - **Tier:** B (fraud scoring is a model; agent assembles evidence and routes borderline cases). Enterprise: pass
 - **Enterprise check:** Buyer is a retailer's returns/loss-prevention team. Systems: OMS, POS receipts, carrier scans, WMS inspection, CRM. Consumer-protection and anti-discrimination law require explainable denials; a reviewer approves denials and account actions.
 - **Problem and today's workflow:** Analysts check receipts, serial numbers, return history and condition photos to separate wardrobing, receipt fraud and bracketing from legitimate returns, and decide refund, restock or deny.
@@ -33,6 +55,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 2. Card-payment chargeback representment
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/2.svg" width="100%" alt="Card-payment chargeback representment. The agent reads: Dispute notices, Delivery tracking, Payment logs. It works through: Classify the dispute, Collect evidence, Draft the rebuttal, Track the outcome. Disputes analyst: approves high-value cases.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a merchant's dispute team or PSP. Systems: OMS, carrier tracking, payment gateway (3DS/AVS logs), CRM, network dispute portals. Card-scheme rules set reason codes and deadlines; PCI DSS governs data; analyst approves high-value submissions.
 - **Problem and today's workflow:** Analysts map each reason code to required evidence, pull delivery proof, device/IP data and customer messages, and upload a packet before the response window closes.
@@ -43,6 +70,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 3. EU GPSR marketplace product-safety compliance
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/3.svg" width="100%" alt="EU GPSR marketplace product-safety compliance. The agent reads: Safety alerts, Product listings, Seller records. It works through: Match alerts to listings, Draft the notices, Queue removals. Compliance officer: approves removals.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a marketplace trust-and-safety/compliance team. Systems: listing database, Safety Gate feed, seller records, case management. Regulation (EU) 2023/988 and DSA notice-and-action; compliance officer approves takedowns.
 - **Problem and today's workflow:** Staff monitor Safety Gate alerts, search for matching or identical listings, request missing trader and safety data, and respond to authority orders.
@@ -53,6 +85,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 4. Store inventory shrink and record-accuracy investigation
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/4.svg" width="100%" alt="Store inventory shrink and record-accuracy investigation. The agent reads: Sales records, Stock counts, Receiving logs. It works through: Pick top variances, Drill into the cause, Separate error from loss, Write the case file. Store investigator: decides HR or legal steps.">
+</p>
+
 - **Tier:** B. Enterprise: pass
 - **Enterprise check:** Buyer is a retailer's loss-prevention/inventory-control team. Systems: POS, ERP inventory, receiving, cycle counts, CCTV/case management. Employment and biometric/CCTV privacy law (e.g. BIPA) apply; HR/legal approve action.
 - **Problem and today's workflow:** Analysts trace shrink to theft, process errors, vendor fraud or record errors by joining POS voids, receiving and counts.
@@ -63,6 +100,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 5. Counterfeit and IP notice-and-takedown handling for marketplaces
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/5.svg" width="100%" alt="Counterfeit and IP notice-and-takedown handling for marketplaces. The agent reads: Rights-holder claims, Product listings, Seller history. It works through: Validate the claim, Match the listing, Propose an action, Log the case. Counsel: approves terminations and disputes.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a marketplace IP/trust team or a brand-protection team. Systems: listing platform, rights-holder portals, seller records, case management. DMCA/Lanham Act and DSA procedures with due-process steps; counsel approves repeat-infringer actions.
 - **Problem and today's workflow:** Analysts validate rights-holder claims, match listings, remove or reject, and handle counter-notices.
@@ -73,6 +115,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (description and metadata only for Logalyze)
 
 ### 6. Vendor deduction and OTIF fine dispute
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/6.svg" width="100%" alt="Vendor deduction and OTIF fine dispute. The agent reads: Retailer deductions, Shipping notices, Delivery proof. It works through: Match the deduction, Test its validity, Assemble the proof, Draft the dispute. Finance team: approves each dispute.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a consumer-goods supplier's order-to-cash team. Systems: ERP/AR, EDI (856 ASN, 810), retailer vendor portals, carrier PODs. Retailer compliance programs and contracts set fines and dispute windows; finance approves disputes and write-offs.
 - **Problem and today's workflow:** Analysts reconcile deductions to POs, ASNs and delivery receipts, and file disputes inside portal deadlines.
@@ -83,6 +130,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 7. Product recall execution and effectiveness tracking
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/7.svg" width="100%" alt="Product recall execution and effectiveness tracking. The agent reads: Recall feed, Lots by store, Customer records. It works through: Scope the recall, Block sales, Draft the notices, Report progress. Recall coordinator: approves the notices.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a retailer's quality/regulatory team. Systems: POS, loyalty/CRM, ERP lot data, supplier portals, regulator portals. CPSC and FDA obligations require notices and records; recall coordinator approves communications.
 - **Problem and today's workflow:** Teams map recalled SKUs and lots to stores and customers, block sales at POS, send notices and track returns and regulator reports.
@@ -93,6 +145,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 8. High-volume seller verification (INFORM Consumers Act)
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/8.svg" width="100%" alt="High-volume seller verification (INFORM Consumers Act). The agent reads: Seller sales totals, Identity checks, Tax ID checks. It works through: Detect the threshold, Request the details, Verify the seller, Escalate mismatches. Compliance lead: approves suspensions.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is an online marketplace compliance team. Systems: seller onboarding, payments/payout, KYC providers, tax-ID checks. INFORM Act (2023) with FTC and state enforcement; compliance lead approves suspensions.
 - **Problem and today's workflow:** Analysts detect sellers crossing 200 sales / $5,000 revenue, collect bank, tax and contact data, verify it, require annual certification and suspend non-responders.
@@ -103,6 +160,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 9. Product chemical-restriction and Prop 65 compliance
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/9.svg" width="100%" alt="Product chemical-restriction and Prop 65 compliance. The agent reads: Lab test reports, Chemical lists, Product data. It works through: Extract the results, Compare to the list, Recommend a warning. Compliance lead: approves every warning.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a retailer's regulatory/product-compliance team. Systems: PIM, supplier test reports, ERP, labeling systems. Prop 65 warning duty and 60-day notice litigation; compliance lead approves warnings and product holds.
 - **Problem and today's workflow:** Analysts read supplier lab reports, compare substances to Prop 65 and other restricted lists, add warnings and respond to notices.
@@ -113,6 +175,11 @@ Retailers and marketplaces spend manual effort on exceptions: returns that may b
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only)
 
 ### 10. FSMA 204 food traceability record assembly
+
+<p align="center">
+  <img src="../images/use-cases/retail-ecommerce/10.svg" width="100%" alt="FSMA 204 food traceability record assembly. The agent reads: Lot and receiving data, Supplier records, Shipping logs. It works through: Trace the lot, Find the gaps, Request the data, Package the records. QA lead: approves what goes to FDA.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a grocery retailer or food distributor. Systems: WMS/ERP lot data, supplier EDI/portals, receiving logs. FDA Food Traceability Rule requires key data elements and records within 24 hours; QA lead approves submissions.
 - **Problem and today's workflow:** Staff chase suppliers for lot and location data and build trace records during outbreaks.

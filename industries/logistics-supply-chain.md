@@ -1,10 +1,27 @@
 # Logistics & Supply Chain
 
+<!-- icon: supply-chain -->
+
 <p align="center">
-  <img src="../images/industries/supply-chain.svg" width="160" alt="Logistics &amp; Supply Chain, animated icon">
+  <img src="../images/use-cases/logistics-supply-chain/banner.svg" width="100%" alt="Logistics &amp; Supply Chain: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Customs tariff (HTS) classification for import entries](#1-customs-tariff-hts-classification-for-import-entries) | Licensed broker |
+| [2. Freight invoice audit and accessorial-charge dispute](#2-freight-invoice-audit-and-accessorial-charge-dispute) | Freight analyst |
+| [3. UFLPA supply-chain tracing for detained shipments](#3-uflpa-supply-chain-tracing-for-detained-shipments) | Trade counsel |
+| [4. Ocean demurrage and detention (D&D) invoice validation and dispute](#4-ocean-demurrage-and-detention-dd-invoice-validation-and-dispute) | Logistics specialist |
+| [5. Freight cargo loss-and-damage claims handling](#5-freight-cargo-loss-and-damage-claims-handling) | Claims manager |
+| [6. Importer Security Filing (ISF) and entry document reconciliation](#6-importer-security-filing-isf-and-entry-document-reconciliation) | Customs broker |
+| [7. Restricted-party and export-control screening alert adjudication](#7-restricted-party-and-export-control-screening-alert-adjudication) | Compliance officer |
+| [8. Dangerous goods shipping-document compliance check](#8-dangerous-goods-shipping-document-compliance-check) | Dangerous goods specialist |
+| [9. Carrier onboarding and fraud vetting](#9-carrier-onboarding-and-fraud-vetting) | Onboarding lead |
+| [10. Duty drawback claim preparation](#10-duty-drawback-claim-preparation) | Trade lead |
 
 ## Overview
 Logistics spends most of its manual effort on documents that must agree with each other (commercial invoice, packing list, bill of lading, carrier invoice, customs entry) and on rules that change often (tariff actions, sanctions lists, carrier tariffs, FMC and FMCSA rules). Work concentrates in customs brokerage, trade-compliance teams, freight audit and payment, claims desks and carrier-management teams. Most decisions carry a statutory liability (penalties, bond claims, loss of refund rights), so a human sign-off is normal.
@@ -23,6 +40,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 ## Use cases
 
 ### 1. Customs tariff (HTS) classification for import entries
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/1.svg" width="100%" alt="Customs tariff (HTS) classification for import entries. The agent reads: Product data, Tariff schedule, Customs rulings. It works through: Extract attributes, Propose likely codes, Cite the rulings, Flag low confidence. Licensed broker: approves each new code.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a customs broker or importer trade-compliance team. Systems: ERP item master, GTM/broker platform, ACE entry filing, CBP CROSS rulings. Regulated under 19 USC 1484/1592 (reasonable care); a licensed broker or importer signs off. Per-SKU rationale is retained for audit.
 - **Problem and today's workflow:** A classifier reads product specs, applies the General Rules of Interpretation, searches CROSS rulings and section/chapter notes, then checks overlays such as Section 301 or 232 actions. Backlogs build when new SKUs or tariff actions arrive; errors flow into duty underpayment and penalties.
@@ -33,6 +55,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only, no repos listed)
 
 ### 2. Freight invoice audit and accessorial-charge dispute
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/2.svg" width="100%" alt="Freight invoice audit and accessorial-charge dispute. The agent reads: Carrier invoices, Contract rates, Delivery proof. It works through: Match to shipment, Classify variance, Assemble evidence, Draft the dispute. Freight analyst: approves high-value disputes.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a shipper's logistics/AP team or a third-party freight-audit provider. Systems: TMS, ERP AP, EDI 210 carrier invoices, contract rate tables, BOL/POD images, carrier portals. Needs an audit trail for payment and claims; an analyst approves each dispute before it goes to the carrier.
 - **Problem and today's workflow:** Auditors match carrier invoices (LTL, parcel, truckload) to contract rates, accessorial rules, BOL weights and proof of delivery, then email carriers to dispute wrong detention, liftgate, reweigh or duplicate charges. Dispute deadlines are carrier-specific and many small variances are never chased.
@@ -43,6 +70,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 3. UFLPA supply-chain tracing for detained shipments
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/3.svg" width="100%" alt="UFLPA supply-chain tracing for detained shipments. The agent reads: Purchase and BOM data, Supplier documents, UFLPA Entity List. It works through: Build the tier map, Flag the gaps, Request documents, Reconcile quantities. Trade counsel: signs the submission.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is an importer's compliance/legal team. Systems: ERP purchasing and BOM, supplier portals, customs broker platform, CBP detention notices, DHS UFLPA Entity List. Rebuttable presumption of forced labor under UFLPA (2021) puts the burden on the importer; counsel signs the submission.
 - **Problem and today's workflow:** After a detention, analysts chase POs, mill and farm records, transport documents and mass-balance data across supplier tiers and languages, then assemble a binder for CBP within tight windows.
@@ -53,6 +85,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 4. Ocean demurrage and detention (D&D) invoice validation and dispute
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/4.svg" width="100%" alt="Ocean demurrage and detention (D&amp;D) invoice validation and dispute. The agent reads: Carrier invoices, Container events, Contract free time. It works through: Recompute the days, Check timeliness, Check required fields, Draft the dispute. Logistics specialist: approves every dispute.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a shipper, NVOCC or forwarder. Systems: TMS/visibility feeds, carrier and terminal invoices, container events (gate-out, return), contracts. FMC billing rule makes defective invoices non-payable; a billing specialist approves disputes.
 - **Problem and today's workflow:** Staff compare invoice dates to free time, port closures, empty-return availability and gate events, then request waivers or refunds inside short windows.
@@ -63,6 +100,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 5. Freight cargo loss-and-damage claims handling
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/5.svg" width="100%" alt="Freight cargo loss-and-damage claims handling. The agent reads: Bills of lading, Damage photos, Carrier terms. It works through: Validate the claim, Compute damages, Draft the claim, Track the deadline. Claims manager: approves filing and settlement.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a shipper claims desk or a carrier's claims department. Systems: TMS, claims system, BOL/POD/inspection photos, carrier liability terms, insurer portal. Regulated by 49 USC 14706 (Carmack) and 49 CFR Part 370; claims have an audit trail and a claims manager approves payment or denial.
 - **Problem and today's workflow:** Claims staff gather BOL notations, photos, invoices and repair quotes, compute value, file with the carrier, and track acknowledgement and payment clocks by hand.
@@ -73,6 +115,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 6. Importer Security Filing (ISF) and entry document reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/6.svg" width="100%" alt="Importer Security Filing (ISF) and entry document reconciliation. The agent reads: Commercial invoices, Packing lists, Purchase orders. It works through: Extract the data, Cross-check the fields, Request fixes, Prepare the filing. Customs broker: approves the submission.">
+</p>
+
 - **Tier:** B (extraction and rules do the core; agent resolves mismatches). Enterprise: pass
 - **Enterprise check:** Buyer is a broker or NVOCC. Systems: broker platform (ACE/ISF filing), supplier commercial invoices, packing lists, booking/BOL, ERP POs. 19 CFR Part 149 requires 10 importer data elements 24h before loading; broker or importer signs off.
 - **Problem and today's workflow:** Clerks re-key and compare invoice, packing list, PO and BOL data, chase suppliers for missing HTS, manufacturer and consolidator details, and fix late or mismatching filings.
@@ -83,6 +130,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 7. Restricted-party and export-control screening alert adjudication
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/7.svg" width="100%" alt="Restricted-party and export-control screening alert adjudication. The agent reads: Screening alerts, Ownership data, Shipment history. It works through: Gather identifiers, Check ownership, Compare matches, Write the decision. Compliance officer: approves every release.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a forwarder, exporter or logistics provider. Systems: GTM/screening engine, ERP customer/vendor masters, TMS, ownership data. OFAC and BIS rules (31 CFR, EAR) require documented decisions; a compliance officer approves releases and blocks.
 - **Problem and today's workflow:** Screening produces large volumes of fuzzy-name hits; analysts check addresses, ownership percentages and end use to clear or escalate, logging reasons.
@@ -93,6 +145,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 8. Dangerous goods shipping-document compliance check
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/8.svg" width="100%" alt="Dangerous goods shipping-document compliance check. The agent reads: Safety data sheets, Shipping declaration, Carrier DG rules. It works through: Extract transport data, Check the UN table, Validate the form, List the defects. Dangerous goods specialist: signs the declaration.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a forwarder, 3PL or shipper. Systems: TMS/WMS, SDS repository, booking systems, carrier DG acceptance portals. 49 CFR Parts 171-180 and IATA DGR require correct class, packing group, marking and declaration; a certified DG specialist signs the declaration.
 - **Problem and today's workflow:** Specialists compare SDS data to the shipper's declaration, UN number, packing instruction and carrier limits, and reject or correct bookings.
@@ -103,6 +160,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only)
 
 ### 9. Carrier onboarding and fraud vetting
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/9.svg" width="100%" alt="Carrier onboarding and fraud vetting. The agent reads: Carrier registration, Insurance certificates, Bank and contact details. It works through: Verify identity, Compare past records, Score red flags, Hold the carrier. Onboarding lead: approves bank changes too.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a broker or shipper carrier-management team. Systems: TMS carrier master, FMCSA registration data, insurance certificates, bank details, load boards. Duty of care under broker-registration and insurance rules (49 CFR Parts 365, 387); a carrier-management lead approves.
 - **Problem and today's workflow:** Staff check MC/DOT authority, insurance, address, phone and bank-change requests by hand to spot identity-theft carriers and double brokering.
@@ -113,6 +175,11 @@ Logistics spends most of its manual effort on documents that must agree with eac
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 10. Duty drawback claim preparation
+
+<p align="center">
+  <img src="../images/use-cases/logistics-supply-chain/10.svg" width="100%" alt="Duty drawback claim preparation. The agent reads: Import entries, Export records, Inventory data. It works through: Match the records, Check eligibility, Build the claim. Trade lead: approves the claim.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is an importer/exporter finance or trade team. Systems: ERP inventory and export records, ACE import entries, bonded records. 19 USC 1313 as amended; CBP audits; a broker or trade lead certifies the claim.
 - **Problem and today's workflow:** Analysts match imports to later exports or destruction by part number, quantity and date across years, then compile claims within a five-year window.

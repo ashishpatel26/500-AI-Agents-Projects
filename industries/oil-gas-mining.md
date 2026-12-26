@@ -1,10 +1,27 @@
 # Oil, Gas & Mining
 
+<!-- icon: oil-gas -->
+
 <p align="center">
-  <img src="../images/industries/oil-gas.svg" width="160" alt="Oil, Gas &amp; Mining, animated icon">
+  <img src="../images/use-cases/oil-gas-mining/banner.svg" width="100%" alt="Oil, Gas &amp; Mining: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Methane leak detection (LDAR) and super-emitter response](#1-methane-leak-detection-ldar-and-super-emitter-response) | EHS manager |
+| [2. HSE incident investigation and trend analysis](#2-hse-incident-investigation-and-trend-analysis) | HSE manager |
+| [3. Well integrity review](#3-well-integrity-review) | Well integrity engineer |
+| [4. Mineral reserve and resource reporting (S-K 1300 / JORC / NI 43-101)](#4-mineral-reserve-and-resource-reporting-s-k-1300--jorc--ni-43-101) | Qualified person |
+| [5. Drilling and mining permit application assembly](#5-drilling-and-mining-permit-application-assembly) | Permitting manager |
+| [6. Environmental compliance monitoring and exceedance reporting](#6-environmental-compliance-monitoring-and-exceedance-reporting) | Environmental manager |
+| [7. Royalty and production regulatory reporting reconciliation](#7-royalty-and-production-regulatory-reporting-reconciliation) | Royalty accountant |
+| [8. Pipeline integrity: in-line inspection anomaly dig prioritization](#8-pipeline-integrity-in-line-inspection-anomaly-dig-prioritization) | Integrity engineer |
+| [9. Process safety: management of change (MOC) and PHA review](#9-process-safety-management-of-change-moc-and-pha-review) | Process safety lead |
+| [10. Orphan, idle well and asset-retirement obligation tracking](#10-orphan-idle-well-and-asset-retirement-obligation-tracking) | Asset manager |
 
 ## Overview
 Operators in upstream oil and gas, pipelines and mining spend heavy effort on safety and environmental compliance, permits, and reserve/regulatory reporting. Manual work concentrates in reading inspection and incident narratives, assembling filings from field and geoscience systems, and tracking regulator deadlines. Errors carry criminal or large civil exposure, so humans sign.
@@ -17,6 +34,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 ## Use cases
 
 ### 1. Methane leak detection (LDAR) and super-emitter response
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/1.svg" width="100%" alt="Methane leak detection (LDAR) and super-emitter response. The agent reads: Satellite alerts, Asset register, Leak database. It works through: Match alert to asset, Open work orders, Track the deadlines, Draft the report. EHS manager: certifies the report.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: upstream/midstream operators; systems: LDAR database, asset register, work-order system, satellite/aerial alert feeds; EPA methane rule, Clean Air Act certification; EHS manager certifies.
 - **Problem and today's workflow:** Staff correlate OGI surveys, continuous monitors and third-party alerts with assets, dispatch crews, track repair deadlines and write reports.
@@ -27,6 +49,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 2. HSE incident investigation and trend analysis
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/2.svg" width="100%" alt="HSE incident investigation and trend analysis. The agent reads: Incident records, Work permits, Past incidents. It works through: Gather the records, Draft the timeline, Find similar cases, Propose actions. HSE manager: approves the root cause.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: operators/drillers; systems: HSE incident system, IADC/BSEE reports, work permits, CMMS; BSEE incident reporting (30 CFR 250.188), OSHA recordkeeping; HSE manager approves root cause.
 - **Problem and today's workflow:** Investigators read narratives, pull permits and maintenance history, assign causes and corrective actions; trending across sites is manual.
@@ -37,6 +64,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 3. Well integrity review
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/3.svg" width="100%" alt="Well integrity review. The agent reads: Pressure logs, Cement and casing logs, Well files. It works through: Extract the trends, Compare to limits, Flag anomalies, Draft the assessment. Well integrity engineer: signs the assessment.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: operators; systems: well-file/WellView, annulus pressure logs, cement/casing logs; BSEE 30 CFR 250 and state rules; well integrity engineer signs barrier assessment.
 - **Problem and today's workflow:** Engineers review sustained casing pressure, logs and test results to decide on remediation, a mostly document-driven judgment.
@@ -47,6 +79,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 4. Mineral reserve and resource reporting (S-K 1300 / JORC / NI 43-101)
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/4.svg" width="100%" alt="Mineral reserve and resource reporting (S-K 1300 / JORC / NI 43-101). The agent reads: Resource models, Drill-hole data, Cost models. It works through: Compare to last year, Recalculate cut-offs, Draft the disclosure. Qualified person: signs the report.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: mining issuers; systems: resource models, drill-hole databases, cost models, ERP; SEC S-K 1300 requires qualified-person-backed technical report summaries; Qualified Person signs.
 - **Problem and today's workflow:** Geologists/engineers reconcile models, price assumptions and cost data into technical reports and check consistency with prior filings.
@@ -57,6 +94,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Verified, repos checked: none listed, search run
 
 ### 5. Drilling and mining permit application assembly
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/5.svg" width="100%" alt="Drilling and mining permit application assembly. The agent reads: Lease and land records, GIS and surveys, Agency checklists. It works through: Check completeness, Pull the data, Draft the sections, Answer deficiencies. Permitting manager: signs and submits.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: operators; systems: BLM/state permit portals (AFMSS), GIS, surveys, land records; permit conditions and NEPA; permitting manager signs.
 - **Problem and today's workflow:** Land and regulatory staff assemble APD/plan-of-operations packages from surveys, lease maps, environmental studies and prior permits.
@@ -67,6 +109,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 6. Environmental compliance monitoring and exceedance reporting
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/6.svg" width="100%" alt="Environmental compliance monitoring and exceedance reporting. The agent reads: Lab results, Discharge permits, Flow and rainfall. It works through: Collect the results, Detect exceedances, Add the context, Draft notification. Environmental manager: certifies the notice.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: operators and mines; systems: LIMS, discharge monitoring, air permits, EHS system; Clean Water Act NPDES, state permits; environmental manager certifies.
 - **Problem and today's workflow:** Staff compare lab and monitor results against permit limits, investigate exceedances and prepare agency reports.
@@ -77,6 +124,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 7. Royalty and production regulatory reporting reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/7.svg" width="100%" alt="Royalty and production regulatory reporting reconciliation. The agent reads: Production accounting, ONRR filings, ERP records. It works through: Compare the filings, Explain variances, Draft corrections. Royalty accountant: approves corrections.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: producers on federal/state leases; systems: production accounting, ERP, ONRR reporting; 30 CFR Parts 1210/1212; audit and penalty exposure; royalty accountant approves.
 - **Problem and today's workflow:** Accountants reconcile volumes, prices and allowances across systems and fix report rejections.
@@ -87,6 +139,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none relevant, search run
 
 ### 8. Pipeline integrity: in-line inspection anomaly dig prioritization
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/8.svg" width="100%" alt="Pipeline integrity: in-line inspection anomaly dig prioritization. The agent reads: Inspection tool runs, Pipeline GIS, Integrity database. It works through: Align the runs, Calculate strength, Rank the anomalies, Draft the dig list. Integrity engineer: approves the digs.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: pipeline operators; systems: ILI vendor reports, GIS, integrity management database; PHMSA 49 CFR 192 Subpart O/195.452; integrity engineer approves digs.
 - **Problem and today's workflow:** Engineers align ILI runs, apply remaining-strength calcs and decide which anomalies to excavate within regulatory deadlines.
@@ -97,6 +154,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Unconfirmed, repos checked: none listed, search run
 
 ### 9. Process safety: management of change (MOC) and PHA review
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/9.svg" width="100%" alt="Process safety: management of change (MOC) and PHA review. The agent reads: Change requests, Plant drawings, Hazard records. It works through: Find affected files, Flag hazard scenarios, Draft the checklist, Track closure. Process safety lead: approves the change.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: refiners/gas plants; systems: MOC system, P&IDs, PHA records, CMMS; OSHA PSM 1910.119 requires MOC and PHA revalidation every 5 years; process safety lead approves.
 - **Problem and today's workflow:** Engineers check each change against PHA, P&IDs and procedures, manually updating affected documents.
@@ -107,6 +169,11 @@ Operators in upstream oil and gas, pipelines and mining spend heavy effort on sa
 - **Verification:** 2026-11-06, Verified, repos checked: none listed, search run
 
 ### 10. Orphan, idle well and asset-retirement obligation tracking
+
+<p align="center">
+  <img src="../images/use-cases/oil-gas-mining/10.svg" width="100%" alt="Orphan, idle well and asset-retirement obligation tracking. The agent reads: State well records, Internal registry, Bonding records. It works through: Match the records, Estimate the cost, Flag bond shortfalls, Draft the plans. Asset manager: approves the plan.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: operators, state regulators, acquirers; systems: well database, ARO accounting, bonding records; state plugging rules and financial assurance; manager approves.
 - **Problem and today's workflow:** Staff reconcile idle wells, plugging cost estimates and bonds across state records and ERP.

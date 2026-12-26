@@ -1,0 +1,298 @@
+# One line per use case, in page order:
+# reads | agent steps | who: what they decide | scene main+accent illustration
+# Labels summarise the write-up in industries/<name>.md. Keep them in step with it.
+
+## accounting-tax
+ERP ledger extracts, Audit workpapers, Support documents | Scan every journal entry, Trace selected entries, Draft cited conclusions | Audit partner: judges and signs the conclusions | scan ledger+magnifier
+ERPs across countries, Consolidation system, Tax provision tool | Look up country rules, Calculate adjustments, Reconcile to statements | Tax director: approves positions and filings | orbit globe+coins
+IRS notices, IRS transcripts, Tax software | Classify the notice, Check the computation, Draft the response, Track the deadline | CPA or enrolled agent: reviews before anything is sent | road envelope+clock
+General ledger, Intercompany module, Bank feeds | Match transactions, Look up FX rates, Propose journal entries | Reviewer: approves journal entries | scales calendar+ledger
+Exemption certificates, Customer master, State tax rules | Read certificates, Check state rules, Monitor nexus thresholds | Tax manager: approves certificates and registrations | radar cart+seal
+Vendor invoices, Purchase orders, Receiving records | Match the three records, Check vendor history, Detect duplicates, Message the approver | AP supervisor: approves payment of exceptions | funnel receipt+box
+Customer contracts, CRM and billing, Revenue subledger | Extract key clauses, Apply the five steps, Build the schedule | Controller: approves the accounting memo | chain contract+coins
+ERP intercompany data, Benchmark databases, Prior-year files | Pull intercompany data, Check local thresholds, Draft the documentation | Tax director: approves transfer pricing positions | metro globe+contract
+ESG data platform, HR and energy data, Supplier data | Map data points, Trace each source, Check consistency, Build the evidence pack | Assurer: judges and signs | blocks leaf+chart
+GRC tool, Access logs, Ticketing system | Select samples, Request evidence, Write workpapers | Audit manager: signs off deficiencies | board key+clipboard
+
+## agriculture-food
+Policy terms, Satellite and weather, Farmer records | Pull policy and weather, Draft loss worksheet, Flag anomalies | Loss adjuster: signs; no automated denials | board crop+storm
+ERP and warehouse data, Supplier EDI and email, Lot codes | Reconcile lot codes, Find missing data, Chase suppliers, Assemble the records | Food safety lead: approves the submission | chain apple+barcode
+Crop photos, Pesticide labels, Spray and weather logs | Identify the problem, Check label rules, Draft a recommendation | Certified adviser: signs the recommendation | scan leaf+bug
+Recipe and BOM edits, Supplier specs, Label artwork | Compare the recipes, Read supplier specs, Check the label, Flag changeover risks | QA manager: approves the change | scales milk+tag
+Supplier plot data, Forest-cover maps, ERP purchases | Validate plot polygons, Score the risk, Chase missing records, Draft statements | Compliance officer: signs the statement | metro tree+satellite
+Supplier audits, FDA import alerts, Recall notices | Pull supplier audits, Check alerts and recalls, Draft the evaluation | Qualified individual: approves each supplier | road ship+apple
+Organic system plans, Purchase records, Sales records | Extract plan details, Reconcile mass balance, Draft notices | Certification reviewer: decides on noncompliance | blocks apple+seal
+Lab swab results, Sanitation records, Maintenance history | Detect positive trends, Assemble the history, Draft corrective actions | QA director: approves the corrective plan | radar milk+microscope
+Recalled lots, Shipment records, Customer lists | Map lots to shipments, Draft recall notices, Track replies, Escalate non-responders | Recall coordinator: approves notices with legal | belt truck+siren
+FDA observations, CAPA records, Plant procedures | Parse observations, Find related records, Draft the response | Quality head: signs with counsel | stairs siren+pen
+
+## automotive-aerospace
+Dealer claims, Repair orders, Supplier contracts | Cluster failure reports, Link to supplier lots, Test claim validity, Draft recovery packet | Warranty administrator: approves denials and chargebacks | funnel car+receipt
+NHTSA complaints, Warranty data, Vehicle build records | Detect the signal, Correlate build dates, Draft chronology, List evidence gaps | Safety committee: decides the recall and signs | radar car+siren
+Scanned logbooks, MRO system, Airworthiness directives | Extract log entries, Build compliance matrix, Flag missing signatures | Licensed inspector: signs the release | scan plane+wrench
+Nonconformance reports, CMM measurements, Engineering drawings | Quantify the deviation, Find past decisions, Check thresholds, Draft the MRB package | Material Review Board: signs the disposition | scales gear+ruler
+Regulation text, Test-lab reports, Vehicle variants | Track amendments, Map clauses to evidence, List the gaps, Draft the dossier | Homologation manager: approves the dossier | blocks car+seal
+Supplier PPAP files, Part drawings, Control plans | Check completeness, Check consistency, Recompute capability, Draft deficiency letter | Supplier quality engineer: approves or rejects | belt gear+clipboard
+AD and bulletin feeds, Fleet configuration, Maintenance planning | Parse who is affected, Match to aircraft, Propose due dates, Draft work packages | Airworthiness engineer: approves the compliance plan | metro plane+bell
+Ballooned drawings, CMM results, Quality records | Extract characteristics, Match measurements, Flag out-of-tolerance | Quality engineer: signs the inspection forms | stairs plane+ruler
+Supplier certificates, Parts stores, Trace history | Validate certificates, Trace the chain, Flag anomalies | Receiving inspector: releases or quarantines the part | chain gear+barcode
+Requirements database, Source code, Coverage reports | Build the trace matrix, Find orphan requirements, Draft discrepancy list | Software QA and designee: sign the evidence | board plane+code
+
+## banking-lending
+Transaction alerts, KYC records, Adverse media | Assemble the evidence, Score against typologies, Propose an outcome, Draft the narrative | BSA officer: approves every SAR filing | board bill+mask
+Screening alerts, Sanctions lists, Payment messages | Compare identifiers, Check past decisions, Propose clear or escalate, Write the rationale | Sanctions analyst: approves release or block | radar globe+shield
+Corporate registries, LEI data, Client documents | Build ownership graph, Compute ownership, Flag gaps, Draft the memo | KYC analyst: approves the owner finding | metro building+people
+Loan application, Income and asset docs, Lending guidelines | Reconcile documents, Find discrepancies, Propose conditions | Underwriter: makes the credit decision | blocks house+folder
+Financial statements, Core banking data, News and filings | Extract the figures, Tie out totals, Calculate ratios, Draft memo sections | Credit officer: approves the memo | stairs bank+pie
+Credit agreements, Borrower financials, Covenant calendar | Extract covenants, Recompute ratios, Track deadlines, Draft notices | Credit officer: approves any breach notice | orbit contract+bell
+Letter of credit terms, Shipping documents, Sanctions lists | Read the documents, Check against UCP rules, Screen parties, Draft discrepancies | Document examiner: confirms refusal or payment | scan ship+scroll
+General ledger, Reporting warehouse, Edit-check results | Triage failed checks, Trace to the source, Draft explanations | Reporting manager: approves before filing | scales bank+chart
+Customer disputes, Transaction history, Merchant evidence | Check network rules, Weigh the evidence, Draft the letter, Track the deadline | Disputes analyst: approves the final outcome | road card+chat
+Customer complaints, Call transcripts, Account records | Triage complaints, Cluster the themes, Draft responses | Complaints specialist: approves responses and refunds | funnel chat+siren
+
+## capital-markets-asset-management
+Trade break feed, Settlement instructions, Custodian records | Classify the cause, Propose a fix, Draft the message, Track to resolution | Operations manager: approves material amendments | chain handshake+bill
+Fund positions and cash, Vendor prices, Corporate actions | Investigate each break, Compare vendor prices, Calculate NAV impact | Fund accountant: approves overrides and signs NAV | scales pie+coins
+Fund documents, Company registries, Sanctions lists | Extract key facts, Look up registries, Run the checklist, Draft outreach | Compliance officer: approves the risk rating | metro building+id
+Shareholder reports, Fund accounting data, SEC filings | Compare each number, Flag mismatches, Draft the changes | Fund counsel: approves every change | scan book+pie
+Order timelines, Venue routing logs, Market data | Find outlier trades, Rebuild the timeline, Draft the review note | Best-execution committee: approves the conclusions | orbit line+target
+Trading alerts, Order-book data, Emails and voice | Rebuild the order book, Search messages, Build a news timeline | Compliance officer: closes or escalates the alert | radar line+mic
+Repository rejections, Trade records, Reference data | Look up the rule, Find the bad field, Prepare resubmission | Reporting manager: approves bulk corrections | belt db+flag
+Margin calls, Portfolio data, Collateral agreements | Reconcile portfolios, Compare valuations, Draft the emails | Collateral manager: approves the agreed amount | board safe+handshake
+Vendor event feeds, SWIFT messages, Position records | Parse the notice, Compare sources, Calculate entitlements | Corporate actions lead: approves elections | road line+calendar
+
+## construction-engineering
+Permit drawings, BIM models, Building codes | Extract sheet data, Test each code item, Draft cited comments | Licensed plans examiner: issues corrections and approval | scan blueprint+building
+Drawings and specs, Past RFIs, Project schedule | Detect conflicts, Draft the RFI, Route it, Track schedule impact | Project engineer: approves the RFI or submittal | road blueprint+chat
+Schedule updates, Daily logs, Letters and changes | Compare schedules, Link events to evidence, Draft delay analysis | Claims expert: reviews every citation and signs | board crane+hourglass
+Site photos, Inspection apps, OSHA rules | Classify hazards, Cite the rule, Assign the action, Follow up | Competent person: signs corrective actions | radar helmet+siren
+Drawings and BIM, Cost databases, Vendor quotes | Extract quantities, Price the items, Flag assumptions | Senior estimator: signs the bid | stairs blueprint+coins
+Pay applications, Schedule of values, Lien waivers | Check percent complete, Verify retainage, Check waivers, Draft the memo | Project manager: approves payment with accounting | scales brick+bill
+Payroll export, Wage determinations, Worker roles | Classify workers, Compare wage rates, Flag shortfalls, Draft the statement | Compliance officer: signs the payroll statement | belt helmet+coins
+Change-order requests, Contract clauses, Pricing database | Check the notice, Link to the scope, Test the markup, Draft a recommendation | Project manager and owner: approve the change | orbit crane+contract
+Closeout specs, Submittal log, Warranty records | List required documents, Match the files, Chase what is missing, Draft the package | Owner's representative: accepts the turnover | blocks building+binder
+
+## cybersecurity
+SIEM alerts, Endpoint telemetry, Identity logs | Enrich the alert, Correlate the signals, Assign a verdict, Draft case notes | SOC analyst: approves any containment | funnel monitor+siren
+Vulnerability scans, Known-exploited list, Asset inventory | Join the data, Find the owners, Draft tickets, Track the deadlines | Change board: approves patch windows | orbit server+wrench
+Incident timeline, Asset inventory, Regulator templates | Pull the facts, Classify per regime, Fill the templates, Track deadlines | Legal counsel: approves and files every report | road shield+clock
+Threat reports, Sigma rules, Sample logs | Extract behaviours, Draft the rule, Test on sample logs, Open a pull request | Detection engineer: approves the merge | chain bug+code
+Software bill of materials, Scanner findings, Source code | Read call graphs, Test reachability, Check the config, Draft the VEX | Security engineer: signs each "not affected" | scan box+code
+Reported emails, URL sandbox, Click logs | Parse the email, Check links and files, Find who clicked, Propose a purge | Security analyst: approves tenant-wide actions | belt envelope+bug
+Cloud findings, Infrastructure code, Resource owners | Cluster by root cause, Map to the repo, Draft the fix, Run policy checks | Resource owner: approves the pull request | metro cloud+wrench
+User entitlements, HR status, App roles | Flag leavers, Find role conflicts, Summarise for reviewers, Create revoke tickets | Access reviewer: approves before access is revoked | scales key+people
+Threat intelligence, Security data lake, ATT&CK techniques | Form hypotheses, Run read-only queries, Summarise anomalies | Threat hunter: approves escalation | radar bug+target
+Security questionnaire, Approved answers, Control evidence | Parse the form, Find approved answers, Flag stale controls, Draft responses | Answer owner: approves before release | blocks shield+chat
+
+## education-research
+PubMed and OpenAlex, Paper PDFs, Review criteria | Search the literature, Screen with reasons, Extract study data | Two reviewers: resolve disagreements | funnel book+microscope
+Submitted manuscripts, Figures and images, Author networks | Analyse the text, Detect image reuse, Check author links | Editor and integrity panel: decide any action | scan photo+microscope
+Student assessments, Goal banks, IEP timelines | Find assessments, Suggest goals, Check the timeline | IEP team and parents: approve the plan | road cap+heart
+Student aid records, Tax documents, Enrolment data | Parse the aid record, Find conflicting data, Draft student outreach | Financial aid officer: resolves each case | scales cap+coins
+Grant applications, Reviewer publications, Affiliation data | Match the expertise, Check for conflicts, Suggest reviewers | Review officer: finalizes the panel | metro people+target
+Student transcripts, Course catalogs, Articulation records | Parse the transcript, Compare syllabi, Simulate degree audit | Registrar or department: approves equivalencies | chain cap+book
+Campus police logs, Title IX cases, Authority reports | Parse the logs, Map the locations, Classify offences, Remove duplicates | Compliance officer: signs the statistics | belt cap+shield
+Study protocol, Consent forms, IRB rules | Parse the protocol, Check consent elements, Draft correspondence | IRB chair or analyst: approves the protocol | stairs flask+shield
+Funding notice, Proposal budget, Grants accounting | Parse the notice, Check the budget, Query the ledger | Sponsored research officer: approves submission | orbit flask+coins
+Accreditor standards, Student and course data, Document archives | Map to standards, Find the evidence, Pull the data | Accreditation liaison: approves the narratives | blocks cap+binder
+
+## energy-utilities
+Study reports, Queue data, Power-flow models | Parse the reports, Run screening cases, Recompute cost shares, Draft deficiency letters | Transmission engineer: certifies before release | metro pylon+turbine
+Past impact statements, GIS and species data, Public comments | Find precedents, Draft cited sections, Cluster comments, Flag inconsistencies | Agency authors: own and sign the record | board tree+pylon
+Service line records, Permit archives, Material predictions | Reconcile records, Rank digs to verify, Draft public notices | Utility director: approves the plan | radar pipe+drop
+Vegetation inspections, Asset records, Weather data | Pull the metrics, Fill the plan tables, Track data requests, Draft the narrative | Safety officer: signs the plan | stairs tree+flame
+Asset inventory, Patch and access tools, Security tickets | Query each system, Assemble evidence, Flag missed deadlines | Compliance officer: reviews each packet | orbit pylon+lock
+Prior responses, Ledger data, Rate testimony | Find past exhibits, Query the figures, Draft the answers, Check against testimony | Subject expert: approves and signs testimony | blocks bolt+coins
+Interconnection requests, Equipment datasheets, Feeder models | Check completeness, Extract the specs, Run power-flow screens, Draft the reply | Distribution engineer: signs off the decision | scan panel+house
+Condition reports, Work orders, Past events | Classify the report, Link similar events, Propose significance | Screening committee: decides the classification | funnel atom+clipboard
+Hourly emissions data, Quality tests, Maintenance records | Detect gaps, Fill missing data by rule, Pre-check the report | Designated representative: certifies the submission | belt factory+cloud
+Easement scans, GIS parcels, Permit portals | Extract the terms, Link to parcels, Flag expirations, Draft notices | Land counsel: approves the notices | road pylon+map
+
+## government-public-safety
+Email and record stores, FOIA case system, Exemption rules | Search the records, Remove duplicates, Propose redactions | FOIA officer: approves every release | belt folder+eye
+Household documents, Wage databases, State rules | Extract income data, Match the wages, Apply state rules, Draft case notes | Caseworker: certifies the budget | scales cart+family
+Benefit claims, Wage records, Bank and device data | Analyse the links, Check identity, Compare the wages, Write up the case | Claims adjudicator: decides any stoppage | board mask+coins
+Past impact statements, GIS data, Public comments | Find past statements, Pull site data, Cluster comments, Check citations | Agency NEPA lead: owns and signs the record | metro tree+scroll
+Service records, Medical exam reports, Rating schedule | Read the records, Extract conditions, Find the criteria, Summarise evidence | Rating specialist: makes every decision | stairs medal+heart
+Body-camera video, Records requests, Audio tracks | Detect faces and plates, Detect spoken names, Apply redactions, Log each change | Records custodian: reviews before release | scan camera+eye
+Public comments, Proposed rule, Issue list | Group near-duplicates, Sort by issue, Draft cited responses | Rule-writing team: approves each response | funnel chat+scroll
+Security scans, System inventory, Control catalogue | Query the systems, Draft control narratives, Generate OSCAL files, Track open actions | Authorizing official: decides after ISSO review | blocks shield+server
+Vetting questionnaire, Records checks, Investigation files | Parse the form, Queue records checks, Flag discrepancies | Vetting adjudicator: makes every determination | chain id+shield
+Eligibility records, Wage and data hubs, Mailed notices | Match the data sources, Prepare notices, Schedule outreach | Caseworker: approves any termination | road heart+calendar
+
+## healthcare-providers-payers
+Patient chart, Payer policies, Payer portal | Check if it is required, Map chart to criteria, Assemble the packet, Track the status | Nurse or clinician: approves before submission | belt clipboard+hospital
+Denied claims, Patient chart, Payer contracts | Classify the denial, Decide if appealable, Gather the evidence, Draft the letter | Coder or physician: signs each appeal | board receipt+hospital
+Hospital medication list, Pharmacy fill history, Interaction database | Normalize the lists, Compare them, Classify differences, Draft the worklist | Pharmacist: resolves every discrepancy | scales pill+clipboard
+Provider request, Medical policies, Member eligibility | Extract clinical facts, Match to criteria, Propose or route, Draft the letter | Licensed clinician: makes every denial | funnel heart+clipboard
+Clinical notes, Code sets, Grouper results | Propose codes, Cite the note, Flag gaps, Draft physician queries | Certified coder: accepts or rejects each code | scan stetho+code
+License boards, Exclusion lists, Provider application | Verify each element, Flag discrepancies, Assemble the file, Track expirations | Credentialing committee: approves the provider | chain id+stetho
+Provider records, Claims data, Practice websites | Score stale entries, Gather evidence, Contact the practice, Propose updates | Data steward: approves record changes | metro pin+hospital
+Care gap lists, Patient charts, Measure specs | Find the evidence, Cite the page, Check the spec, Keep an audit trail | Chart abstractor: validates every hit | stairs heart+chart
+Flagged claims, Medical records, Provider contracts | Triage the claims, Request the records, Check the rules, Draft the finding | Clinical auditor: approves adjustments | radar receipt+shield
+Member appeals, Claims history, Plan policies | Classify the case, Build the chronology, Check the clocks, Draft the letter | Medical director: decides and signs | road envelope+heart
+
+## hospitality-travel
+Disruption feed, Passenger bookings, Seat inventory | Read the disruption, Find rebook options, Check entitlements, Draft the offers | Duty manager: approves exceptions | metro plane+suitcase
+Flight logs, Weather records, Passenger claims | Pull actual times, Apply the rules, Draft the decision | Claims reviewer: approves every rejection | scales plane+coins
+Property listings, National registers, Host details | Match the addresses, Validate the numbers, Draft host notices | Compliance reviewer: approves any delisting | scan house+seal
+Tracing files, Bag scans, Passenger claims | Match files to scans, Draft delivery orders, Assess the claim | Claims handler: approves payments | chain suitcase+barcode
+Debit memos, Ticket records, Fare data | Find the ticket data, Test the reason, Draft the dispute | Agency accountant: approves and files | board ticket+receipt
+Fuel records, Flight logs, Emissions registries | Match fuel to flights, Flag the gaps, Draft the report | Verifier: signs with the compliance lead | orbit plane+cloud
+Temperature sensors, Inspection reports, QA tools | Collect the logs, Rank the risks, Draft action plans | Food-safety manager: closes the actions | radar thermometer+milk
+Travel bookings, Expense reports, Card feeds | Match trips to expenses, Flag leakage, Draft traveler queries | Travel manager: approves exceptions | funnel suitcase+receipt
+Hotel bookings, Payment records, Travel site portal | Assemble the evidence, Map the reason code, Draft the rebuttal | Hotel finance team: approves and submits | belt bed+card
+Border queue feeds, Flight schedules, Booking data | Combine the feeds, Propose new timings, Draft the notices | Operations manager: approves re-timings | road passport+clock
+
+## hr-workforce
+Applicant records, Requisition data, Demographics | Pull funnel data, Compute selection rates, Draft the audit memo, Open fix tickets | Recruiting and legal: decide any change | funnel people+chart
+Careers pages, Hiring tools in use, Vendor bias audits | Scan careers pages, List the tools, Compare to audits, Draft a gap report | Employment counsel: signs notices and findings | radar laptop+seal
+Job requisitions, Panel calendars, Clearance systems | Track each stage, Draft crosswalks, Schedule panels, Escalate stalls | HR specialist: certifies candidates | road id+hourglass
+I-9 forms, HR records, E-Verify | Extract the fields, Compute due dates, Cross-check HR data, Queue corrections | HR and counsel: approve; nothing is backdated | scan passport+clipboard
+Time punches, Pay stubs, Work schedules | Match punches to pay, Apply the wage rules, Flag errors, Compute back pay | Payroll manager: approves corrections | scales clock+coins
+HR records, Payroll data, Job architecture | Group equal-value jobs, Compute the pay gaps, Draft explanations | Compensation committee: approves the budget | stairs people+coins
+Charge notice, Email archives, HR records | Index the evidence, Build the timeline, Screen for privilege, Draft the statement | Employment counsel: approves and signs | board justice+folder
+Incident reports, Injury claims, HR records | Classify each case, Cite the rule, Fill in the forms, Flag late entries | EHS manager: certifies the logs | orbit helmet+clipboard
+Vendor records, Contracts, Engagement details | Collect the facts, Score each factor, Cite the contract, Build a triage list | Employment counsel: decides the status | metro id+contract
+Leave requests, Medical certificates, Usage records | Check eligibility, Send deadline notices, Draft gap letters, Reconcile usage | Leave specialist: approves each case | blocks family+heart
+
+## insurance
+Claim files, ClaimSearch records, Invoices and photos | Score the indicators, Check for duplicates, Gather evidence, Write the referral | SIU investigator: decides the referral | board car+mask
+Loss reports, Policy records, Photos and telematics | Structure the loss, Check the coverage, Flag severity, Propose the routing | Claims adjuster: approves the assignment | belt car+phone
+Claim notes, Police reports, Payment records | Screen past claims, Assemble the case, Draft the demand, Track time limits | Recovery specialist: approves the demand | road car+coins
+Policy data, Claims data, Treaty templates | Map the fields, Validate the data, Explain the breaks, Draft the file | Reinsurance accountant: approves the release | metro umbrella+ledger
+Broker emails, Property schedules, Loss runs | Extract the details, Validate and enrich, Check the appetite, List the gaps | Underwriter: quotes and binds | funnel building+umbrella
+Event footprint, Policy locations, Aerial images | Match claims to policies, Rank the severity, Schedule adjusters, Propose fast payments | Claims adjuster: approves coverage and payment | radar house+storm
+Demand letters, Medical records, Medical bills | Summarise treatment, Match bills to records, Flag duplicates, Draft the evaluation | Adjuster and counsel: set the evaluation | scan heart+receipt
+Actuarial rate models, Form library, State requirements | Build state checklists, Compare the forms, Fill the exhibits, Draft responses | Compliance and actuaries: approve the filing | blocks umbrella+seal
+Payroll records, Policy data, Class codes | Reconcile payroll, Check class codes, Calculate premium, Draft the worksheet | Premium auditor: finalises and signs | scales helmet+umbrella
+Policy wording, Loss facts, Endorsements | Extract the facts, Match the clauses, Draft with quotes, Track deadlines | Coverage counsel: approves the letter | chain umbrella+contract
+
+## legal-compliance
+Access requests, CRM and email, HR and data stores | Verify identity, Search every system, Propose redactions, Assemble the package | Data protection officer: approves the release | funnel id+lock
+Signed contracts, Billing data, Service-level data | Extract obligations, Compare to billing, Flag shortfalls, Draft the claim | Counsel: approves before anything is sent | orbit contract+hourglass
+Email archives, Document systems, Review protocol | Pre-classify files, Sample for accuracy, Draft the log, Route unclear items | Supervising attorney: signs the privilege log | scan envelope+lock
+Regulator feeds, Policy library, Control register | Monitor the feeds, Compare versions, Map to controls, Open tickets | Control owner: approves each mapping | metro scroll+bell
+Vendor documents, Contracts, Control checklist | Map to controls, Find the gaps, Ask follow-ups, Suggest a risk tier | Risk owner: decides on the vendor | radar handshake+shield
+Draft contracts, Negotiation playbook, CRM deal data | Split into clauses, Compare to playbook, Propose redlines, Route escalations | Attorney: approves the redlines | scales contract+pen
+Matter facts, Custodian records, Mail and chat systems | Propose custodians, Draft the notices, Apply the holds, Track replies | Counsel: approves scope and release | blocks lock+folder
+Office actions, Patent and mark status, Docket system | Check the status, Compute deadlines, Update the docket, Draft client reports | IP attorney: approves every filing | road bulb+calendar
+Regulator request, Document archives, Core system reports | Split into items, Assign owners, Find documents, Cross-check answers | Counsel: approves every submission | belt folder+building
+Law firm invoices, Billing guidelines, Matter budget | Parse the invoice, Check the guidelines, Explain each flag, Draft adjustments | Matter manager: approves the adjustments | stairs receipt+justice
+
+## logistics-supply-chain
+Product data, Tariff schedule, Customs rulings | Extract attributes, Propose likely codes, Cite the rulings, Flag low confidence | Licensed broker: approves each new code | scan box+tag
+Carrier invoices, Contract rates, Delivery proof | Match to shipment, Classify variance, Assemble evidence, Draft the dispute | Freight analyst: approves high-value disputes | scales truck+receipt
+Purchase and BOM data, Supplier documents, UFLPA Entity List | Build the tier map, Flag the gaps, Request documents, Reconcile quantities | Trade counsel: signs the submission | chain shirt+globe
+Carrier invoices, Container events, Contract free time | Recompute the days, Check timeliness, Check required fields, Draft the dispute | Logistics specialist: approves every dispute | road container+clock
+Bills of lading, Damage photos, Carrier terms | Validate the claim, Compute damages, Draft the claim, Track the deadline | Claims manager: approves filing and settlement | board box+camera
+Commercial invoices, Packing lists, Purchase orders | Extract the data, Cross-check the fields, Request fixes, Prepare the filing | Customs broker: approves the submission | belt ship+clipboard
+Screening alerts, Ownership data, Shipment history | Gather identifiers, Check ownership, Compare matches, Write the decision | Compliance officer: approves every release | radar globe+lock
+Safety data sheets, Shipping declaration, Carrier DG rules | Extract transport data, Check the UN table, Validate the form, List the defects | Dangerous goods specialist: signs the declaration | funnel barrel+flame
+Carrier registration, Insurance certificates, Bank and contact details | Verify identity, Compare past records, Score red flags, Hold the carrier | Onboarding lead: approves bank changes too | stairs truck+mask
+Import entries, Export records, Inventory data | Match the records, Check eligibility, Build the claim | Trade lead: approves the claim | metro container+coins
+
+## manufacturing
+Equipment history, OEM manuals, Sensor trends | Classify the fault, Find similar failures, Rank the causes, Draft the work order | Maintenance planner: approves the work order | radar gear+wrench
+Quality records, Complaints, Batch history | Cluster the records, Suggest root causes, Draft the plan, Schedule checks | Quality head: signs the CAPA closure | orbit factory+target
+Import records, Supplier reports, Default values | Map imports to codes, Request supplier data, Compute emissions, Draft declaration | Compliance officer: signs the declaration | blocks factory+globe
+Bill of materials, Distributor stock, End-of-life notices | Flag at-risk parts, Find alternatives, Forecast demand, Draft the buy plan | Engineering and purchasing: sign the plan | road chip+hourglass
+Item master, Product specs, Customs rulings | Extract attributes, Shortlist the codes, Cite the rulings, Flag low confidence | Licensed broker: signs the classification | scan gear+globe
+Supplier 8D reports, Defect records, Receiving inspections | Check completeness, Test the root cause, Compare past repeats, Propose a decision | Supplier quality engineer: accepts or rejects | funnel box+siren
+Bill of materials, Supplier declarations, Restricted list | Compare list changes, Find affected parts, Request declarations, Draft notifications | Compliance manager: approves submissions | chain chip+flask
+Product structure, Stock and open orders, Regulatory files | List what is affected, Estimate the cost, Flag the filings, Draft the package | Change control board: approves the change | metro gear+pen
+Change requests, Plant drawings, Hazard studies | Find affected steps, Draft the checklist, List the updates, Track closure | Process safety lead: signs with operations | stairs factory+flame
+Purchasing records, Chemical inventory, Waste manifests | Check the thresholds, Estimate releases, Flag big changes, Draft Form R | Certifying official: signs the report | scales factory+leaf
+
+## media-entertainment-gaming
+Cue sheets, Ownership databases, Contracts | Identify the cues, Look up the owners, Draft quote requests, Track replies | Music supervisor: approves with legal | road music+contract
+Streaming statements, Royalty system, Bank records | Read the statements, Match the works, Flag discrepancies, Draft the claims | Royalty accountant: approves the claims | scales music+coins
+Reported content, Account history, Platform policy | Look up the policy, Gather context, Draft the decision, Escalate severe cases | Human moderator: decides severe cases | funnel chat+flag
+Player reports, Chat and voice logs, Past sanctions | Gather the history, Assess context, Propose a sanction, Route appeals | Human reviewer: decides severe cases and appeals | board gamepad+chat
+Stream monitoring, Rights calendar, Content fingerprints | Find the streams, Match fingerprints, Check rights window, Prepare notices | Rights lawyer: approves bulk or disputed notices | radar ball+eye
+Subtitle files, Style guides, Dubbing scripts | Check the style guide, Flag problem lines, Route to linguists | Linguist: approves the flagged lines | scan film+globe
+Ad server data, Buying platform logs, Invoices | Reconcile delivery, Flag discrepancies, Draft make-good requests | Media finance: approves the credits | chain monitor+coins
+Guild contracts, Payroll data, Distribution revenue | Parse contract rules, Compute amounts, Reconcile payments | Production accountant: approves payments | orbit film+coins
+Player accounts, Payment history, Identity checks | Assemble the case, Draft the report, Draft player contact | Money laundering officer: decides on reports | stairs dice+shield
+Video catalogue, Caption files, Audio description | Audit the catalogue, Queue missing assets, Check the quality | Accessibility lead: approves the result | blocks film+mic
+
+## nonprofit
+Client intake, Conflicts database, Court notices | Take the intake, Check eligibility, Search for conflicts, Extract deadlines | Attorney: accepts or declines every matter | funnel justice+heart
+Field surveys, Humanitarian data, Funding tracker | Pull the datasets, Align area codes, Draft severity tables, Cite the sources | Humanitarian coordinator: signs the plan | metro globe+heart
+Housing records, Vacancy lists, Client documents | Flag missing documents, Draft the outreach, Schedule follow-ups | Prioritization committee: decides; the agent never ranks | road house+heart
+Ledger by grant, Payroll and timesheets, Procurement files | Test allowability, Find missing support, Draft the schedules | Controller: approves adjustments | scales bank+clipboard
+Case records, Survey results, Funder requirements | Map the indicators, Query the systems, Draft the narrative, Flag the gaps | Program director: certifies every report | blocks heart+pie
+Beneficiary registry, Payment files, Complaint hotline | Match households, Explain each match, Reconcile payments, Queue exceptions | Programme officer: approves payment lists | chain family+coins
+General ledger, Donor records, State requirements | Map to Form 990, Check state rules, Assemble packets, Track the deadlines | Officer and CPA: review and sign | belt calendar+scroll
+Donor records, Payment exports, Gift declarations | Validate declarations, Reconcile payments, Draft the claim, List exceptions | Finance lead: submits the claim | orbit gift+coins
+Vendor records, Sanctions lists, Adverse media | Match the names, Research ownership, Write the risk memo | Compliance officer: clears or rejects | radar handshake+globe
+Grantee documents, Translations, Legal checklist | Translate documents, Check for gaps, Draft a cited memo | Grants officer and counsel: approve the grant | scan gift+globe
+
+## oil-gas-mining
+Satellite alerts, Asset register, Leak database | Match alert to asset, Open work orders, Track the deadlines, Draft the report | EHS manager: certifies the report | radar derrick+cloud
+Incident records, Work permits, Past incidents | Gather the records, Draft the timeline, Find similar cases, Propose actions | HSE manager: approves the root cause | board helmet+clock
+Pressure logs, Cement and casing logs, Well files | Extract the trends, Compare to limits, Flag anomalies, Draft the assessment | Well integrity engineer: signs the assessment | scan derrick+shield
+Resource models, Drill-hole data, Cost models | Compare to last year, Recalculate cut-offs, Draft the disclosure | Qualified person: signs the report | stairs rock+chart
+Lease and land records, GIS and surveys, Agency checklists | Check completeness, Pull the data, Draft the sections, Answer deficiencies | Permitting manager: signs and submits | blocks derrick+map
+Lab results, Discharge permits, Flow and rainfall | Collect the results, Detect exceedances, Add the context, Draft notification | Environmental manager: certifies the notice | funnel drop+flask
+Production accounting, ONRR filings, ERP records | Compare the filings, Explain variances, Draft corrections | Royalty accountant: approves corrections | scales barrel+coins
+Inspection tool runs, Pipeline GIS, Integrity database | Align the runs, Calculate strength, Rank the anomalies, Draft the dig list | Integrity engineer: approves the digs | chain pipe+magnifier
+Change requests, Plant drawings, Hazard records | Find affected files, Flag hazard scenarios, Draft the checklist, Track closure | Process safety lead: approves the change | orbit pipe+flame
+State well records, Internal registry, Bonding records | Match the records, Estimate the cost, Flag bond shortfalls, Draft the plans | Asset manager: approves the plan | road derrick+hourglass
+
+## pharma-biotech
+Emails and call notes, Medical literature, Safety database | Extract the criteria, Code the event, Find duplicates, Draft the narrative | Medical reviewer: approves seriousness and cause | funnel pill+siren
+Patient records, Trial criteria, Medical terminology | Split the criteria, Check each patient, Cite the evidence, Rank candidates | Coordinator and investigator: confirm eligibility | metro people+pill
+Study reports, Quality documents, Agency questions | Compare the claims, Flag inconsistencies, Validate the files, Draft responses | Regulatory lead: approves the submission | blocks pill+folder
+Trial registry, Site track record, Site questionnaires | List candidate sites, Extract the answers, Check competing trials, Propose a ranking | Clinical operations lead: approves the site list | road hospital+map
+Batch records, Lab results, Past deviations | Build the timeline, Find precedents, Suggest root causes, Draft the CAPA | Quality assurance: approves cause and closure | board vial+clipboard
+Journal articles, Safety database, Case criteria | Screen the articles, Extract case data, Remove duplicates, Record the reason | Safety scientist: confirms every case | radar book+pill
+Trial protocol, Data build specs, Consent forms | Compare versions, List affected files, Draft the redlines | Medical monitor: approves with regulatory | orbit clipboard+pen
+Trial data, Lab feeds, Trial protocol | Detect inconsistencies, Cite protocol rules, Draft site queries, Track the answers | Data manager: approves queries and data lock | scales vial+chart
+Promotional drafts, Approved label, Reference library | Match claims to proof, Flag off-label claims, Check fair balance, Propose edits | Medical and legal reviewers: decide on every claim | scan pill+chat
+Product registrations, Change records, Country rules | Classify per market, List the filings, Draft the filing plan | Regulatory affairs: approves the strategy | stairs pill+globe
+
+## real-estate
+Lease PDFs, Amendments, Payment ledger | Order amendments, Extract key fields, Reconcile the ledger, Flag conflicts | Lease accountant: approves before posting | scan building+contract
+Payoff letters, Email headers, Past wire details | Check the sender, Compare instructions, Score the change, Require a callback | Escrow officer: releases funds; the agent never does | radar key+siren
+Plan drawings, Adopted building code, Zoning maps | Extract dimensions, Test against code, Cite the sections, Draft comments | Licensed plan reviewer: approves every correction | stairs house+ruler
+Court records, Credit data, Tenant disputes | Re-check the match, Verify court records, Draft the response, Track the deadline | Investigator: signs the corrections | scales id+house
+Borrower documents, Loan conditions, Agency guidelines | Classify documents, Map to conditions, Cross-check figures, Draft requests | Underwriter: clears conditions and decides | belt house+bank
+County records, Legal descriptions, Liens and judgments | Build the title chain, Flag gaps and liens, Draft cure letters, Track the cures | Title examiner: approves the exceptions | chain house+scroll
+Property listings, Ad images and text, Targeting settings | Check the phrases, Audit the targeting, Suggest rewrites, Log decisions | Compliance officer: approves publish or edit | funnel house+eye
+Appraisal reports, Comparable sales, Value disputes | Parse the report, Find comparables, Recompute adjustments, Draft the letter | Staff appraiser: approves the review | orbit house+chart
+Rent rolls, Income statements, Loan covenants | Normalize the data, Reconcile leases, Calculate covenants, Flag risks | Credit officer: signs the risk rating | metro building+chart
+Draw requests, Lien waivers, Site photos | Match the waivers, Check prior draws, Compare the photos | Draw administrator: approves the payment | blocks crane+bill
+
+## retail-ecommerce
+Order history, Return scans, Item photos | Gather the signals, Compare the items, Recommend an action | Returns specialist: approves any denial | scales shirt+receipt
+Dispute notices, Delivery tracking, Payment logs | Classify the dispute, Collect evidence, Draft the rebuttal, Track the outcome | Disputes analyst: approves high-value cases | road card+truck
+Safety alerts, Product listings, Seller records | Match alerts to listings, Draft the notices, Queue removals | Compliance officer: approves removals | radar cart+shield
+Sales records, Stock counts, Receiving logs | Pick top variances, Drill into the cause, Separate error from loss, Write the case file | Store investigator: decides HR or legal steps | board store+magnifier
+Rights-holder claims, Product listings, Seller history | Validate the claim, Match the listing, Propose an action, Log the case | Counsel: approves terminations and disputes | scan shirt+mask
+Retailer deductions, Shipping notices, Delivery proof | Match the deduction, Test its validity, Assemble the proof, Draft the dispute | Finance team: approves each dispute | chain truck+store
+Recall feed, Lots by store, Customer records | Scope the recall, Block sales, Draft the notices, Report progress | Recall coordinator: approves the notices | belt cart+siren
+Seller sales totals, Identity checks, Tax ID checks | Detect the threshold, Request the details, Verify the seller, Escalate mismatches | Compliance lead: approves suspensions | funnel store+id
+Lab test reports, Chemical lists, Product data | Extract the results, Compare to the list, Recommend a warning | Compliance lead: approves every warning | stairs flask+tag
+Lot and receiving data, Supplier records, Shipping logs | Trace the lot, Find the gaps, Request the data, Package the records | QA lead: approves what goes to FDA | metro apple+truck
+
+## software-devops
+COBOL source, Job and data maps, Legacy test output | Map dependencies, Extract business rules, Generate new code, Test against legacy | Engineering lead: signs that behaviour matches | metro server+code
+Logs and metrics, Deploy history, Runbooks | Form a hypothesis, Test it read-only, Propose a fix, Draft the postmortem | On-call engineer: approves any action | board server+flame
+Vulnerability alerts, Changelogs, Source code | Choose a safe version, Patch the code, Run the tests, Open a pull request | Maintainer: merges; there is no auto-merge | chain box+bug
+Cloud billing, Usage metrics, Terraform code | Join cost and usage, Find the anomaly, Propose changes, Open tickets | Service owner: approves the change | radar cloud+coins
+Build files, Source code, Migration recipes | Analyse the build, Apply set recipes, Fix what still fails, Run the tests | Code owner: approves each pull request | stairs code+gear
+Change requests, Test results, Deploy data | Pull the evidence, Check duty separation, Score the risk, Recommend a decision | Change advisory board: decides | scales server+clipboard
+Scanner alerts, Source code, Test suite | Locate the code, Patch it, Rerun scan and tests, Open a pull request | Developer: approves the fix | scan code+shield
+Pull requests, Coding policies, Linked tickets | Review the diff, Check licences, Leave comments, Route to code owners | Code owner: approves the pull request | funnel code+chat
+
+## telecom
+Network alarms, Topology map, Change log | Cluster the alarms, Suggest causes, Test with queries, Propose a fix | Network engineer: approves any config change | radar antenna+siren
+SIM change requests, Device signals, Customer history | Score the request, Choose the check, Hold or release | Fraud supervisor: approves exceptions | scan sim+mask
+Call records, Number intelligence, Partner contracts | Confirm the anomaly, Size the loss, Propose a block, Draft the dispute | Fraud analyst: approves the blocks | board phone+coins
+Challenged addresses, Network maps, Subscriber records | Test serviceability, Gather the proof, Draft the reply | Network engineer: approves each submission | metro antenna+map
+Traceback requests, Call records, Customer identity data | Trace the call path, Find the source, Draft the response | Compliance officer: approves filings and blocks | chain phone+siren
+Subpoenas and warrants, Billing records, Call archive | Validate the demand, Scope the request, Collect the records, Draft the response | Counsel: approves every release | belt phone+justice
+Config changes, Network topology, Past incidents | Compare configs, Map who is affected, Score the risk, Require safety checks | Change board: approves the change | scales antenna+gear
+Attachment requests, GIS maps, Contractor schedules | Check completeness, Track the clocks, Escalate overruns | Pole engineer: approves submissions | road pylon+wrench
+Outage timeline, Affected customers, Reporting rules | Calculate the impact, Check the rules, Draft the report, Track deadlines | Regulatory lead: approves each filing | orbit antenna+clock

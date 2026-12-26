@@ -1,10 +1,27 @@
 # Manufacturing & Industrial
 
+<!-- icon: manufacturing -->
+
 <p align="center">
-  <img src="../images/industries/manufacturing.svg" width="160" alt="Manufacturing &amp; Industrial, animated icon">
+  <img src="../images/use-cases/manufacturing/banner.svg" width="100%" alt="Manufacturing &amp; Industrial: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Maintenance troubleshooting and work-order drafting from manuals, CMMS history and sensor data](#1-maintenance-troubleshooting-and-work-order-drafting-from-manuals-cmms-history-and-sensor-data) | Maintenance planner |
+| [2. CAPA investigation and effectiveness checks (regulated plants)](#2-capa-investigation-and-effectiveness-checks-regulated-plants) | Quality head |
+| [3. Supplier embedded-emissions data collection for EU CBAM declarations](#3-supplier-embedded-emissions-data-collection-for-eu-cbam-declarations) | Compliance officer |
+| [4. Electronic component obsolescence and last-time-buy decisions](#4-electronic-component-obsolescence-and-last-time-buy-decisions) | Engineering and purchasing |
+| [5. Tariff classification (HS code) and origin determination](#5-tariff-classification-hs-code-and-origin-determination) | Licensed broker |
+| [6. Supplier corrective action (SCAR / 8D) review and escalation](#6-supplier-corrective-action-scar--8d-review-and-escalation) | Supplier quality engineer |
+| [7. Product material compliance (REACH SVHC, RoHS, SCIP) across supplier declarations](#7-product-material-compliance-reach-svhc-rohs-scip-across-supplier-declarations) | Compliance manager |
+| [8. Engineering change order (ECO) impact analysis across BOM, inventory and compliance](#8-engineering-change-order-eco-impact-analysis-across-bom-inventory-and-compliance) | Change control board |
+| [9. Process safety management of change (MOC) and PHA action tracking](#9-process-safety-management-of-change-moc-and-pha-action-tracking) | Process safety lead |
+| [10. Environmental release reporting (TRI Form R / EPCRA) data assembly and QA](#10-environmental-release-reporting-tri-form-r--epcra-data-assembly-and-qa) | Certifying official |
 
 ## Overview
 Plants spend effort on uptime, quality records, supplier management, product-compliance paperwork and safety/environmental reporting. Manual work concentrates where one engineer must join evidence from many systems (CMMS, QMS, ERP, PLM, historian) and write a signed record: CAPA files, supplier corrective actions, change-impact reviews, material declarations and regulatory filings. Most of these end in a human signature, which is why agents (retrieve, cross-check, draft, route for approval) fit better than a single model call.
@@ -17,6 +34,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 ## Use cases
 
 ### 1. Maintenance troubleshooting and work-order drafting from manuals, CMMS history and sensor data
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/1.svg" width="100%" alt="Maintenance troubleshooting and work-order drafting from manuals, CMMS history and sensor data. The agent reads: Equipment history, OEM manuals, Sensor trends. It works through: Classify the fault, Find similar failures, Rank the causes, Draft the work order. Maintenance planner: approves the work order.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: plant operations / reliability. Systems: CMMS (Maximo), historian, OEM manuals, ERP spare-parts stock. Regulation/audit: LOTO (1910.147), ISO 12100; every recommendation logged. Human gate: maintenance planner approves the work order; agent never actuates equipment.
 - **Problem and today's workflow:** When a line stops, technicians search PDF manuals, old work orders and trends by hand, then request parts. Knowledge leaves with retiring technicians.
@@ -27,6 +49,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. CAPA investigation and effectiveness checks (regulated plants)
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/2.svg" width="100%" alt="CAPA investigation and effectiveness checks (regulated plants). The agent reads: Quality records, Complaints, Batch history. It works through: Cluster the records, Suggest root causes, Draft the plan, Schedule checks. Quality head: signs the CAPA closure.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: quality/regulatory head at device or pharma plant. Systems: QMS, complaint system, ERP batch/lot, audit tracker. Regulation: 21 CFR 820 / ISO 13485, Part 11 audit trail. Human gate: quality head signs CAPA closure.
 - **Problem and today's workflow:** Quality engineers gather complaints, NCRs, batch records and audit findings, run root-cause analysis, write the CAPA and schedule effectiveness checks by hand.
@@ -37,6 +64,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 3. Supplier embedded-emissions data collection for EU CBAM declarations
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/3.svg" width="100%" alt="Supplier embedded-emissions data collection for EU CBAM declarations. The agent reads: Import records, Supplier reports, Default values. It works through: Map imports to codes, Request supplier data, Compute emissions, Draft declaration. Compliance officer: signs the declaration.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: importers/EU manufacturers of steel, aluminium, cement, fertiliser. Systems: ERP purchasing, customs declarations, supplier portals, CBAM registry. Regulation: Reg. (EU) 2023/956 (definitive period from 1 Jan 2026). Human gate: compliance officer signs declaration.
 - **Problem and today's workflow:** Teams chase non-EU suppliers by email for installation-level emissions, check them against default values and CN codes in spreadsheets.
@@ -47,6 +79,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Electronic component obsolescence and last-time-buy decisions
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/4.svg" width="100%" alt="Electronic component obsolescence and last-time-buy decisions. The agent reads: Bill of materials, Distributor stock, End-of-life notices. It works through: Flag at-risk parts, Find alternatives, Forecast demand, Draft the buy plan. Engineering and purchasing: sign the plan.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: sustainment/procurement in defence, avionics, medical, industrial. Systems: PLM/BOM, ERP, distributor APIs, PCN feeds. Regulation: RoHS, DFARS/AS5553 counterfeit avoidance, configuration control. Human gate: engineering and procurement sign buy/redesign plan.
 - **Problem and today's workflow:** Engineers track EOL notices by hand, hunt form-fit-function alternates and decide last-time-buy quantities across thousands of BOM lines.
@@ -57,6 +94,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 5. Tariff classification (HS code) and origin determination
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/5.svg" width="100%" alt="Tariff classification (HS code) and origin determination. The agent reads: Item master, Product specs, Customs rulings. It works through: Extract attributes, Shortlist the codes, Cite the rulings, Flag low confidence. Licensed broker: signs the classification.">
+</p>
+
 - **Tier:** B (classification model does core; agent assembles evidence and routes) | Enterprise: pass
 - **Enterprise check:** Buyer: trade-compliance at manufacturers/importers. Systems: ERP/GTS item master, PLM specs, customs broker portal. Regulation: 19 U.S.C. 1592, reasonable care. Human gate: licensed broker/compliance lead signs.
 - **Problem and today's workflow:** Analysts classify thousands of parts from specs and drawings, search rulings and apply duty programs.
@@ -67,6 +109,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Corrected, search done yes
 
 ### 6. Supplier corrective action (SCAR / 8D) review and escalation
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/6.svg" width="100%" alt="Supplier corrective action (SCAR / 8D) review and escalation. The agent reads: Supplier 8D reports, Defect records, Receiving inspections. It works through: Check completeness, Test the root cause, Compare past repeats, Propose a decision. Supplier quality engineer: accepts or rejects.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: supplier quality. Systems: QMS NCR module, ERP receiving/inspection, supplier portal. Regulation/audit: ISO 9001 s.8.4, IATF 16949 where automotive. Human gate: supplier quality engineer accepts or rejects 8D.
 - **Problem and today's workflow:** Engineers read supplier 8D PDFs, judge whether root cause and containment are credible, chase late responses and update scorecards.
@@ -77,6 +124,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 7. Product material compliance (REACH SVHC, RoHS, SCIP) across supplier declarations
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/7.svg" width="100%" alt="Product material compliance (REACH SVHC, RoHS, SCIP) across supplier declarations. The agent reads: Bill of materials, Supplier declarations, Restricted list. It works through: Compare list changes, Find affected parts, Request declarations, Draft notifications. Compliance manager: approves submissions.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: product compliance at electronics/industrial OEMs. Systems: PLM BOM, supplier material declarations (IPC-1752), ECHA SCIP. Regulation: REACH Art. 33, RoHS 2011/65/EU, WFD 2018/851. Human gate: compliance manager approves declarations and SCIP submissions.
 - **Problem and today's workflow:** Each Candidate List update (twice a year) requires re-checking every BOM item against supplier declarations by email and spreadsheet.
@@ -87,6 +139,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Verified, search done yes
 
 ### 8. Engineering change order (ECO) impact analysis across BOM, inventory and compliance
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/8.svg" width="100%" alt="Engineering change order (ECO) impact analysis across BOM, inventory and compliance. The agent reads: Product structure, Stock and open orders, Regulatory files. It works through: List what is affected, Estimate the cost, Flag the filings, Draft the package. Change control board: approves the change.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: engineering/ops. Systems: PLM, ERP (inventory, open POs, work orders), QMS, regulatory files. Regulation: design-change control (21 CFR 820, AS9100 s.8.5.6). Human gate: change control board approves.
 - **Problem and today's workflow:** Engineers manually trace where-used, open orders, validation, labelling and certification impacts before a change board meets.
@@ -97,6 +154,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 9. Process safety management of change (MOC) and PHA action tracking
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/9.svg" width="100%" alt="Process safety management of change (MOC) and PHA action tracking. The agent reads: Change requests, Plant drawings, Hazard studies. It works through: Find affected steps, Draft the checklist, List the updates, Track closure. Process safety lead: signs with operations.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: chemical/process plants. Systems: MOC workflow, P&IDs, PHA database, CMMS. Regulation: OSHA 29 CFR 1910.119 (l) MOC, (e) PHA. Human gate: process safety lead and operations sign MOC and pre-startup review.
 - **Problem and today's workflow:** Engineers check each proposed change against P&IDs, prior PHAs and operating procedures, then chase open recommendations.
@@ -107,6 +169,11 @@ Plants spend effort on uptime, quality records, supplier management, product-com
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 10. Environmental release reporting (TRI Form R / EPCRA) data assembly and QA
+
+<p align="center">
+  <img src="../images/use-cases/manufacturing/10.svg" width="100%" alt="Environmental release reporting (TRI Form R / EPCRA) data assembly and QA. The agent reads: Purchasing records, Chemical inventory, Waste manifests. It works through: Check the thresholds, Estimate releases, Flag big changes, Draft Form R. Certifying official: signs the report.">
+</p>
+
 - **Tier:** B | Enterprise: pass
 - **Enterprise check:** Buyer: EHS at manufacturing sites. Systems: ERP purchasing, chemical inventory, air permits, waste manifests. Regulation: EPCRA s.313 (40 CFR 372). Human gate: certifying official signs.
 - **Problem and today's workflow:** EHS staff compile thresholds, releases and waste-management quantities from multiple systems each year and reconcile against prior reports.

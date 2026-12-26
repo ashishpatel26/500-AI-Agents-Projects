@@ -1,10 +1,27 @@
 # Government & Public Safety
 
+<!-- icon: government -->
+
 <p align="center">
-  <img src="../images/industries/government.svg" width="160" alt="Government &amp; Public Safety, animated icon">
+  <img src="../images/use-cases/government-public-safety/banner.svg" width="100%" alt="Government &amp; Public Safety: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. FOIA / public-records request processing and redaction](#1-foia--public-records-request-processing-and-redaction) | FOIA officer |
+| [2. SNAP eligibility casework and payment-error prevention](#2-snap-eligibility-casework-and-payment-error-prevention) | Caseworker |
+| [3. Unemployment-insurance fraud and improper-payment triage](#3-unemployment-insurance-fraud-and-improper-payment-triage) | Claims adjudicator |
+| [4. NEPA environmental-review document preparation](#4-nepa-environmental-review-document-preparation) | Agency NEPA lead |
+| [5. VA disability claims evidence review](#5-va-disability-claims-evidence-review) | Rating specialist |
+| [6. Body-worn-camera footage review and redaction for public-records release](#6-body-worn-camera-footage-review-and-redaction-for-public-records-release) | Records custodian |
+| [7. Rulemaking public-comment analysis](#7-rulemaking-public-comment-analysis) | Rule-writing team |
+| [8. Authorization-to-operate (RMF/FedRAMP) package preparation](#8-authorization-to-operate-rmffedramp-package-preparation) | Authorizing official |
+| [9. Personnel-vetting investigation preparation](#9-personnel-vetting-investigation-preparation) | Vetting adjudicator |
+| [10. Medicaid renewal (ex parte) and procedural-denial prevention](#10-medicaid-renewal-ex-parte-and-procedural-denial-prevention) | Caseworker |
 
 ## Overview
 Government agencies spend effort on adjudicating claims and benefits, producing records and rulemaking files, and proving compliance. Manual work concentrates in reading evidence, applying statute or policy to each case, redacting records, and documenting decisions for appeal or audit. Every outcome is reviewable (appeals, litigation, IG audits), so agents must assist officials who keep decision authority. Safety-critical real-time functions (for example 911 dispatch) are deliberately excluded.
@@ -17,6 +34,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 ## Use cases
 
 ### 1. FOIA / public-records request processing and redaction
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/1.svg" width="100%" alt="FOIA / public-records request processing and redaction. The agent reads: Email and record stores, FOIA case system, Exemption rules. It works through: Search the records, Remove duplicates, Propose redactions. FOIA officer: approves every release.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a federal or state agency; systems are email/records stores and FOIA case system; FOIA exemptions, Privacy Act, 20-working-day clock, litigable; FOIA officer signs release.
 - **Problem and today's workflow:** FOIA staff search multiple repositories, review each page for exemptions (b)(5)/(b)(6), redact by hand and track deadlines.
@@ -27,6 +49,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 2. SNAP eligibility casework and payment-error prevention
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/2.svg" width="100%" alt="SNAP eligibility casework and payment-error prevention. The agent reads: Household documents, Wage databases, State rules. It works through: Extract income data, Match the wages, Apply state rules, Draft case notes. Caseworker: certifies the budget.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a state human-services agency; systems are state eligibility system, wage databases, paystub uploads; federal QC sanctions, due-process notices; caseworker approves each determination.
 - **Problem and today's workflow:** Caseworkers verify income and household composition from paystubs and data matches under state-specific rules.
@@ -37,6 +64,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 3. Unemployment-insurance fraud and improper-payment triage
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/3.svg" width="100%" alt="Unemployment-insurance fraud and improper-payment triage. The agent reads: Benefit claims, Wage records, Bank and device data. It works through: Analyse the links, Check identity, Compare the wages, Write up the case. Claims adjudicator: decides any stoppage.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a state workforce agency; systems are UI claims system, wage records, bank/IP data, NASWA IDH; due process on benefit stoppage; adjudicator signs.
 - **Problem and today's workflow:** Investigators work cross-match hits for identity theft, multistate claims and deceased claimants, then adjudicate and recover.
@@ -47,6 +79,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 4. NEPA environmental-review document preparation
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/4.svg" width="100%" alt="NEPA environmental-review document preparation. The agent reads: Past impact statements, GIS data, Public comments. It works through: Find past statements, Pull site data, Cluster comments, Check citations. Agency NEPA lead: owns and signs the record.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a federal agency or contractor; systems are EIS repository, GIS, comment databases; APA litigation over the record; agency NEPA lead signs.
 - **Problem and today's workflow:** Staff compile scoping, comment responses and cross-reference studies.
@@ -57,6 +94,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. VA disability claims evidence review
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/5.svg" width="100%" alt="VA disability claims evidence review. The agent reads: Service records, Medical exam reports, Rating schedule. It works through: Read the records, Extract conditions, Find the criteria, Summarise evidence. Rating specialist: makes every decision.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is VBA or a state veterans agency; systems are VBMS, service treatment records, exam reports; 38 CFR rating schedule, appeal rights; rating specialist decides.
 - **Problem and today's workflow:** Rating staff read hundreds of pages of medical evidence, identify claimed conditions and match to diagnostic codes.
@@ -67,6 +109,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 6. Body-worn-camera footage review and redaction for public-records release
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/6.svg" width="100%" alt="Body-worn-camera footage review and redaction for public-records release. The agent reads: Body-camera video, Records requests, Audio tracks. It works through: Detect faces and plates, Detect spoken names, Apply redactions, Log each change. Records custodian: reviews before release.">
+</p>
+
 - **Tier:** B. Enterprise: pass
 - **Enterprise check:** Buyer is a police department or records unit; systems are digital evidence management (Axon, Motorola) and records requests portal; state public-records laws, CJIS; records custodian approves.
 - **Problem and today's workflow:** Staff scrub video and audio to blur faces, plates, minors and victims.
@@ -77,6 +124,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 7. Rulemaking public-comment analysis
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/7.svg" width="100%" alt="Rulemaking public-comment analysis. The agent reads: Public comments, Proposed rule, Issue list. It works through: Group near-duplicates, Sort by issue, Draft cited responses. Rule-writing team: approves each response.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a regulatory agency; systems are Regulations.gov/FDMS; APA requires responding to significant comments; rule-writer attests to the record.
 - **Problem and today's workflow:** Staff read, de-duplicate and categorize comments (including mass campaigns) and draft responses.
@@ -87,6 +139,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes (search only)
 
 ### 8. Authorization-to-operate (RMF/FedRAMP) package preparation
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/8.svg" width="100%" alt="Authorization-to-operate (RMF/FedRAMP) package preparation. The agent reads: Security scans, System inventory, Control catalogue. It works through: Query the systems, Draft control narratives, Generate OSCAL files, Track open actions. Authorizing official: decides after ISSO review.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is an agency CISO or vendor; systems are eMASS/GRC, scanners, CMDB; NIST 800-37/800-53, FedRAMP; authorizing official signs.
 - **Problem and today's workflow:** ISSOs write control narratives, collect evidence and track POA&Ms by hand.
@@ -97,6 +154,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 9. Personnel-vetting investigation preparation
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/9.svg" width="100%" alt="Personnel-vetting investigation preparation. The agent reads: Vetting questionnaire, Records checks, Investigation files. It works through: Parse the form, Queue records checks, Flag discrepancies. Vetting adjudicator: makes every determination.">
+</p>
+
 - **Tier:** B. Enterprise: pass
 - **Enterprise check:** Buyer is DCSA / federal security office; systems are DISS/NBIS, investigative databases; Executive Orders and SEAD 4 adjudicative guidelines; adjudicator decides.
 - **Problem and today's workflow:** Staff compile and reconcile SF-86 data, records checks and interviews.
@@ -107,6 +169,11 @@ Government agencies spend effort on adjudicating claims and benefits, producing 
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 10. Medicaid renewal (ex parte) and procedural-denial prevention
+
+<p align="center">
+  <img src="../images/use-cases/government-public-safety/10.svg" width="100%" alt="Medicaid renewal (ex parte) and procedural-denial prevention. The agent reads: Eligibility records, Wage and data hubs, Mailed notices. It works through: Match the data sources, Prepare notices, Schedule outreach. Caseworker: approves any termination.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a state Medicaid agency; systems are eligibility system, data hubs, mailed-notice vendors; 42 CFR 435.916 ex parte renewal rule; caseworker approves terminations.
 - **Problem and today's workflow:** Caseworkers try data-based renewals, then send forms and chase responses.

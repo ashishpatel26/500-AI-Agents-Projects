@@ -1,10 +1,27 @@
 # HR & Workforce
 
+<!-- icon: human-resources -->
+
 <p align="center">
-  <img src="../images/industries/human-resources.svg" width="160" alt="HR &amp; Workforce, animated icon">
+  <img src="../images/use-cases/hr-workforce/banner.svg" width="100%" alt="HR &amp; Workforce: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Hiring-decision bias monitoring across the applicant funnel](#1-hiring-decision-bias-monitoring-across-the-applicant-funnel) | Recruiting and legal |
+| [2. Automated employment decision tool (AEDT) compliance monitoring](#2-automated-employment-decision-tool-aedt-compliance-monitoring) | Employment counsel |
+| [3. Public-sector time-to-hire orchestration](#3-public-sector-time-to-hire-orchestration) | HR specialist |
+| [4. Form I-9 audit and remediation](#4-form-i-9-audit-and-remediation) | HR and counsel |
+| [5. Payroll and wage-and-hour error auditing](#5-payroll-and-wage-and-hour-error-auditing) | Payroll manager |
+| [6. Pay-equity analysis and EU Pay Transparency reporting](#6-pay-equity-analysis-and-eu-pay-transparency-reporting) | Compensation committee |
+| [7. Discrimination charge response and workplace investigation case management](#7-discrimination-charge-response-and-workplace-investigation-case-management) | Employment counsel |
+| [8. OSHA injury recordkeeping and electronic submission](#8-osha-injury-recordkeeping-and-electronic-submission) | EHS manager |
+| [9. Worker-classification (contractor vs employee) review](#9-worker-classification-contractor-vs-employee-review) | Employment counsel |
+| [10. Leave (FMLA) and ADA accommodation case administration](#10-leave-fmla-and-ada-accommodation-case-administration) | Leave specialist |
 
 ## Overview
 HR and payroll teams spend effort on compliance-driven reconciliation: hiring records, work-authorization paperwork, pay calculations, leave and injury logs, and responses to regulators. Manual work concentrates in cross-checking HRIS, ATS, payroll and timekeeping data, and in documenting decisions for audits. Hiring and employee-decision use cases carry fairness and legal exposure, so every agent here keeps a human decision-maker.
@@ -17,6 +34,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 ## Use cases
 
 ### 1. Hiring-decision bias monitoring across the applicant funnel
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/1.svg" width="100%" alt="Hiring-decision bias monitoring across the applicant funnel. The agent reads: Applicant records, Requisition data, Demographics. It works through: Pull funnel data, Compute selection rates, Draft the audit memo, Open fix tickets. Recruiting and legal: decide any change.">
+</p>
+
 - **Tier:** B (statistics do the core; agent gathers data, writes findings, routes remediation) Enterprise: needs figure (research result, no volume or dollar figure)
 - **Enterprise check:** Buyer: employer TA / legal. Systems: ATS, HRIS demographics, requisition data. Regulation: Title VII adverse impact, NYC LL144, EU AI Act. Human gate: recruiter/legal decide changes; no autonomous rejections.
 - **Problem and today's workflow:** Analysts export stage-by-stage funnel data and compute adverse-impact ratios occasionally; screening tools themselves are rarely audited.
@@ -27,6 +49,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Verified (search excerpt), repos checked yes
 
 ### 2. Automated employment decision tool (AEDT) compliance monitoring
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/2.svg" width="100%" alt="Automated employment decision tool (AEDT) compliance monitoring. The agent reads: Careers pages, Hiring tools in use, Vendor bias audits. It works through: Scan careers pages, List the tools, Compare to audits, Draft a gap report. Employment counsel: signs notices and findings.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: employer compliance, or city enforcement agency. Systems: career sites, vendor audit reports, ATS config. Regulation: NYC LL144. Human gate: counsel signs notices and findings.
 - **Problem and today's workflow:** Compliance staff manually find AEDT use, check for posted bias audits and candidate notices.
@@ -37,6 +64,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 3. Public-sector time-to-hire orchestration
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/3.svg" width="100%" alt="Public-sector time-to-hire orchestration. The agent reads: Job requisitions, Panel calendars, Clearance systems. It works through: Track each stage, Draft crosswalks, Schedule panels, Escalate stalls. HR specialist: certifies candidates.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (days, no dollar figure)
 - **Enterprise check:** Buyer: agency HR. Systems: USAJOBS/ATS, calendars, background-check and clearance systems. Regulation: merit system principles, veterans' preference, Section 508. Human gate: HR specialist certifies candidates.
 - **Problem and today's workflow:** Specialists classify positions, screen against qualifications, schedule panels and chase clearances by email.
@@ -47,6 +79,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 4. Form I-9 audit and remediation
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/4.svg" width="100%" alt="Form I-9 audit and remediation. The agent reads: I-9 forms, HR records, E-Verify. It works through: Extract the fields, Compute due dates, Cross-check HR data, Queue corrections. HR and counsel: approve; nothing is backdated.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (per-form penalty only)
 - **Enterprise check:** Buyer: HR/legal. Systems: I-9 platform/paper scans, HRIS, E-Verify. Regulation: 8 CFR 274a; anti-discrimination (IER) limits on over-documentation. Human gate: HR/counsel approve corrections.
 - **Problem and today's workflow:** Reviewers check form completeness, document types and reverification dates across thousands of employees.
@@ -57,6 +94,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Corrected (search excerpts), repos checked yes
 
 ### 5. Payroll and wage-and-hour error auditing
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/5.svg" width="100%" alt="Payroll and wage-and-hour error auditing. The agent reads: Time punches, Pay stubs, Work schedules. It works through: Match punches to pay, Apply the wage rules, Flag errors, Compute back pay. Payroll manager: approves corrections.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: payroll/HR. Systems: timekeeping, payroll, scheduling. Regulation: FLSA, state wage laws. Human gate: payroll manager approves corrections.
 - **Problem and today's workflow:** Auditors sample pay periods for overtime, rounding, meal-break and deduction errors.
@@ -67,6 +109,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Corrected (search excerpts), repos checked yes
 
 ### 6. Pay-equity analysis and EU Pay Transparency reporting
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/6.svg" width="100%" alt="Pay-equity analysis and EU Pay Transparency reporting. The agent reads: HR records, Payroll data, Job architecture. It works through: Group equal-value jobs, Compute the pay gaps, Draft explanations. Compensation committee: approves the budget.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (regulatory deadline, no volume or dollar figure)
 - **Enterprise check:** Buyer: reward/legal. Systems: HRIS, payroll, job architecture. Regulation: Directive (EU) 2023/970 (transposition due 7 June 2026; 250+ employers report annually from 2027; 150-249 first report 7 June 2027). Human gate: compensation committee and works councils.
 - **Problem and today's workflow:** Analysts build job-level pay comparisons in spreadsheets across countries.
@@ -77,6 +124,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 7. Discrimination charge response and workplace investigation case management
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/7.svg" width="100%" alt="Discrimination charge response and workplace investigation case management. The agent reads: Charge notice, Email archives, HR records. It works through: Index the evidence, Build the timeline, Screen for privilege, Draft the statement. Employment counsel: approves and signs.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: employee-relations/legal. Systems: HRIS, email/chat archives, case management, EEOC portal. Regulation: Title VII/ADA/ADEA, litigation holds. Human gate: counsel approves position statements.
 - **Problem and today's workflow:** Staff collect personnel files and communications and draft position statements under tight deadlines.
@@ -87,6 +139,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 8. OSHA injury recordkeeping and electronic submission
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/8.svg" width="100%" alt="OSHA injury recordkeeping and electronic submission. The agent reads: Incident reports, Injury claims, HR records. It works through: Classify each case, Cite the rule, Fill in the forms, Flag late entries. EHS manager: certifies the logs.">
+</p>
+
 - **Tier:** B Enterprise: pass
 - **Enterprise check:** Buyer: EHS/HR. Systems: incident reports, workers' comp claims, HRIS. Regulation: 29 CFR 1904 (Forms 300/300A/301). Human gate: EHS manager certifies logs.
 - **Problem and today's workflow:** Staff decide recordability (medical treatment, restricted work) and maintain logs.
@@ -97,6 +154,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 9. Worker-classification (contractor vs employee) review
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/9.svg" width="100%" alt="Worker-classification (contractor vs employee) review. The agent reads: Vendor records, Contracts, Engagement details. It works through: Collect the facts, Score each factor, Cite the contract, Build a triage list. Employment counsel: decides the status.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (a contested rate, no dollar figure)
 - **Enterprise check:** Buyer: HR/legal/procurement. Systems: AP/vendor master, contracts, engagement records. Regulation: FLSA economic-reality test (DOL rule status in flux), IRS common-law, state ABC tests. Human gate: counsel decides.
 - **Problem and today's workflow:** Reviewers examine contractors one by one against multi-factor tests.
@@ -107,6 +169,11 @@ HR and payroll teams spend effort on compliance-driven reconciliation: hiring re
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 10. Leave (FMLA) and ADA accommodation case administration
+
+<p align="center">
+  <img src="../images/use-cases/hr-workforce/10.svg" width="100%" alt="Leave (FMLA) and ADA accommodation case administration. The agent reads: Leave requests, Medical certificates, Usage records. It works through: Check eligibility, Send deadline notices, Draft gap letters, Reconcile usage. Leave specialist: approves each case.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: leave/benefits team. Systems: HRIS, leave vendor, medical certification docs. Regulation: FMLA, ADA, state paid-leave. Human gate: leave specialist approves.
 - **Problem and today's workflow:** Specialists track eligibility, certifications, intermittent-leave usage and notice deadlines.

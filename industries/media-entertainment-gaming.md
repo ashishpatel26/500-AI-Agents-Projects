@@ -1,10 +1,27 @@
 # Media, Entertainment & Gaming
 
+<!-- icon: entertainment -->
+
 <p align="center">
-  <img src="../images/industries/entertainment.svg" width="160" alt="Media, Entertainment &amp; Gaming, animated icon">
+  <img src="../images/use-cases/media-entertainment-gaming/banner.svg" width="100%" alt="Media, Entertainment &amp; Gaming: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Music sync rights clearance](#1-music-sync-rights-clearance) | Music supervisor |
+| [2. Royalty statement reconciliation and audit](#2-royalty-statement-reconciliation-and-audit) | Royalty accountant |
+| [3. DSA statements-of-reasons and moderation case handling](#3-dsa-statements-of-reasons-and-moderation-case-handling) | Human moderator |
+| [4. Online game harassment report triage](#4-online-game-harassment-report-triage) | Human reviewer |
+| [5. Live-sports piracy detection and takedown](#5-live-sports-piracy-detection-and-takedown) | Rights lawyer |
+| [6. Subtitle and dubbing localization QC](#6-subtitle-and-dubbing-localization-qc) | Linguist |
+| [7. Ad campaign delivery reconciliation and invoice dispute](#7-ad-campaign-delivery-reconciliation-and-invoice-dispute) | Media finance |
+| [8. Guild residuals and production payment compliance](#8-guild-residuals-and-production-payment-compliance) | Production accountant |
+| [9. Online gambling AML and responsible-gambling interventions](#9-online-gambling-aml-and-responsible-gambling-interventions) | Money laundering officer |
+| [10. Accessibility compliance for video services (EAA)](#10-accessibility-compliance-for-video-services-eaa) | Accessibility lead |
 
 ## Overview
 Studios, labels, platforms, broadcasters and game publishers spend effort on rights and royalty accounting, content-policy enforcement, localization and compliance. Manual work concentrates in matching usage to rights holders across fragmented databases, per-decision reasoning for moderation and takedowns, and reconciling money flows between partners.
@@ -17,6 +34,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 ## Use cases
 
 ### 1. Music sync rights clearance
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/1.svg" width="100%" alt="Music sync rights clearance. The agent reads: Cue sheets, Ownership databases, Contracts. It works through: Identify the cues, Look up the owners, Draft quote requests, Track replies. Music supervisor: approves with legal.">
+</p>
+
 - **Tier:** A Enterprise: needs figure
 - **Enterprise check:** Buyer: studio/streamer clearance dept. Systems: cue sheets, publisher/society databases, contract repository. Regulation: copyright, contractual confidentiality. Human gate: music supervisor and legal approve quotes and licences.
 - **Problem and today's workflow:** Coordinators identify each composition and master, trace splits, request quotes and track status.
@@ -27,6 +49,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 2. Royalty statement reconciliation and audit
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/2.svg" width="100%" alt="Royalty statement reconciliation and audit. The agent reads: Streaming statements, Royalty system, Bank records. It works through: Read the statements, Match the works, Flag discrepancies, Draft the claims. Royalty accountant: approves the claims.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: publisher/label/rights admin. Systems: DSP statements, royalty system, MLC portal, bank. Regulation: contractual audit rights, MMA. Human gate: royalty accountant approves claims and disputes.
 - **Problem and today's workflow:** Accountants match DSP lines to catalog, chase unmatched usage and reconcile payments.
@@ -37,6 +64,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 3. DSA statements-of-reasons and moderation case handling
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/3.svg" width="100%" alt="DSA statements-of-reasons and moderation case handling. The agent reads: Reported content, Account history, Platform policy. It works through: Look up the policy, Gather context, Draft the decision, Escalate severe cases. Human moderator: decides severe cases.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: platform trust and safety. Systems: case tools, account history, DSA database API. Regulation: DSA. Human gate: humans own borderline and severe cases.
 - **Problem and today's workflow:** Reviewers decide on flagged content and write a statement of reasons.
@@ -47,6 +79,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Online game harassment report triage
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/4.svg" width="100%" alt="Online game harassment report triage. The agent reads: Player reports, Chat and voice logs, Past sanctions. It works through: Gather the history, Assess context, Propose a sanction, Route appeals. Human reviewer: decides severe cases and appeals.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (survey percentage, no dollar figure)
 - **Enterprise check:** Buyer: game publisher T&S. Systems: report queue, chat/voice logs, sanctions DB. Regulation: COPPA, UK OSA, DSA, recording consent. Human gate: humans review severe cases and appeals.
 - **Problem and today's workflow:** Moderators read report context and apply graduated sanctions.
@@ -57,6 +94,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. Live-sports piracy detection and takedown
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/5.svg" width="100%" alt="Live-sports piracy detection and takedown. The agent reads: Stream monitoring, Rights calendar, Content fingerprints. It works through: Find the streams, Match fingerprints, Check rights window, Prepare notices. Rights lawyer: approves bulk or disputed notices.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (usage rate, no dollar figure)
 - **Enterprise check:** Buyer: rights holder. Systems: stream monitoring, rights calendar, notice systems. Regulation: DMCA 512(f), DSA notice rules. Human gate: lawyer approves bulk/contentious notices.
 - **Problem and today's workflow:** Teams find streams during matches, verify rights and send notices in minutes.
@@ -67,6 +109,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified (search excerpt), repos checked yes
 
 ### 6. Subtitle and dubbing localization QC
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/6.svg" width="100%" alt="Subtitle and dubbing localization QC. The agent reads: Subtitle files, Style guides, Dubbing scripts. It works through: Check the style guide, Flag problem lines, Route to linguists. Linguist: approves the flagged lines.">
+</p>
+
 - **Tier:** B Enterprise: needs figure (no dollar figure)
 - **Enterprise check:** Buyer: streamer/studio localization. Systems: TMS, subtitle files, style guides. Regulation: performer consent, age-rating claims. Human gate: linguists approve flagged lines.
 - **Problem and today's workflow:** Linguists check timing, terminology and style per language.
@@ -77,6 +124,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 7. Ad campaign delivery reconciliation and invoice dispute
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/7.svg" width="100%" alt="Ad campaign delivery reconciliation and invoice dispute. The agent reads: Ad server data, Buying platform logs, Invoices. It works through: Reconcile delivery, Flag discrepancies, Draft make-good requests. Media finance: approves the credits.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: advertiser/agency/publisher. Systems: ad servers, DSP logs, billing. Regulation: contract audit, privacy. Human gate: media finance approves credits.
 - **Problem and today's workflow:** Teams compare insertion orders to delivery and invoices.
@@ -87,6 +139,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 8. Guild residuals and production payment compliance
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/8.svg" width="100%" alt="Guild residuals and production payment compliance. The agent reads: Guild contracts, Payroll data, Distribution revenue. It works through: Parse contract rules, Compute amounts, Reconcile payments. Production accountant: approves payments.">
+</p>
+
 - **Tier:** A Enterprise: needs figure (no residual volume)
 - **Enterprise check:** Buyer: studio production accounting. Systems: payroll, distribution revenue, guild reporting. Regulation: SAG-AFTRA/WGA/DGA agreements. Human gate: accountant approves payments.
 - **Problem and today's workflow:** Staff compute residuals from contract tiers and exhibition data.
@@ -97,6 +154,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Corrected (search excerpt), repos checked yes
 
 ### 9. Online gambling AML and responsible-gambling interventions
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/9.svg" width="100%" alt="Online gambling AML and responsible-gambling interventions. The agent reads: Player accounts, Payment history, Identity checks. It works through: Assemble the case, Draft the report, Draft player contact. Money laundering officer: decides on reports.">
+</p>
+
 - **Tier:** A Enterprise: pass
 - **Enterprise check:** Buyer: licensed operator compliance. Systems: player account, payments, KYC. Regulation: UK Gambling Act, LCCP, MLR 2017. Human gate: MLRO decides SARs.
 - **Problem and today's workflow:** Analysts review alerts and affordability.
@@ -107,6 +169,11 @@ Studios, labels, platforms, broadcasters and game publishers spend effort on rig
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 10. Accessibility compliance for video services (EAA)
+
+<p align="center">
+  <img src="../images/use-cases/media-entertainment-gaming/10.svg" width="100%" alt="Accessibility compliance for video services (EAA). The agent reads: Video catalogue, Caption files, Audio description. It works through: Audit the catalogue, Queue missing assets, Check the quality. Accessibility lead: approves the result.">
+</p>
+
 - **Tier:** B Enterprise: needs figure
 - **Enterprise check:** Buyer: streamer/broadcaster. Systems: MAM, caption/AD vendors. Regulation: Directive 2019/882 from 28 June 2025. Human gate: accessibility lead approves.
 - **Problem and today's workflow:** Staff audit catalogs for captions and audio description.

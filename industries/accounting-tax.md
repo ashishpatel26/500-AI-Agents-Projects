@@ -1,10 +1,27 @@
 # Accounting & Tax
 
+<!-- icon: accounting -->
+
 <p align="center">
-  <img src="../images/industries/accounting.svg" width="160" alt="Accounting &amp; Tax, animated icon">
+  <img src="../images/use-cases/accounting-tax/banner.svg" width="100%" alt="Accounting &amp; Tax: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Audit testing of journal entries and estimates](#1-audit-testing-of-journal-entries-and-estimates) | Audit partner |
+| [2. Pillar Two (GloBE) data collection and top-up tax computation](#2-pillar-two-globe-data-collection-and-top-up-tax-computation) | Tax director |
+| [3. IRS notice triage and response preparation](#3-irs-notice-triage-and-response-preparation) | CPA or enrolled agent |
+| [4. Month-end close and intercompany reconciliation](#4-month-end-close-and-intercompany-reconciliation) | Reviewer |
+| [5. US sales-tax exemption-certificate and nexus compliance](#5-us-sales-tax-exemption-certificate-and-nexus-compliance) | Tax manager |
+| [6. Accounts payable invoice exception handling (three-way match)](#6-accounts-payable-invoice-exception-handling-three-way-match) | AP supervisor |
+| [7. Revenue-recognition contract review (ASC 606 / IFRS 15)](#7-revenue-recognition-contract-review-asc-606--ifrs-15) | Controller |
+| [8. Transfer pricing documentation (master file, local file, intercompany agreements)](#8-transfer-pricing-documentation-master-file-local-file-intercompany-agreements) | Tax director |
+| [9. ESG / CSRD sustainability data assurance](#9-esg--csrd-sustainability-data-assurance) | Assurer |
+| [10. SOX 404 control testing evidence collection](#10-sox-404-control-testing-evidence-collection) | Audit manager |
 
 ## Overview
 Finance, audit and tax teams spend effort on period close, reconciliations, payables control, audit evidence, and multi-jurisdiction tax compliance. Manual work concentrates in matching documents to ledger entries, reading contracts and notices, and compiling evidence for reviewers. Everything is subject to internal controls and auditor or tax-authority scrutiny.
@@ -24,6 +41,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 ## Use cases
 
 ### 1. Audit testing of journal entries and estimates
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/1.svg" width="100%" alt="Audit testing of journal entries and estimates. The agent reads: ERP ledger extracts, Audit workpapers, Support documents. It works through: Scan every journal entry, Trace selected entries, Draft cited conclusions. Audit partner: judges and signs the conclusions.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: audit firms and internal audit. Systems: client ERP/GL extracts, audit workpaper platform, support documents. Regulation: PCAOB AS 2401, AS 2110, AICPA AU-C 240. Human: senior and engagement partner review and sign.
 - **Problem and today's workflow:** Auditors sample entries, trace them to support, test estimates and document conclusions. Regulators repeatedly find insufficient evidence.
@@ -34,6 +56,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 2. Pillar Two (GloBE) data collection and top-up tax computation
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/2.svg" width="100%" alt="Pillar Two (GloBE) data collection and top-up tax computation. The agent reads: ERPs across countries, Consolidation system, Tax provision tool. It works through: Look up country rules, Calculate adjustments, Reconcile to statements. Tax director: approves positions and filings.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: multinational group tax department. Systems: ERPs across countries, consolidation system, tax provision tool, GIR templates. Regulation: OECD GloBE Model Rules, local QDMTT/IIR laws, safe-harbour guidance. Human: tax director signs.
 - **Problem and today's workflow:** Teams extract entity-level data, apply GloBE adjustments, test safe harbours and prepare the GloBE Information Return.
@@ -44,6 +71,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Verified, search done yes
 
 ### 3. IRS notice triage and response preparation
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/3.svg" width="100%" alt="IRS notice triage and response preparation. The agent reads: IRS notices, IRS transcripts, Tax software. It works through: Classify the notice, Check the computation, Draft the response, Track the deadline. CPA or enrolled agent: reviews before anything is sent.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: tax practices and corporate tax departments. Systems: practice management, IRS e-Services transcripts, tax software. Regulation: Circular 230, IRC 7216 consent, statutory response deadlines. Human: CPA/EA reviews and signs.
 - **Problem and today's workflow:** Staff read the notice, match to the return and transcripts, determine action and deadline and draft a reply.
@@ -54,6 +86,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Corrected, search done yes
 
 ### 4. Month-end close and intercompany reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/4.svg" width="100%" alt="Month-end close and intercompany reconciliation. The agent reads: General ledger, Intercompany module, Bank feeds. It works through: Match transactions, Look up FX rates, Propose journal entries. Reviewer: approves journal entries.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: controller organizations. Systems: ERP/GL, intercompany module, bank feeds, consolidation. Regulation: SOX ICFR, segregation of duties. Human: controller approves journal entries.
 - **Problem and today's workflow:** Accountants match intercompany balances, bank items and subledger differences, chase counterparties and book adjusting entries.
@@ -64,6 +101,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 5. US sales-tax exemption-certificate and nexus compliance
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/5.svg" width="100%" alt="US sales-tax exemption-certificate and nexus compliance. The agent reads: Exemption certificates, Customer master, State tax rules. It works through: Read certificates, Check state rules, Monitor nexus thresholds. Tax manager: approves certificates and registrations.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: corporate indirect-tax teams. Systems: ERP/billing, tax engine, certificate repository, state portals. Regulation: state sales-tax law, Wayfair (2018) economic nexus thresholds. Human: tax manager approves.
 - **Problem and today's workflow:** Staff collect and validate certificates per state and monitor nexus thresholds.
@@ -74,6 +116,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Accounts payable invoice exception handling (three-way match)
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/6.svg" width="100%" alt="Accounts payable invoice exception handling (three-way match). The agent reads: Vendor invoices, Purchase orders, Receiving records. It works through: Match the three records, Check vendor history, Detect duplicates, Message the approver. AP supervisor: approves payment of exceptions.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: finance shared services. Systems: ERP AP module, PO/receiving, vendor master, invoice capture, payment run. Regulation: SOX controls, sales/VAT rules, sanctions on payments. Human: AP supervisor approves payment of exceptions.
 - **Problem and today's workflow:** Clerks research price/quantity mismatches, missing PO or receipts, duplicate and suspicious invoices, and request approvals by email.
@@ -84,6 +131,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 7. Revenue-recognition contract review (ASC 606 / IFRS 15)
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/7.svg" width="100%" alt="Revenue-recognition contract review (ASC 606 / IFRS 15). The agent reads: Customer contracts, CRM and billing, Revenue subledger. It works through: Extract key clauses, Apply the five steps, Build the schedule. Controller: approves the accounting memo.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: technical accounting teams. Systems: contract repository/CLM, CRM, billing, revenue subledger. Regulation: ASC 606, auditor review. Human: revenue accountant and controller approve accounting memo.
 - **Problem and today's workflow:** Accountants read nonstandard contracts to identify performance obligations, variable consideration, and modifications, then draft memos and schedules.
@@ -94,6 +146,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos not checked
 
 ### 8. Transfer pricing documentation (master file, local file, intercompany agreements)
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/8.svg" width="100%" alt="Transfer pricing documentation (master file, local file, intercompany agreements). The agent reads: ERP intercompany data, Benchmark databases, Prior-year files. It works through: Pull intercompany data, Check local thresholds, Draft the documentation. Tax director: approves transfer pricing positions.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: multinational tax departments. Systems: ERP intercompany data, benchmarking databases, CbCR data, contract repository. Regulation: OECD BEPS Action 13 and local rules. Human: tax director approves positions.
 - **Problem and today's workflow:** Teams compile functional analyses, intercompany transaction data and benchmarking for each jurisdiction's local file each year.
@@ -104,6 +161,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 9. ESG / CSRD sustainability data assurance
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/9.svg" width="100%" alt="ESG / CSRD sustainability data assurance. The agent reads: ESG data platform, HR and energy data, Supplier data. It works through: Map data points, Trace each source, Check consistency, Build the evidence pack. Assurer: judges and signs.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: sustainability reporting teams and assurance providers. Systems: ESG data platform, ERP/HR/energy data, supplier data, report drafts. Regulation: CSRD/ESRS, limited assurance. Human: sustainability controller and assurer sign.
 - **Problem and today's workflow:** Teams collect data points from many sources, trace to evidence and reconcile with narrative disclosures.
@@ -114,6 +176,11 @@ Open-source note: GitHub search was rate-limited during this run, so "Open sourc
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 10. SOX 404 control testing evidence collection
+
+<p align="center">
+  <img src="../images/use-cases/accounting-tax/10.svg" width="100%" alt="SOX 404 control testing evidence collection. The agent reads: GRC tool, Access logs, Ticketing system. It works through: Select samples, Request evidence, Write workpapers. Audit manager: signs off deficiencies.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: internal audit / SOX PMO. Systems: GRC tool, ERP, ticketing, access logs. Regulation: SOX 404, PCAOB AS 2201. Human: control owner and audit manager conclude.
 - **Problem and today's workflow:** Testers request evidence from control owners, check against attributes and document exceptions.

@@ -1,10 +1,27 @@
 # Pharma, Biotech & Life Sciences
 
+<!-- icon: pharma -->
+
 <p align="center">
-  <img src="../images/industries/pharma.svg" width="160" alt="Pharma, Biotech &amp; Life Sciences, animated icon">
+  <img src="../images/use-cases/pharma-biotech/banner.svg" width="100%" alt="Pharma, Biotech &amp; Life Sciences: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Pharmacovigilance adverse-event case intake and triage](#1-pharmacovigilance-adverse-event-case-intake-and-triage) | Medical reviewer |
+| [2. Clinical-trial eligibility screening against free-text records](#2-clinical-trial-eligibility-screening-against-free-text-records) | Coordinator and investigator |
+| [3. Regulatory submission (eCTD) assembly and consistency check](#3-regulatory-submission-ectd-assembly-and-consistency-check) | Regulatory lead |
+| [4. Clinical trial site feasibility and selection](#4-clinical-trial-site-feasibility-and-selection) | Clinical operations lead |
+| [5. GxP deviation investigation and CAPA drafting](#5-gxp-deviation-investigation-and-capa-drafting) | Quality assurance |
+| [6. Safety literature surveillance](#6-safety-literature-surveillance) | Safety scientist |
+| [7. Clinical protocol authoring and amendment impact analysis](#7-clinical-protocol-authoring-and-amendment-impact-analysis) | Medical monitor |
+| [8. Clinical data review and query management](#8-clinical-data-review-and-query-management) | Data manager |
+| [9. Promotional material medical-legal-regulatory (MLR) review](#9-promotional-material-medical-legal-regulatory-mlr-review) | Medical and legal reviewers |
+| [10. Global regulatory change control and label variation tracking](#10-global-regulatory-change-control-and-label-variation-tracking) | Regulatory affairs |
 
 ## Overview
 Drug and device developers spend most non-laboratory effort on documents and compliance: safety case processing, trial operations, regulatory dossiers and quality records. Work concentrates in pharmacovigilance, clinical operations, regulatory affairs and quality assurance, where every step must be traceable and validated. Fixed regulatory clocks (for example expedited safety reports) and very expensive failures (the FY2027 PDUFA application fee with clinical data is $4,600,753, confirmed on RAPS) make errors costly, so agents must keep humans in the approval loop.
@@ -19,6 +36,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 ## Use cases
 
 ### 1. Pharmacovigilance adverse-event case intake and triage
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/1.svg" width="100%" alt="Pharmacovigilance adverse-event case intake and triage. The agent reads: Emails and call notes, Medical literature, Safety database. It works through: Extract the criteria, Code the event, Find duplicates, Draft the narrative. Medical reviewer: approves seriousness and cause.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a drug-safety department. Systems: safety database, MedDRA, source email/call-centre/literature, partner exchange. Regulated by ICH E2B(R3), GVP VI, 21 CFR 314.80/600.80, Part 11. Human gate: medical reviewer approves seriousness, causality and submission.
 - **Problem and today's workflow:** Case processors read unstructured reports, code terms to MedDRA, search for duplicates, write narratives and prepare expedited reports under 15-day clocks.
@@ -29,6 +51,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Clinical-trial eligibility screening against free-text records
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/2.svg" width="100%" alt="Clinical-trial eligibility screening against free-text records. The agent reads: Patient records, Trial criteria, Medical terminology. It works through: Split the criteria, Check each patient, Cite the evidence, Rank candidates. Coordinator and investigator: confirm eligibility.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a sponsor, CRO or academic medical centre. Systems: EHR, CTMS, ClinicalTrials.gov protocol criteria. Regulated by ICH E6 GCP, IRB/consent, HIPAA. Human gate: coordinator and PI confirm eligibility before any outreach.
 - **Problem and today's workflow:** Coordinators read charts against long inclusion/exclusion lists to find candidates; slow recruitment delays trials.
@@ -39,6 +66,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 3. Regulatory submission (eCTD) assembly and consistency check
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/3.svg" width="100%" alt="Regulatory submission (eCTD) assembly and consistency check. The agent reads: Study reports, Quality documents, Agency questions. It works through: Compare the claims, Flag inconsistencies, Validate the files, Draft responses. Regulatory lead: approves the submission.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a regulatory affairs department. Systems: RIM, document management (Veeva Vault), eCTD publishing tool, CSR/CMC source documents. Regulated by ICH M4, FDA eCTD requirements, PDUFA. Human gate: regulatory lead approves content and the publishing sign-off.
 - **Problem and today's workflow:** Teams cross-check module 2 summaries against modules 3-5, verify numbers, hyperlinks and cross-references, and prepare responses to agency questions.
@@ -49,6 +81,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Verified, repos checked partly (stars/description only for pilot1)
 
 ### 4. Clinical trial site feasibility and selection
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/4.svg" width="100%" alt="Clinical trial site feasibility and selection. The agent reads: Trial registry, Site track record, Site questionnaires. It works through: List candidate sites, Extract the answers, Check competing trials, Propose a ranking. Clinical operations lead: approves the site list.">
+</p>
+
 - **Tier:** B (scoring is analytic; agent gathers and reconciles evidence). Enterprise: needs figure
 - **Enterprise check:** Buyer is a sponsor or CRO. Systems: CTMS, site performance history, ClinicalTrials.gov, investigator databases, feasibility questionnaires. Regulated by ICH E6 GCP site-qualification expectations; audit trail of selection rationale. Human gate: clinical operations lead approves the site list.
 - **Problem and today's workflow:** Feasibility managers send questionnaires, collect answers by email, compare with past performance, and compile a ranked list.
@@ -59,6 +96,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 5. GxP deviation investigation and CAPA drafting
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/5.svg" width="100%" alt="GxP deviation investigation and CAPA drafting. The agent reads: Batch records, Lab results, Past deviations. It works through: Build the timeline, Find precedents, Suggest root causes, Draft the CAPA. Quality assurance: approves cause and closure.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a manufacturer's quality unit. Systems: QMS, batch records (MES), LIMS, equipment logs, SOPs. Regulated by 21 CFR 211.192 and 211.100, EU GMP, Part 11. Human gate: QA approves root cause, impact assessment and CAPA closure.
 - **Problem and today's workflow:** QA investigators collect batch, equipment and training records, find similar past deviations, run root-cause analysis and write reports within site timelines.
@@ -69,6 +111,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Safety literature surveillance
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/6.svg" width="100%" alt="Safety literature surveillance. The agent reads: Journal articles, Safety database, Case criteria. It works through: Screen the articles, Extract case data, Remove duplicates, Record the reason. Safety scientist: confirms every case.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a marketing authorisation holder. Systems: PubMed/Embase, safety database, literature tracking tool. Regulated by GVP Module VI (literature screening) and ICH E2D. Human gate: PV scientist confirms every potential ICSR and its validity.
 - **Problem and today's workflow:** Scientists run saved searches weekly, read abstracts and full texts, identify case reports, and log screening decisions for audit.
@@ -79,6 +126,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 7. Clinical protocol authoring and amendment impact analysis
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/7.svg" width="100%" alt="Clinical protocol authoring and amendment impact analysis. The agent reads: Trial protocol, Data build specs, Consent forms. It works through: Compare versions, List affected files, Draft the redlines. Medical monitor: approves with regulatory.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a sponsor. Systems: protocol repository, CTMS, EDC build specs, informed consent forms, registry entries. Regulated by ICH E6/E8, 21 CFR 312.30, EU CTR. Human gate: medical monitor and regulatory sign-off.
 - **Problem and today's workflow:** A protocol change must be traced to the schedule of assessments, ICF, EDC forms, site contracts and registry records, mostly manually.
@@ -89,6 +141,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 8. Clinical data review and query management
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/8.svg" width="100%" alt="Clinical data review and query management. The agent reads: Trial data, Lab feeds, Trial protocol. It works through: Detect inconsistencies, Cite protocol rules, Draft site queries, Track the answers. Data manager: approves queries and data lock.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a sponsor or CRO data management group. Systems: EDC, data listings, lab feeds, medical coding. Regulated by ICH E6, 21 CFR Part 11, CDISC SDTM. Human gate: data manager approves query issuance and data lock.
 - **Problem and today's workflow:** Data managers run edit checks, review listings, and write queries to sites that must be tracked to closure.
@@ -99,6 +156,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 9. Promotional material medical-legal-regulatory (MLR) review
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/9.svg" width="100%" alt="Promotional material medical-legal-regulatory (MLR) review. The agent reads: Promotional drafts, Approved label, Reference library. It works through: Match claims to proof, Flag off-label claims, Check fair balance, Propose edits. Medical and legal reviewers: decide on every claim.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a commercial / medical affairs department. Systems: promo review system (Veeva PromoMats), approved label, reference library. Regulated by FDA 21 CFR 202.1, OPDP Form 2253 submission, PhRMA code. Human gate: medical, legal and regulatory reviewers approve.
 - **Problem and today's workflow:** Reviewers check every claim against the label and cited references, then annotate rounds of comments.
@@ -109,6 +171,11 @@ Verification note (2026-11-06): only the figures tagged below were checked again
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 10. Global regulatory change control and label variation tracking
+
+<p align="center">
+  <img src="../images/use-cases/pharma-biotech/10.svg" width="100%" alt="Global regulatory change control and label variation tracking. The agent reads: Product registrations, Change records, Country rules. It works through: Classify per market, List the filings, Draft the filing plan. Regulatory affairs: approves the strategy.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a regulatory/CMC group. Systems: RIM registrations, change control in QMS, country requirement databases. Regulated by EU variation regulation 1234/2008, FDA CBE/PAS rules, ICH Q12. Human gate: regulatory affairs approves strategy and filings.
 - **Problem and today's workflow:** Each manufacturing or label change must be assessed per country, classified, and tracked to approval and implementation across markets.

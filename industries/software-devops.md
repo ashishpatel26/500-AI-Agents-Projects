@@ -1,10 +1,25 @@
 # Software Development & DevOps
 
+<!-- icon: devops -->
+
 <p align="center">
-  <img src="../images/industries/devops.svg" width="160" alt="Software Development &amp; DevOps, animated icon">
+  <img src="../images/use-cases/software-devops/banner.svg" width="100%" alt="Software Development &amp; DevOps: 8 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Legacy COBOL/mainframe migration](#1-legacy-cobolmainframe-migration) | Engineering lead |
+| [2. Incident root-cause analysis and postmortem drafting](#2-incident-root-cause-analysis-and-postmortem-drafting) | On-call engineer |
+| [3. Vulnerable-dependency / CVE remediation pull requests across a repo estate](#3-vulnerable-dependency--cve-remediation-pull-requests-across-a-repo-estate) | Maintainer |
+| [4. Cloud cost (FinOps) anomaly investigation and rightsizing](#4-cloud-cost-finops-anomaly-investigation-and-rightsizing) | Service owner |
+| [5. Language and framework upgrade migration (e.g. Java 8 to 17)](#5-language-and-framework-upgrade-migration-eg-java-8-to-17) | Code owner |
+| [6. Change-request risk review and audit evidence assembly](#6-change-request-risk-review-and-audit-evidence-assembly) | Change advisory board |
+| [7. Static-analysis (SAST) finding auto-remediation](#7-static-analysis-sast-finding-auto-remediation) | Developer |
+| [8. Policy-aware pull-request review at scale](#8-policy-aware-pull-request-review-at-scale) | Code owner |
 
 ## Overview
 Large engineering organisations spend effort on keeping a huge estate current (dependencies, language versions, legacy code), keeping production up (incidents, CI health), and proving control (change approval, code review). Manual work concentrates in repetitive, multi-repo changes and in evidence gathering across CI/CD, ITSM and observability tools. In all ten cases an engineer or change board approves merges, deploys or deletions.
@@ -19,6 +34,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 ## Use cases
 
 ### 1. Legacy COBOL/mainframe migration
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/1.svg" width="100%" alt="Legacy COBOL/mainframe migration. The agent reads: COBOL source, Job and data maps, Legacy test output. It works through: Map dependencies, Extract business rules, Generate new code, Test against legacy. Engineering lead: signs that behaviour matches.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: banks, insurers, governments. Systems: mainframe (CICS, Db2, JCL), source control, test environments. Regulation: change control and model-risk expectations; payment correctness. Human: engineers sign behavioural equivalence.
 - **Problem and today's workflow:** Scarce engineers reverse-engineer undocumented logic, rewrite it and prove equivalence by manual comparison.
@@ -29,6 +49,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Incident root-cause analysis and postmortem drafting
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/2.svg" width="100%" alt="Incident root-cause analysis and postmortem drafting. The agent reads: Logs and metrics, Deploy history, Runbooks. It works through: Form a hypothesis, Test it read-only, Propose a fix, Draft the postmortem. On-call engineer: approves any action.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: SRE/platform org. Systems: observability, deploy history (CI/CD), PagerDuty, runbooks, ITSM. Regulation: DORA major-incident records, SLA credits, audit trail. Human: on-call approves any rollback or remediation.
 - **Problem and today's workflow:** On-call engineers correlate metrics, logs, traces and recent deploys, then spend hours reconstructing a timeline.
@@ -39,6 +64,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Vulnerable-dependency / CVE remediation pull requests across a repo estate
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/3.svg" width="100%" alt="Vulnerable-dependency / CVE remediation pull requests across a repo estate. The agent reads: Vulnerability alerts, Changelogs, Source code. It works through: Choose a safe version, Patch the code, Run the tests, Open a pull request. Maintainer: merges; there is no auto-merge.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: engineering and AppSec. Systems: GitHub/GitLab, Dependabot/Renovate, SCA scanner, CI, artifact registry. Regulation: PCI DSS 6.3.3, CRA, customer SLAs. Human: maintainers review and merge.
 - **Problem and today's workflow:** Teams get thousands of alerts; someone picks safe versions, fixes breaking API changes and runs tests.
@@ -49,6 +79,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Cloud cost (FinOps) anomaly investigation and rightsizing
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/4.svg" width="100%" alt="Cloud cost (FinOps) anomaly investigation and rightsizing. The agent reads: Cloud billing, Usage metrics, Terraform code. It works through: Join cost and usage, Find the anomaly, Propose changes, Open tickets. Service owner: approves the change.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: FinOps/platform. Systems: cloud billing (CUR), tagging, monitoring, Terraform, CMDB. Regulation: financial controls, commitment approvals. Human: owner approves deletion or rightsizing.
 - **Problem and today's workflow:** Engineers trace spikes to teams and judge whether resources are safe to remove.
@@ -59,6 +94,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. Language and framework upgrade migration (e.g. Java 8 to 17)
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/5.svg" width="100%" alt="Language and framework upgrade migration (e.g. Java 8 to 17). The agent reads: Build files, Source code, Migration recipes. It works through: Analyse the build, Apply set recipes, Fix what still fails, Run the tests. Code owner: approves each pull request.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: large engineering orgs. Systems: VCS, build tools (Maven/Gradle), CI, dependency registry. Regulation: end-of-support risk for security patches; change records. Human: team reviews and approves each PR.
 - **Problem and today's workflow:** Teams upgrade each service by hand: build fixes, API replacements, dependency bumps.
@@ -69,6 +109,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos not checked
 
 ### 6. Change-request risk review and audit evidence assembly
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/6.svg" width="100%" alt="Change-request risk review and audit evidence assembly. The agent reads: Change requests, Test results, Deploy data. It works through: Pull the evidence, Check duty separation, Score the risk, Recommend a decision. Change advisory board: decides.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: IT change management in regulated firms. Systems: ServiceNow change, CI/CD, VCS, test results, CMDB. Regulation: SOX ITGC, PCI DSS 6.5, DORA change management. Human: CAB approves.
 - **Problem and today's workflow:** Change managers manually link tickets to PRs, test evidence and approvals, and judge risk.
@@ -79,6 +124,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 7. Static-analysis (SAST) finding auto-remediation
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/7.svg" width="100%" alt="Static-analysis (SAST) finding auto-remediation. The agent reads: Scanner alerts, Source code, Test suite. It works through: Locate the code, Patch it, Rerun scan and tests, Open a pull request. Developer: approves the fix.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: AppSec plus engineering. Systems: CodeQL/SonarQube, VCS, CI, ticketing. Regulation: PCI DSS 6.2, secure-SDLC attestations. Human: developer approves fix PR.
 - **Problem and today's workflow:** Developers triage scanner alerts and hand-fix common vulnerability classes.
@@ -89,6 +139,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos not checked
 
 ### 8. Policy-aware pull-request review at scale
+
+<p align="center">
+  <img src="../images/use-cases/software-devops/8.svg" width="100%" alt="Policy-aware pull-request review at scale. The agent reads: Pull requests, Coding policies, Linked tickets. It works through: Review the diff, Check licences, Leave comments, Route to code owners. Code owner: approves the pull request.">
+</p>
+
 - **Tier:** B | Enterprise: needs figure
 - **Enterprise check:** Buyer: engineering governance. Systems: VCS, CI, policy-as-code, ticketing. Regulation: PCI DSS 6.2.3 and SOX four-eyes review. Human: human reviewer remains required approver.
 - **Problem and today's workflow:** Reviewers check style, security, licensing and ticket linkage manually; queues delay delivery.

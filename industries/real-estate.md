@@ -1,10 +1,27 @@
 # Real Estate
 
+<!-- icon: real-estate -->
+
 <p align="center">
-  <img src="../images/industries/real-estate.svg" width="160" alt="Real Estate, animated icon">
+  <img src="../images/use-cases/real-estate/banner.svg" width="100%" alt="Real Estate: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Commercial lease abstraction and lease-accounting data](#1-commercial-lease-abstraction-and-lease-accounting-data) | Lease accountant |
+| [2. Closing wire-fraud and payoff verification](#2-closing-wire-fraud-and-payoff-verification) | Escrow officer |
+| [3. Municipal building-permit plan review](#3-municipal-building-permit-plan-review) | Licensed plan reviewer |
+| [4. Tenant screening accuracy and FCRA dispute handling](#4-tenant-screening-accuracy-and-fcra-dispute-handling) | Investigator |
+| [5. Mortgage loan file assembly and condition clearing](#5-mortgage-loan-file-assembly-and-condition-clearing) | Underwriter |
+| [6. Title examination and curative-item tracking](#6-title-examination-and-curative-item-tracking) | Title examiner |
+| [7. Fair-housing compliance review of listings and ad campaigns](#7-fair-housing-compliance-review-of-listings-and-ad-campaigns) | Compliance officer |
+| [8. Appraisal review and reconsideration-of-value handling](#8-appraisal-review-and-reconsideration-of-value-handling) | Staff appraiser |
+| [9. CRE rent-roll and T-12 underwriting plus covenant monitoring](#9-cre-rent-roll-and-t-12-underwriting-plus-covenant-monitoring) | Credit officer |
+| [10. Construction-loan draw package review](#10-construction-loan-draw-package-review) | Draw administrator |
 
 ## Overview
 Real estate work is document-heavy and transaction-driven: leases, title chains, loan files, appraisals, plan sets and draw packages are read, cross-checked and re-keyed by people before money moves or a filing is accepted. Manual effort concentrates at the handoffs between systems (lease admin to ERP, title plant to underwriter, LOS to investor, plan portal to code library). Errors are costly because they become financial-reporting misstatements, defective loans, fair-housing liability, or stolen closing funds.
@@ -17,6 +34,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 ## Use cases
 
 ### 1. Commercial lease abstraction and lease-accounting data
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/1.svg" width="100%" alt="Commercial lease abstraction and lease-accounting data. The agent reads: Lease PDFs, Amendments, Payment ledger. It works through: Order amendments, Extract key fields, Reconcile the ledger, Flag conflicts. Lease accountant: approves before posting.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a REIT, corporate real-estate or property manager; systems are lease admin/ERP and document repositories; IFRS 16/ASC 842 audit trail; lease accountant approves abstract before posting.
 - **Problem and today's workflow:** Lease administrators read the base lease plus every amendment to extract rent steps, options, CAM caps and critical dates, then key them into the lease system. Accountants re-check against payment history for the lease liability schedule.
@@ -27,6 +49,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 2. Closing wire-fraud and payoff verification
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/2.svg" width="100%" alt="Closing wire-fraud and payoff verification. The agent reads: Payoff letters, Email headers, Past wire details. It works through: Check the sender, Compare instructions, Score the change, Require a callback. Escrow officer: releases funds; the agent never does.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a title/escrow company or settlement attorney; systems are title production software, bank portal, email; GLBA and funds-transfer liability; escrow officer releases the wire.
 - **Problem and today's workflow:** Escrow officers verify wiring instructions and lender payoff letters, which fraudsters spoof via email, using callbacks and spot checks.
@@ -37,6 +64,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 3. Municipal building-permit plan review
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/3.svg" width="100%" alt="Municipal building-permit plan review. The agent reads: Plan drawings, Adopted building code, Zoning maps. It works through: Extract dimensions, Test against code, Cite the sections, Draft comments. Licensed plan reviewer: approves every correction.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a city building department; systems are the permit portal and code library; public-record and life-safety obligations; licensed plan reviewer signs off.
 - **Problem and today's workflow:** Reviewers check drawings against zoning and building codes over multiple correction rounds; applicants resubmit.
@@ -47,6 +79,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Tenant screening accuracy and FCRA dispute handling
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/4.svg" width="100%" alt="Tenant screening accuracy and FCRA dispute handling. The agent reads: Court records, Credit data, Tenant disputes. It works through: Re-check the match, Verify court records, Draft the response, Track the deadline. Investigator: signs the corrections.">
+</p>
+
 - **Tier:** B. Enterprise: pass
 - **Enterprise check:** Buyer is a screening agency or property manager; systems are court-record feeds, credit bureaus, property management software; FCRA and Fair Housing Act; human decides adverse action.
 - **Problem and today's workflow:** Analysts match applicants to eviction/criminal records and investigate disputes within statutory time limits.
@@ -57,6 +94,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 5. Mortgage loan file assembly and condition clearing
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/5.svg" width="100%" alt="Mortgage loan file assembly and condition clearing. The agent reads: Borrower documents, Loan conditions, Agency guidelines. It works through: Classify documents, Map to conditions, Cross-check figures, Draft requests. Underwriter: clears conditions and decides.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a lender or mortgage servicer; systems are the LOS, income/asset verification services, appraisal portal; ECOA, TRID, GLBA, repurchase risk; underwriter decides.
 - **Problem and today's workflow:** Processors collect income, asset and appraisal documents, reconcile discrepancies and clear underwriting conditions against agency guidelines.
@@ -67,6 +109,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 6. Title examination and curative-item tracking
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/6.svg" width="100%" alt="Title examination and curative-item tracking. The agent reads: County records, Legal descriptions, Liens and judgments. It works through: Build the title chain, Flag gaps and liens, Draft cure letters, Track the cures. Title examiner: approves the exceptions.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a title insurer or agency; systems are title plant, county recorder images, title production software; state insurance regulation and ALTA Best Practices; licensed examiner/underwriter signs the commitment.
 - **Problem and today's workflow:** Examiners trace the chain of title through recorded deeds, mortgages, liens and judgments, list exceptions, then chase curative documents.
@@ -77,6 +124,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Verified, repos checked yes (search only)
 
 ### 7. Fair-housing compliance review of listings and ad campaigns
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/7.svg" width="100%" alt="Fair-housing compliance review of listings and ad campaigns. The agent reads: Property listings, Ad images and text, Targeting settings. It works through: Check the phrases, Audit the targeting, Suggest rewrites, Log decisions. Compliance officer: approves publish or edit.">
+</p>
+
 - **Tier:** B. Enterprise: pass
 - **Enterprise check:** Buyer is a brokerage, portal or property manager; systems are MLS, CRM, ad platforms; Fair Housing Act (1968), HUD guidance; compliance officer approves.
 - **Problem and today's workflow:** Compliance staff manually spot-check listing text, targeting settings and photos for discriminatory content or steering.
@@ -87,6 +139,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 8. Appraisal review and reconsideration-of-value handling
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/8.svg" width="100%" alt="Appraisal review and reconsideration-of-value handling. The agent reads: Appraisal reports, Comparable sales, Value disputes. It works through: Parse the report, Find comparables, Recompute adjustments, Draft the letter. Staff appraiser: approves the review.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer is a lender or appraisal management company; systems are LOS, UCDP/EAD submission, AMC platform; ECOA/Fair Housing, FHFA ROV policies (2024); review appraiser decides.
 - **Problem and today's workflow:** Reviewers check appraisal reports for comparable selection, UAD errors and prohibited language and handle borrower ROV requests.
@@ -97,6 +154,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 9. CRE rent-roll and T-12 underwriting plus covenant monitoring
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/9.svg" width="100%" alt="CRE rent-roll and T-12 underwriting plus covenant monitoring. The agent reads: Rent rolls, Income statements, Loan covenants. It works through: Normalize the data, Reconcile leases, Calculate covenants, Flag risks. Credit officer: signs the risk rating.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a CRE lender, special servicer or fund; systems are servicer platforms, property accounting, loan data tapes; SEC ABS reporting/CREFC IRP standards; credit officer approves.
 - **Problem and today's workflow:** Analysts normalize borrower rent rolls and operating statements, tie them to leases, and flag DSCR and occupancy covenant breaches.
@@ -107,6 +169,11 @@ Real estate work is document-heavy and transaction-driven: leases, title chains,
 - **Verification:** 2026-11-06, Corrected, repos checked yes (search only)
 
 ### 10. Construction-loan draw package review
+
+<p align="center">
+  <img src="../images/use-cases/real-estate/10.svg" width="100%" alt="Construction-loan draw package review. The agent reads: Draw requests, Lien waivers, Site photos. It works through: Match the waivers, Check prior draws, Compare the photos. Draw administrator: approves the payment.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a construction lender or title/draw administrator; systems are loan servicing, inspection reports, lien-waiver trackers; state lien law and bank regulatory exam; loan administrator releases funds.
 - **Problem and today's workflow:** Staff match draw requests, invoices, lien waivers and inspector percent-complete reports before each disbursement.

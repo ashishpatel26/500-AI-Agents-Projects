@@ -1,10 +1,26 @@
 # Capital Markets & Asset Management
 
+<!-- icon: finance -->
+
 <p align="center">
-  <img src="../images/industries/finance.svg" width="160" alt="Capital Markets &amp; Asset Management, animated icon">
+  <img src="../images/use-cases/capital-markets-asset-management/banner.svg" width="100%" alt="Capital Markets &amp; Asset Management: 9 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Trade break and settlement-fail resolution](#1-trade-break-and-settlement-fail-resolution) | Operations manager |
+| [2. Fund NAV reconciliation and pricing-exception review](#2-fund-nav-reconciliation-and-pricing-exception-review) | Fund accountant |
+| [3. Institutional counterparty and fund KYC onboarding](#3-institutional-counterparty-and-fund-kyc-onboarding) | Compliance officer |
+| [4. Fund shareholder-report and prospectus compliance review](#4-fund-shareholder-report-and-prospectus-compliance-review) | Fund counsel |
+| [5. Best-execution review and TCA exception analysis](#5-best-execution-review-and-tca-exception-analysis) | Best-execution committee |
+| [6. Trade and communications surveillance alert review](#6-trade-and-communications-surveillance-alert-review) | Compliance officer |
+| [7. Transaction-reporting break remediation (EMIR REFIT / MiFIR)](#7-transaction-reporting-break-remediation-emir-refit--mifir) | Reporting manager |
+| [8. Collateral and margin dispute resolution (UMR/VM)](#8-collateral-and-margin-dispute-resolution-umrvm) | Collateral manager |
+| [9. Corporate actions event processing and entitlement checks](#9-corporate-actions-event-processing-and-entitlement-checks) | Corporate actions lead |
 
 ## Overview
 Broker-dealers, banks' markets divisions, custodians and asset managers spend effort on post-trade operations (matching, settlement, collateral, corporate actions), fund accounting and NAV control, regulatory reporting and surveillance. Manual work concentrates in exception queues: a trade or position does not agree across two systems or counterparties, and an operations analyst must find out why, contact the counterparty and fix the record before a deadline.
@@ -27,6 +43,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 ## Use cases
 
 ### 1. Trade break and settlement-fail resolution
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/1.svg" width="100%" alt="Trade break and settlement-fail resolution. The agent reads: Trade break feed, Settlement instructions, Custodian records. It works through: Classify the cause, Propose a fix, Draft the message, Track to resolution. Operations manager: approves material amendments.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer: broker-dealer/asset-manager operations. Systems: OMS, DTCC CTM/SWIFT confirmations, custodian instruction feeds, SSI database, internal books. Regulation: SEC T+1 (2024), CSDR penalties in EU, Reg SHO close-out. Human: ops manager approves amendments/cancel-correct and counterparty outreach on material breaks.
 - **Problem and today's workflow:** Analysts compare internal trades to counterparty/custodian data, identify the cause (price, quantity, SSI, allocation, missing instruction), contact counterparties and amend before the settlement cutoff, now one day shorter under T+1.
@@ -37,6 +58,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Fund NAV reconciliation and pricing-exception review
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/2.svg" width="100%" alt="Fund NAV reconciliation and pricing-exception review. The agent reads: Fund positions and cash, Vendor prices, Corporate actions. It works through: Investigate each break, Compare vendor prices, Calculate NAV impact. Fund accountant: approves overrides and signs NAV.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer: fund administrator or asset manager middle office. Systems: fund-accounting platform, custodian positions/cash, pricing vendors (ICE, Bloomberg, Refinitiv class), corporate actions feed, trade blotter. Regulation: Rule 22c-1 (forward pricing), Rule 2a-5 (valuation designee), Board reporting of material pricing errors. Human: fund accountant and valuation committee approve overrides and NAV release.
 - **Problem and today's workflow:** Daily, accountants reconcile positions and cash to custodian, review price tolerance breaches and stale prices, and decide whether an override is needed before striking the NAV.
@@ -47,6 +73,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 3. Institutional counterparty and fund KYC onboarding
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/3.svg" width="100%" alt="Institutional counterparty and fund KYC onboarding. The agent reads: Fund documents, Company registries, Sanctions lists. It works through: Extract key facts, Look up registries, Run the checklist, Draft outreach. Compliance officer: approves the risk rating.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer: prime brokerage, custodian, fund administrator onboarding. Systems: CLM/KYC platform, fund offering documents, registries, GLEIF, sanctions screening, CRM. Regulation: CIP/CDD rules, FATF, FinCEN investment adviser AML rule (as finalised/postponed; check current status - not verified). Human: onboarding/compliance approves risk rating and account opening.
 - **Problem and today's workflow:** Analysts collect constitutional documents, identify the manager, GP, investors and controllers of funds, screen them and resolve missing documents across email chains.
@@ -57,6 +88,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Fund shareholder-report and prospectus compliance review
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/4.svg" width="100%" alt="Fund shareholder-report and prospectus compliance review. The agent reads: Shareholder reports, Fund accounting data, SEC filings. It works through: Compare each number, Flag mismatches, Draft the changes. Fund counsel: approves every change.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer: fund complex legal/compliance and financial reporting. Systems: fund accounting, document composition (EDGARization), EDGAR, Form N-1A/N-CSR/N-PORT preparation, performance data. Regulation: Rule 30e-1 tailored shareholder reports, Form N-1A, Marketing Rule. Human: fund counsel and CCO approve filing.
 - **Problem and today's workflow:** Teams assemble per-share-class reports, check fees, performance and holdings data against source systems and prior filings, and reconcile narrative against disclosures.
@@ -67,6 +103,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 5. Best-execution review and TCA exception analysis
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/5.svg" width="100%" alt="Best-execution review and TCA exception analysis. The agent reads: Order timelines, Venue routing logs, Market data. It works through: Find outlier trades, Rebuild the timeline, Draft the review note. Best-execution committee: approves the conclusions.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer: broker-dealer and buy-side compliance/trading. Systems: OMS/EMS, venue/algo routing logs, market data, TCA. Regulation: FINRA Rule 5310, Reg NMS 605/606, MiFID II RTS 28 and best-execution policy. Human: Best Execution Committee signs reviews.
 - **Problem and today's workflow:** Analysts run periodic execution quality statistics, pick outliers, collect the order context and write the rationale for exceptions.
@@ -77,6 +118,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 6. Trade and communications surveillance alert review
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/6.svg" width="100%" alt="Trade and communications surveillance alert review. The agent reads: Trading alerts, Order-book data, Emails and voice. It works through: Rebuild the order book, Search messages, Build a news timeline. Compliance officer: closes or escalates the alert.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer: markets compliance. Systems: surveillance engine, order/trade data, e-comms and voice archives, HR/watch lists. Regulation: MAR (STORs), FINRA 5210/5270/5320-class rules, Rule 17a-4 retention. Human: compliance officer decides STOR/SAR escalation.
 - **Problem and today's workflow:** Analysts review alerts (spoofing, front-running, wash trades), pull orders, chat and news, and write closure rationale.
@@ -87,6 +133,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 7. Transaction-reporting break remediation (EMIR REFIT / MiFIR)
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/7.svg" width="100%" alt="Transaction-reporting break remediation (EMIR REFIT / MiFIR). The agent reads: Repository rejections, Trade records, Reference data. It works through: Look up the rule, Find the bad field, Prepare resubmission. Reporting manager: approves bulk corrections.">
+</p>
+
 - **Tier:** B. Enterprise: needs figure
 - **Enterprise check:** Buyer: derivatives operations/regulatory reporting. Systems: trade capture, reporting engine, trade repository feeds, reference data (LEI, ISIN/UTI). Regulation: EMIR REFIT (Apr 2024), MiFIR Art. 26; data-quality scrutiny by ESMA/NCAs. Human: reporting manager approves resubmissions and error notifications.
 - **Problem and today's workflow:** Teams reconcile rejects and mismatches from repositories, correct fields (UTI, LEI, valuation) and file correction reports.
@@ -97,6 +148,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 8. Collateral and margin dispute resolution (UMR/VM)
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/8.svg" width="100%" alt="Collateral and margin dispute resolution (UMR/VM). The agent reads: Margin calls, Portfolio data, Collateral agreements. It works through: Reconcile portfolios, Compare valuations, Draft the emails. Collateral manager: approves the agreed amount.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer: collateral management teams. Systems: collateral platform (e.g., AcadiaSoft class), valuation/exposure engines, CSA/ISDA agreements, custodians. Regulation: BCBS-IOSCO uncleared margin rules, EMIR RTS, ISDA CSA terms. Human: collateral manager approves dispute positions and agreed amounts.
 - **Problem and today's workflow:** When margin calls differ from counterparty figures, analysts trace to trade-level valuation, CSA terms (thresholds, eligible collateral) and exchange breaks by email.
@@ -107,6 +163,11 @@ Open-source note: GitHub repository search (stars>=20, not archived, keyword que
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 9. Corporate actions event processing and entitlement checks
+
+<p align="center">
+  <img src="../images/use-cases/capital-markets-asset-management/9.svg" width="100%" alt="Corporate actions event processing and entitlement checks. The agent reads: Vendor event feeds, SWIFT messages, Position records. It works through: Parse the notice, Compare sources, Calculate entitlements. Corporate actions lead: approves elections.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer: custodian/asset-manager ops. Systems: golden-source reference data, corporate-action vendor feeds, SWIFT ISO 15022 messages, position keeping, custodian notifications. Regulation: SEC/market practice standards (SMPG/ISO 20022), client mandate rules. Human: ops approves elections on voluntary events.
 - **Problem and today's workflow:** Staff reconcile conflicting event notices from several sources, determine terms, calculate entitlements and instruct elections before deadlines.

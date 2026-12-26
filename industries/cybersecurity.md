@@ -1,10 +1,27 @@
 # Cybersecurity
 
+<!-- icon: cybersecurity -->
+
 <p align="center">
-  <img src="../images/industries/cybersecurity.svg" width="160" alt="Cybersecurity, animated icon">
+  <img src="../images/use-cases/cybersecurity/banner.svg" width="100%" alt="Cybersecurity: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. SOC alert triage and investigation](#1-soc-alert-triage-and-investigation) | SOC analyst |
+| [2. Edge-device and exploited-CVE patch prioritisation](#2-edge-device-and-exploited-cve-patch-prioritisation) | Change board |
+| [3. Multi-regime regulatory incident reporting (DORA / NIS2 / SEC)](#3-multi-regime-regulatory-incident-reporting-dora--nis2--sec) | Legal counsel |
+| [4. Detection engineering: threat intel to working SIEM rules](#4-detection-engineering-threat-intel-to-working-siem-rules) | Detection engineer |
+| [5. SBOM/VEX exploitability triage](#5-sbomvex-exploitability-triage) | Security engineer |
+| [6. User-reported phishing triage](#6-user-reported-phishing-triage) | Security analyst |
+| [7. Cloud misconfiguration (CSPM) finding remediation](#7-cloud-misconfiguration-cspm-finding-remediation) | Resource owner |
+| [8. Access recertification (user entitlement reviews)](#8-access-recertification-user-entitlement-reviews) | Access reviewer |
+| [9. Threat-intel-driven threat hunting](#9-threat-intel-driven-threat-hunting) | Threat hunter |
+| [10. Customer security questionnaire and due-diligence response](#10-customer-security-questionnaire-and-due-diligence-response) | Answer owner |
 
 ## Overview
 Security operations teams spend effort on alert triage, vulnerability prioritisation, detection upkeep, identity hygiene and regulator/customer-facing evidence. Manual work concentrates where an analyst pivots across five or six consoles per decision and then writes it up. Every case keeps a human approving any containment, patch, filing or access change. Alert content is attacker-controlled, so prompt-injection resistance and least-privilege tool scopes apply to all.
@@ -19,6 +36,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 ## Use cases
 
 ### 1. SOC alert triage and investigation
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/1.svg" width="100%" alt="SOC alert triage and investigation. The agent reads: SIEM alerts, Endpoint telemetry, Identity logs. It works through: Enrich the alert, Correlate the signals, Assign a verdict, Draft case notes. SOC analyst: approves any containment.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: SOC/MSSP. Systems: SIEM, EDR, identity, threat intel, ticketing. Regulation: breach-notification clocks, GDPR on log PII, audit trail. Human: analyst approves containment (isolate host, disable account).
 - **Problem and today's workflow:** Tier-1/2 analysts pivot across consoles to decide true vs false positive, then write the case.
@@ -29,6 +51,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Edge-device and exploited-CVE patch prioritisation
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/2.svg" width="100%" alt="Edge-device and exploited-CVE patch prioritisation. The agent reads: Vulnerability scans, Known-exploited list, Asset inventory. It works through: Join the data, Find the owners, Draft tickets, Track the deadlines. Change board: approves patch windows.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: vulnerability management. Systems: scanners, CMDB, KEV/EPSS, change management. Regulation: PCI DSS 6.3.3, DORA ICT risk, cyber-insurance attestations. Human: change board approves patch windows and exceptions.
 - **Problem and today's workflow:** Analysts reconcile scanner output with KEV, asset criticality and owners, then chase tickets and exceptions.
@@ -39,6 +66,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Multi-regime regulatory incident reporting (DORA / NIS2 / SEC)
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/3.svg" width="100%" alt="Multi-regime regulatory incident reporting (DORA / NIS2 / SEC). The agent reads: Incident timeline, Asset inventory, Regulator templates. It works through: Pull the facts, Classify per regime, Fill the templates, Track deadlines. Legal counsel: approves and files every report.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: CISO plus legal. Systems: IR case timeline, CMDB, GRC, regulator portals. Regulation: DORA (4h after classification / 24h after awareness, 72h, one month), NIS2 Art. 23 (24h/72h/one month), SEC 8-K Item 1.05 (four business days after materiality). Human: lawyers sign every filing; materiality is a legal judgement.
 - **Problem and today's workflow:** Staff classify severity and hand-draft staged notices to several regulators while facts change.
@@ -49,6 +81,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, search done yes
 
 ### 4. Detection engineering: threat intel to working SIEM rules
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/4.svg" width="100%" alt="Detection engineering: threat intel to working SIEM rules. The agent reads: Threat reports, Sigma rules, Sample logs. It works through: Extract behaviours, Draft the rule, Test on sample logs, Open a pull request. Detection engineer: approves the merge.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: detection engineering. Systems: SIEM, Sigma repo, CTI platform, log pipeline, git. Regulation: PCI DSS 10, NIST CSF DE. Human: engineer reviews before deploy.
 - **Problem and today's workflow:** Engineers read reports, map to ATT&CK, write and translate rules, test, and repair rules that silently stop firing.
@@ -59,6 +96,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. SBOM/VEX exploitability triage
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/5.svg" width="100%" alt="SBOM/VEX exploitability triage. The agent reads: Software bill of materials, Scanner findings, Source code. It works through: Read call graphs, Test reachability, Check the config, Draft the VEX. Security engineer: signs each &quot;not affected&quot;.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: product security. Systems: SBOM store, scanners, source repos, build system, VEX publisher. Regulation: EU CRA vulnerability handling, US EO 14028 SBOM practice. Human: security engineer signs each "not affected" statement.
 - **Problem and today's workflow:** Teams decide per product whether each dependency CVE is reachable, then write VEX statements.
@@ -69,6 +111,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 6. User-reported phishing triage
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/6.svg" width="100%" alt="User-reported phishing triage. The agent reads: Reported emails, URL sandbox, Click logs. It works through: Parse the email, Check links and files, Find who clicked, Propose a purge. Security analyst: approves tenant-wide actions.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: SOC/awareness team. Systems: report-phish mailbox, email gateway (M365 Defender), URL sandbox, EDR, SIEM, ticketing. Regulation: employee-data privacy, incident records. Human: analyst approves mailbox-wide purge, domain blocks and account resets.
 - **Problem and today's workflow:** Analysts open each reported mail, detonate links, check who clicked, search for the campaign across mailboxes and write the outcome back to the reporter.
@@ -79,6 +126,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, search done yes
 
 ### 7. Cloud misconfiguration (CSPM) finding remediation
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/7.svg" width="100%" alt="Cloud misconfiguration (CSPM) finding remediation. The agent reads: Cloud findings, Infrastructure code, Resource owners. It works through: Cluster by root cause, Map to the repo, Draft the fix, Run policy checks. Resource owner: approves the pull request.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: cloud security. Systems: CSPM, AWS/Azure/GCP, IaC repos, CMDB for owners, ticketing. Regulation: PCI DSS, SOC 2, ISO 27001 control evidence. Human: resource owner approves IaC pull request.
 - **Problem and today's workflow:** Analysts triage thousands of findings, find owners, and write Terraform fixes or chase teams.
@@ -89,6 +141,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Unconfirmed, repos not checked
 
 ### 8. Access recertification (user entitlement reviews)
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/8.svg" width="100%" alt="Access recertification (user entitlement reviews). The agent reads: User entitlements, HR status, App roles. It works through: Flag leavers, Find role conflicts, Summarise for reviewers, Create revoke tickets. Access reviewer: approves before access is revoked.">
+</p>
+
 - **Tier:** B (risk scoring is rules; agent preps evidence and chases reviewers) | Enterprise: pass
 - **Enterprise check:** Buyer: IAM/internal audit. Systems: IGA (SailPoint), Entra ID/Okta, HRIS, ERP and app roles, ticketing. Regulation: SOX 404, PCI DSS 4.0 req 7 periodic review, ISO 27001:2022 A.5.18. Human: application owner certifies or revokes.
 - **Problem and today's workflow:** Reviewers get spreadsheets with thousands of entitlements and rubber-stamp them.
@@ -99,6 +156,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos not checked
 
 ### 9. Threat-intel-driven threat hunting
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/9.svg" width="100%" alt="Threat-intel-driven threat hunting. The agent reads: Threat intelligence, Security data lake, ATT&amp;CK techniques. It works through: Form hypotheses, Run read-only queries, Summarise anomalies. Threat hunter: approves escalation.">
+</p>
+
 - **Tier:** A | Enterprise: needs figure
 - **Enterprise check:** Buyer: threat hunt/CTI team. Systems: SIEM/data lake, EDR telemetry, CTI platform (MISP), ATT&CK. Regulation: log privacy rules, audit trail of searches. Human: hunter approves hypotheses and escalations.
 - **Problem and today's workflow:** Hunters turn a fresh report into hypotheses, write queries, review results and document findings, mostly ad hoc.
@@ -109,6 +171,11 @@ Verification note: GitHub search was rate-limited (HTTP 403) during the run, so 
 - **Verification:** 2026-11-06, Verified, repos not checked
 
 ### 10. Customer security questionnaire and due-diligence response
+
+<p align="center">
+  <img src="../images/use-cases/cybersecurity/10.svg" width="100%" alt="Customer security questionnaire and due-diligence response. The agent reads: Security questionnaire, Approved answers, Control evidence. It works through: Parse the form, Find approved answers, Flag stale controls, Draft responses. Answer owner: approves before release.">
+</p>
+
 - **Tier:** A | Enterprise: pass
 - **Enterprise check:** Buyer: security/GRC at a vendor. Systems: GRC evidence store, policy library, trust center, CRM, past answers. Regulation: contractual representations; false answers create liability. Human: security owner approves answers before release.
 - **Problem and today's workflow:** Sales engineers and security staff answer repeated 100-300 question forms by searching old responses.

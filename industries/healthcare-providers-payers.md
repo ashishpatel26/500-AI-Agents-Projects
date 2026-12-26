@@ -1,10 +1,27 @@
 # Healthcare Providers & Payers
 
+<!-- icon: healthcare -->
+
 <p align="center">
-  <img src="../images/industries/healthcare.svg" width="160" alt="Healthcare Providers &amp; Payers, animated icon">
+  <img src="../images/use-cases/healthcare-providers-payers/banner.svg" width="100%" alt="Healthcare Providers &amp; Payers: 10 AI agent use cases">
 </p>
 
 [← All industries](../README.md#-industry-use-cases)
+
+## Use cases at a glance
+
+| Use case | Who decides |
+| --- | --- |
+| [1. Provider-side prior-authorization packet assembly and submission](#1-provider-side-prior-authorization-packet-assembly-and-submission) | Nurse or clinician |
+| [2. Hospital claim-denial analysis and appeal drafting](#2-hospital-claim-denial-analysis-and-appeal-drafting) | Coder or physician |
+| [3. Discharge medication reconciliation](#3-discharge-medication-reconciliation) | Pharmacist |
+| [4. Payer utilization-management case review assist](#4-payer-utilization-management-case-review-assist) | Licensed clinician |
+| [5. Coding and clinical documentation integrity (CDI) audit](#5-coding-and-clinical-documentation-integrity-cdi-audit) | Certified coder |
+| [6. Provider credentialing and payer enrollment](#6-provider-credentialing-and-payer-enrollment) | Credentialing committee |
+| [7. Provider directory validation](#7-provider-directory-validation) | Data steward |
+| [8. HEDIS / quality measure chart abstraction and gap closure](#8-hedis--quality-measure-chart-abstraction-and-gap-closure) | Chart abstractor |
+| [9. Claims payment integrity and pre-payment review](#9-claims-payment-integrity-and-pre-payment-review) | Clinical auditor |
+| [10. Medicare Advantage appeals and grievances case handling](#10-medicare-advantage-appeals-and-grievances-case-handling) | Medical director |
 
 ## Overview
 Hospitals, physician groups and health plans spend a large share of staff time on administrative work that sits between the clinical record and the payment: prior authorization, coding, claims denials, credentialing, quality reporting and directory upkeep. The work is manual because it needs unstructured clinical text, payer-specific rules and portal or fax submission, and each step has regulatory clocks. Manual effort concentrates in revenue cycle, utilization management and quality/compliance teams. CAQH 2023 Index (opened, PDF): medical-industry administrative spend $82.7B and $16.4B of savings available from full electronic processing [Verified, https://www.caqh.org/hubfs/drupal/2024-01/CAQH_IndexReport_2023_FINAL.pdf].
@@ -19,6 +36,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 ## Use cases
 
 ### 1. Provider-side prior-authorization packet assembly and submission
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/1.svg" width="100%" alt="Provider-side prior-authorization packet assembly and submission. The agent reads: Patient chart, Payer policies, Payer portal. It works through: Check if it is required, Map chart to criteria, Assemble the packet, Track the status. Nurse or clinician: approves before submission.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a health system or physician group. Systems: EHR (FHIR reads), payer portals / X12 278, payer policy documents. Regulated by HIPAA and CMS-0057-F; PHI audit trail. Human gate: nurse or clinician reviews the packet before submission.
 - **Problem and today's workflow:** PA coordinators look up each payer's policy, pull notes, imaging and labs from the chart, fill payer-specific forms or portals, then chase status by phone or fax and handle appeals.
@@ -29,6 +51,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 2. Hospital claim-denial analysis and appeal drafting
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/2.svg" width="100%" alt="Hospital claim-denial analysis and appeal drafting. The agent reads: Denied claims, Patient chart, Payer contracts. It works through: Classify the denial, Decide if appealable, Gather the evidence, Draft the letter. Coder or physician: signs each appeal.">
+</p>
+
 - **Tier:** A. Enterprise: pass
 - **Enterprise check:** Buyer is a hospital revenue-cycle department. Systems: EHR, patient accounting, 835 remittance data, payer contracts and policies. Regulated by HIPAA and False Claims Act exposure; appeal deadlines. Human gate: coder or physician advisor signs each appeal.
 - **Problem and today's workflow:** Staff read denial codes, pull the documentation and contract language, and write appeal letters per claim, tracking deadlines in spreadsheets.
@@ -39,6 +66,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 3. Discharge medication reconciliation
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/3.svg" width="100%" alt="Discharge medication reconciliation. The agent reads: Hospital medication list, Pharmacy fill history, Interaction database. It works through: Normalize the lists, Compare them, Classify differences, Draft the worklist. Pharmacist: resolves every discrepancy.">
+</p>
+
 - **Tier:** B (matching and interaction checks are largely rules; agent gathers and explains). Enterprise: pass
 - **Enterprise check:** Buyer is a hospital pharmacy / quality department. Systems: EHR medication orders, pharmacy fill history (Surescripts), interaction database. Regulated by Joint Commission NPSG.03.06.01 and FDA clinical decision support boundary (not re-checked); audit of discrepancies. Human gate: pharmacist resolves each flagged discrepancy.
 - **Problem and today's workflow:** Pharmacists and nurses compare home meds, inpatient orders, fill history and discharge instructions across screens, often under time pressure.
@@ -49,6 +81,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 4. Payer utilization-management case review assist
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/4.svg" width="100%" alt="Payer utilization-management case review assist. The agent reads: Provider request, Medical policies, Member eligibility. It works through: Extract clinical facts, Match to criteria, Propose or route, Draft the letter. Licensed clinician: makes every denial.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a health plan or UM vendor. Systems: UM platform, claims/eligibility core admin, medical policy library, provider portal. Regulated by CMS-0057-F (72-hour expedited and 7-day standard decisions), state laws, URAC/NCQA UM standards. Human gate: licensed clinician makes every denial; agent only recommends approval or routing.
 - **Problem and today's workflow:** Nurse reviewers read submitted records against InterQual/MCG or plan policy, check eligibility and history, and write determination rationale under SLA clocks.
@@ -59,6 +96,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Verified, repos checked yes
 
 ### 5. Coding and clinical documentation integrity (CDI) audit
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/5.svg" width="100%" alt="Coding and clinical documentation integrity (CDI) audit. The agent reads: Clinical notes, Code sets, Grouper results. It works through: Propose codes, Cite the note, Flag gaps, Draft physician queries. Certified coder: accepts or rejects each code.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is hospital HIM / compliance. Systems: EHR notes, encoder/grouper (3M, Optum), claims scrubber. Regulated by ICD-10 guidelines, CMS DRG payment rules and False Claims Act (upcoding exposure). Human gate: certified coder accepts or rejects each suggestion and physician query.
 - **Problem and today's workflow:** Coders and CDI specialists read entire charts to assign codes, spot missing specificity, and send physician queries; pre-bill audits sample only a fraction of charts.
@@ -69,6 +111,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 6. Provider credentialing and payer enrollment
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/6.svg" width="100%" alt="Provider credentialing and payer enrollment. The agent reads: License boards, Exclusion lists, Provider application. It works through: Verify each element, Flag discrepancies, Assemble the file, Track expirations. Credentialing committee: approves the provider.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a health system medical staff office or health plan credentialing unit. Systems: CAQH ProView, NPPES, state license boards, OIG LEIE exclusion list, NPDB, payer enrollment portals. Regulated by NCQA credentialing standards, Joint Commission medical staff standards, CMS enrollment rules. Human gate: credentialing committee approves.
 - **Problem and today's workflow:** Staff perform primary-source verification of licenses, board certifications, sanctions and work history across dozens of sites, then re-key data into payer enrollment forms.
@@ -79,6 +126,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 7. Provider directory validation
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/7.svg" width="100%" alt="Provider directory validation. The agent reads: Provider records, Claims data, Practice websites. It works through: Score stale entries, Gather evidence, Contact the practice, Propose updates. Data steward: approves record changes.">
+</p>
+
 - **Tier:** B (verification rules; agent runs outreach and reconciliation). Enterprise: needs figure
 - **Enterprise check:** Buyer is a health plan. Systems: provider data management system, claims data, NPPES, practice websites, outreach channels. Regulated by No Surprises Act directory accuracy and 90-day verification rules (not re-checked), state laws, MA network adequacy. Human gate: data steward approves record changes.
 - **Problem and today's workflow:** Plans mail or call providers to confirm addresses, panels and phone numbers and reconcile conflicting sources.
@@ -89,6 +141,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 8. HEDIS / quality measure chart abstraction and gap closure
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/8.svg" width="100%" alt="HEDIS / quality measure chart abstraction and gap closure. The agent reads: Care gap lists, Patient charts, Measure specs. It works through: Find the evidence, Cite the page, Check the spec, Keep an audit trail. Chart abstractor: validates every hit.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is a health plan or provider group. Systems: claims warehouse, EHR/HIE feeds, supplemental data, NCQA-certified measure engine. Regulated by NCQA HEDIS audit (NCQA-certified auditor), CMS Star Ratings. Human gate: abstractor / auditor validates each numerator hit.
 - **Problem and today's workflow:** Nurses retrieve charts from provider offices during the annual hybrid-measure season and abstract results by hand for unresolved care gaps.
@@ -99,6 +156,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Unconfirmed, repos checked yes
 
 ### 9. Claims payment integrity and pre-payment review
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/9.svg" width="100%" alt="Claims payment integrity and pre-payment review. The agent reads: Flagged claims, Medical records, Provider contracts. It works through: Triage the claims, Request the records, Check the rules, Draft the finding. Clinical auditor: approves adjustments.">
+</p>
+
 - **Tier:** B (edits and models detect; agent assembles the review file). Enterprise: needs figure
 - **Enterprise check:** Buyer is a payer's payment integrity unit. Systems: claims adjudication system, code edit engine, medical records, provider contracts. Regulated by CMS NCCI edits, state prompt-pay laws, False Claims Act. Human gate: clinical coder / auditor approves adjustments and recoupments.
 - **Problem and today's workflow:** Auditors review flagged claims, request records, compare to contract and coding rules, and write findings to providers.
@@ -109,6 +171,11 @@ Verification note (2026-11-06): only CMS-0057-F was confirmed against the offici
 - **Verification:** 2026-11-06, Corrected, repos checked yes
 
 ### 10. Medicare Advantage appeals and grievances case handling
+
+<p align="center">
+  <img src="../images/use-cases/healthcare-providers-payers/10.svg" width="100%" alt="Medicare Advantage appeals and grievances case handling. The agent reads: Member appeals, Claims history, Plan policies. It works through: Classify the case, Build the chronology, Check the clocks, Draft the letter. Medical director: decides and signs.">
+</p>
+
 - **Tier:** A. Enterprise: needs figure
 - **Enterprise check:** Buyer is an MA plan. Systems: appeals/grievance case management, claims, UM records, member correspondence. Regulated by 42 CFR Part 422 Subpart M timelines, CMS audit protocols. Human gate: medical director or appeals specialist decides and signs the letter.
 - **Problem and today's workflow:** Appeals staff gather the case file, check timeliness and jurisdiction, re-review against policy, and draft decision letters with required language.
