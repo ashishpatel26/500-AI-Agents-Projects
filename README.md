@@ -118,6 +118,7 @@ Choosing a framework? Here's when to use each:
 | **Lina Egyptian Medical Chatbot** | Healthcare | Egyptian medical assistant chatbot | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/dina-khalid/Lina-Egyptian-Medical-Chatbot) |
 | **NextRole (AI Career Assistant)** | Human Resources | Tailors a resume to a job description and generates interview prep plus a day-of battlecard via a multi-agent system | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/tam159/next-role) |
 | **PII Sanitization Agent** | Privacy/Compliance | Redacts PII (emails, phones, national IDs, bank accounts, API keys) from text before it reaches an LLM; fail-closed, multilingual, on-chain proof via TrustBoost | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/teodorofodocrispin-cmyk/TrustBoost-PII-Sanitizer) |
+| **Ergo** | Software Development | Local-first desktop AI workspace for chat, coding, deep research and browser automation. Run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support. macOS, Apache-2.0. | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/tudor-22/Ergo) |
 
 ---
 
