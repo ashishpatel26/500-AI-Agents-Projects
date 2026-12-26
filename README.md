@@ -2,6 +2,8 @@
 
 <div align="center">
 
+<a href="https://trendshift.io/repositories/14410"><img src="https://trendshift.io/api/badge/trendshift/repositories/14410/daily" width="250" height="55" alt="Trendshift: #1 Repository of the Day"></a>
+
 [![GitHub Stars](https://img.shields.io/github/stars/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=yellow)](https://github.com/ashishpatel26/500-AI-Agents-Projects/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=blue)](https://github.com/ashishpatel26/500-AI-Agents-Projects/network/members)
 [![Contributors](https://img.shields.io/github/contributors/ashishpatel26/500-AI-Agents-Projects?style=for-the-badge&color=green)](https://github.com/ashishpatel26/500-AI-Agents-Projects/graphs/contributors)
@@ -17,7 +19,9 @@
 
 ---
 
-![AI Agent Use Cases](images/AIAgentUseCase.jpg)
+<p align="center">
+  <a href="#-industry-use-cases"><img src="images/ai-agent-use-cases.svg" width="100%" alt="Awesome AI agent use cases: animated poster of 24 industries, from healthcare and finance to DevOps and social media"></a>
+</p>
 
 ## What is this?
 
@@ -57,7 +61,8 @@ python agent.py
 |---|---|
 | Run a working agent right now | [`agents/`](agents/) |
 | Browse by AI framework | [Framework-wise Use Cases](#-browse-by-framework) |
-| Browse by industry | [Industry Use Cases](#-industry-use-cases) |
+| Browse by industry | [Industry Use Cases](#-industry-use-cases): 245 use cases in 25 industries |
+| Find an open-source agent project | [Open-source projects by industry](#-open-source-projects-by-industry) |
 | Understand which framework to use | [Framework Comparison](#-framework-comparison) |
 | Add my own agent | [Contributing](CONTRIBUTION.md) |
 | Learn with a course | [`crewai_mcp_course/`](crewai_mcp_course/) |
@@ -87,37 +92,103 @@ Choosing a framework? Here's when to use each:
 
 ## 🏭 Industry Use Cases
 
-![Industry Mind Map](images/industry_usecase1.png)
+**245 real business problems in 25 industries** where AI agents fit. Click an industry to open its page. Each use case covers today's workflow, the evidence, an agent design and any open-source project we found.
+
+<table align="center">
+  <tr>
+    <td align="center" width="176"><a href="industries/healthcare-providers-payers.md"><img src="images/industries/healthcare.svg" width="110" alt=""><br><b>Healthcare</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/pharma-biotech.md"><img src="images/industries/pharma.svg" width="110" alt=""><br><b>Pharma &amp; Biotech</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/insurance.md"><img src="images/industries/insurance.svg" width="110" alt=""><br><b>Insurance</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/banking-lending.md"><img src="images/industries/banking.svg" width="110" alt=""><br><b>Banking &amp; Lending</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/capital-markets-asset-management.md"><img src="images/industries/finance.svg" width="110" alt=""><br><b>Capital Markets</b><br>9 use cases</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="176"><a href="industries/accounting-tax.md"><img src="images/industries/accounting.svg" width="110" alt=""><br><b>Accounting &amp; Tax</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/legal-compliance.md"><img src="images/industries/legal.svg" width="110" alt=""><br><b>Legal &amp; Compliance</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/government-public-safety.md"><img src="images/industries/government.svg" width="110" alt=""><br><b>Government</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/education-research.md"><img src="images/industries/education.svg" width="110" alt=""><br><b>Education &amp; Research</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/nonprofit.md"><img src="images/industries/nonprofit.svg" width="110" alt=""><br><b>Nonprofit</b><br>10 use cases</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="176"><a href="industries/retail-ecommerce.md"><img src="images/industries/e-commerce.svg" width="110" alt=""><br><b>Retail &amp; E-commerce</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/logistics-supply-chain.md"><img src="images/industries/supply-chain.svg" width="110" alt=""><br><b>Logistics &amp; Supply Chain</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/manufacturing.md"><img src="images/industries/manufacturing.svg" width="110" alt=""><br><b>Manufacturing</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/automotive-aerospace.md"><img src="images/industries/automotive.svg" width="110" alt=""><br><b>Automotive &amp; Aerospace</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/construction-engineering.md"><img src="images/industries/construction.svg" width="110" alt=""><br><b>Construction</b><br>9 use cases</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="176"><a href="industries/real-estate.md"><img src="images/industries/real-estate.svg" width="110" alt=""><br><b>Real Estate</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/hospitality-travel.md"><img src="images/industries/hospitality.svg" width="110" alt=""><br><b>Hospitality &amp; Travel</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/media-entertainment-gaming.md"><img src="images/industries/entertainment.svg" width="110" alt=""><br><b>Media &amp; Gaming</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/agriculture-food.md"><img src="images/industries/agriculture.svg" width="110" alt=""><br><b>Agriculture &amp; Food</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/energy-utilities.md"><img src="images/industries/energy.svg" width="110" alt=""><br><b>Energy &amp; Utilities</b><br>10 use cases</a></td>
+  </tr>
+  <tr>
+    <td align="center" width="176"><a href="industries/oil-gas-mining.md"><img src="images/industries/oil-gas.svg" width="110" alt=""><br><b>Oil, Gas &amp; Mining</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/telecom.md"><img src="images/industries/telecom.svg" width="110" alt=""><br><b>Telecom &amp; Networks</b><br>9 use cases</a></td>
+    <td align="center" width="176"><a href="industries/software-devops.md"><img src="images/industries/devops.svg" width="110" alt=""><br><b>Software &amp; DevOps</b><br>8 use cases</a></td>
+    <td align="center" width="176"><a href="industries/cybersecurity.md"><img src="images/industries/cybersecurity.svg" width="110" alt=""><br><b>Cybersecurity</b><br>10 use cases</a></td>
+    <td align="center" width="176"><a href="industries/hr-workforce.md"><img src="images/industries/human-resources.svg" width="110" alt=""><br><b>HR &amp; Workforce</b><br>10 use cases</a></td>
+  </tr>
+</table>
+
+Every use case says whether its figures are verified. Where we could not confirm a number, we removed it and marked the entry "Unconfirmed". See [everything on one page](INDUSTRY_USECASES.md).
+
+<p align="center">
+  <img src="images/industry-mind-map.svg" width="100%" alt="Animated mind map: what AI agents do in each of 24 industries, with an example project">
+</p>
+
+### 🧩 Open-source projects by industry
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|
-| **HIA (Health Insights Agent)** | Healthcare | Analyses medical reports and provides health insights | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/harshhh28/hia) |
-| **AI Health Assistant** | Healthcare | Diagnoses and monitors diseases using patient data | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ahmadvh/AI-Agents-for-Medical-Diagnostics) |
-| **Automated Trading Bot** | Finance | Automates stock trading with real-time market analysis | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/MingyuJ666/Stockagent) |
-| **Agent Wallet SDK** | Finance | Non-custodial smart contract wallet SDK for AI agents with enforced spend limits | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/up2itnow0822/agent-wallet-sdk) |
-| **Virtual AI Tutor** | Education | Provides personalized education tailored to users | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/hqanhh/EduGPT) |
-| **24/7 AI Chatbot** | Customer Service | Handles customer queries around the clock | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/NirDiamant/GenAI_Agents/blob/main/all_agents_tutorials/customer_support_agent_langgraph.ipynb) |
-| **Product Recommendation Agent** | Retail | Suggests products based on user preferences and history | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/microsoft/RecAI) |
-| **Self-Driving Delivery Agent** | Transportation | Optimizes routes and autonomously delivers packages | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/sled-group/driVLMe) |
-| **Factory Process Monitoring Agent** | Manufacturing | Monitors production lines and ensures quality control | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/yuchenxia/llm4ias) |
-| **Property Pricing Agent** | Real Estate | Analyzes market trends to determine property prices | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/AleksNeStu/ai-real-estate-assistant) |
-| **Smart Farming Assistant** | Agriculture | Provides insights on crop health and yield predictions | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/mohammed97ashraf/LLM_Agri_Bot) |
-| **Energy Demand Forecasting Agent** | Energy | Predicts energy usage to optimize grid management | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/yecchen/MIRAI) |
-| **Content Personalization Agent** | Entertainment | Recommends personalized media based on preferences | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/crosleythomas/MirrorGPT) |
-| **Legal Document Review Assistant** | Legal | Automates document review and highlights key clauses | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/firica/legalai) |
-| **Recruitment Recommendation Agent** | Human Resources | Suggests best-fit candidates for job openings | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/sentient-engineering/jobber) |
-| **Virtual Travel Assistant** | Hospitality | Plans travel itineraries based on preferences | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/nirbar1985/ai-travel-agent) |
-| **AI Game Companion Agent** | Gaming | Enhances player experience with real-time assistance | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/onjas-buidl/LLM-agent-game) |
-| **Real-Time Threat Detection Agent** | Cybersecurity | Identifies potential threats and mitigates attacks | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/NVISOsecurity/cyber-security-llm-agents) |
-| **E-commerce Personal Shopper Agent** | E-commerce | Helps customers find products they'll love | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Hoanganhvu123/ShoppingGPT) |
-| **Logistics Optimization Agent** | Supply Chain | Plans efficient delivery routes and manages inventory | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/microsoft/OptiGuide) |
-| **Vibe Hacking Agent** | Cybersecurity | Autonomous Multi-Agent Based Red Team Testing Service | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/PurpleAILAB/Decepticon) |
-| **Agent Memory Guard** | Cybersecurity | Detects and blocks memory poisoning attacks (OWASP ASI06) in AI agent memory stores | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/OWASP/www-project-agent-memory-guard) |
-| **Citadel** | Software Development | Orchestrates Claude Code agent fleets with lifecycle hooks, skills, campaign management, and postmortem-driven architecture | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/SethGammon/Citadel) |
-| **MediSuite-AI-Agent** | Health Insurance | Automates hospital / insurance claiming workflow | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ahmedmansour5/MediSuite-Ai-Agent) |
-| **Lina Egyptian Medical Chatbot** | Healthcare | Egyptian medical assistant chatbot | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/dina-khalid/Lina-Egyptian-Medical-Chatbot) |
-| **NextRole (AI Career Assistant)** | Human Resources | Tailors a resume to a job description and generates interview prep plus a day-of battlecard via a multi-agent system | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/tam159/next-role) |
-| **PII Sanitization Agent** | Privacy/Compliance | Redacts PII (emails, phones, national IDs, bank accounts, API keys) from text before it reaches an LLM; fail-closed, multilingual, on-chain proof via TrustBoost | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/teodorofodocrispin-cmyk/TrustBoost-PII-Sanitizer) |
+| **HIA (Health Insights Agent)** | <img src="images/industries/healthcare.svg" width="40" alt=""><br>Healthcare | Analyses medical reports and provides health insights | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/harshhh28/hia) |
+| **AI Health Assistant** | <img src="images/industries/healthcare.svg" width="40" alt=""><br>Healthcare | Diagnoses and monitors diseases using patient data | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ahmadvh/AI-Agents-for-Medical-Diagnostics) |
+| **MediSuite-AI-Agent** | <img src="images/industries/healthcare.svg" width="40" alt=""><br>Health Insurance | Automates hospital / insurance claiming workflow | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ahmedmansour5/MediSuite-Ai-Agent) |
+| **Lina Egyptian Medical Chatbot** | <img src="images/industries/healthcare.svg" width="40" alt=""><br>Healthcare | Egyptian medical assistant chatbot | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/dina-khalid/Lina-Egyptian-Medical-Chatbot) |
+| **MedRAX** | <img src="images/industries/healthcare.svg" width="40" alt=""><br>Healthcare (Radiology) | Medical reasoning agent for chest X-ray interpretation | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/bowang-lab/MedRAX) |
+| **Automated Trading Bot** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Automates stock trading with real-time market analysis | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/MingyuJ666/Stockagent) |
+| **Agent Wallet SDK** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Non-custodial smart contract wallet SDK for AI agents with enforced spend limits | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/up2itnow0822/agent-wallet-sdk) |
+| **TradingAgents** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Analyst, researcher and trader agents debate market views and decide trades | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/TauricResearch/TradingAgents) |
+| **FinRobot** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Agent platform for equity research, financial analysis and report generation | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/AI4Finance-Foundation/FinRobot) |
+| **ValueCell** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Community multi-agent platform for investment research and portfolio tasks | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ValueCell-ai/valuecell) |
+| **AutoHedge** | <img src="images/industries/finance.svg" width="40" alt=""><br>Finance | Swarm of agents that research, size risk and execute trades as an autonomous hedge fund | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/The-Swarm-Corporation/AutoHedge) |
+| **Harvey** | <img src="images/industries/finance.svg" width="40" alt=""><br>Sales | Autonomous sales agent that finds prospects, writes cold emails and runs campaigns | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ethanplusai/harvey) |
+| **Virtual AI Tutor** | <img src="images/industries/education.svg" width="40" alt=""><br>Education | Provides personalized education tailored to users | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/hqanhh/EduGPT) |
+| **Academic Commercialization Agent** | <img src="images/industries/education.svg" width="40" alt=""><br>Technology Transfer | Turns research papers into cited commercialization and tech-transfer assessments | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/shuxiachai/academic-commercialization-agent) |
+| **24/7 AI Chatbot** | <img src="images/industries/customer-service.svg" width="40" alt=""><br>Customer Service | Handles customer queries around the clock | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/NirDiamant/GenAI_Agents/blob/main/all_agents_tutorials/customer_support_agent_langgraph.ipynb) |
+| **Product Recommendation Agent** | <img src="images/industries/retail.svg" width="40" alt=""><br>Retail | Suggests products based on user preferences and history | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/microsoft/RecAI) |
+| **Commerce Agents** | <img src="images/industries/retail.svg" width="40" alt=""><br>Retail | Reference blueprints for shopping and merchant agents built with Claude | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/anthropics/commerce-agents) |
+| **Self-Driving Delivery Agent** | <img src="images/industries/transportation.svg" width="40" alt=""><br>Transportation | Optimizes routes and autonomously delivers packages | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/sled-group/driVLMe) |
+| **Factory Process Monitoring Agent** | <img src="images/industries/manufacturing.svg" width="40" alt=""><br>Manufacturing | Monitors production lines and ensures quality control | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/yuchenxia/llm4ias) |
+| **Property Pricing Agent** | <img src="images/industries/real-estate.svg" width="40" alt=""><br>Real Estate | Analyzes market trends to determine property prices | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/AleksNeStu/ai-real-estate-assistant) |
+| **Smart Farming Assistant** | <img src="images/industries/agriculture.svg" width="40" alt=""><br>Agriculture | Provides insights on crop health and yield predictions | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/mohammed97ashraf/LLM_Agri_Bot) |
+| **Energy Demand Forecasting Agent** | <img src="images/industries/energy.svg" width="40" alt=""><br>Energy | Predicts energy usage to optimize grid management | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/yecchen/MIRAI) |
+| **Content Personalization Agent** | <img src="images/industries/entertainment.svg" width="40" alt=""><br>Entertainment | Recommends personalized media based on preferences | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/crosleythomas/MirrorGPT) |
+| **Legal Document Review Assistant** | <img src="images/industries/legal.svg" width="40" alt=""><br>Legal | Automates document review and highlights key clauses | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/firica/legalai) |
+| **Recruitment Recommendation Agent** | <img src="images/industries/human-resources.svg" width="40" alt=""><br>Human Resources | Suggests best-fit candidates for job openings | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/sentient-engineering/jobber) |
+| **NextRole (AI Career Assistant)** | <img src="images/industries/human-resources.svg" width="40" alt=""><br>Human Resources | Tailors a resume to a job description and generates interview prep plus a day-of battlecard via a multi-agent system | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/tam159/next-role) |
+| **Virtual Travel Assistant** | <img src="images/industries/hospitality.svg" width="40" alt=""><br>Hospitality | Plans travel itineraries based on preferences | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/nirbar1985/ai-travel-agent) |
+| **AI Game Companion Agent** | <img src="images/industries/gaming.svg" width="40" alt=""><br>Gaming | Enhances player experience with real-time assistance | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/onjas-buidl/LLM-agent-game) |
+| **Real-Time Threat Detection Agent** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Cybersecurity | Identifies potential threats and mitigates attacks | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/NVISOsecurity/cyber-security-llm-agents) |
+| **Vibe Hacking Agent** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Cybersecurity | Autonomous Multi-Agent Based Red Team Testing Service | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/PurpleAILAB/Decepticon) |
+| **Agent Memory Guard** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Cybersecurity | Detects and blocks memory poisoning attacks (OWASP ASI06) in AI agent memory stores | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/OWASP/www-project-agent-memory-guard) |
+| **PII Sanitization Agent** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Privacy/Compliance | Redacts PII (emails, phones, national IDs, bank accounts, API keys) from text before it reaches an LLM; fail-closed, multilingual, on-chain proof via TrustBoost | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/teodorofodocrispin-cmyk/TrustBoost-PII-Sanitizer) |
+| **AiSOC** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Cybersecurity | Open-source SOC that fuses alerts and uses LLM agents to triage and investigate against MITRE ATT&CK | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/beenuar/AiSOC) |
+| **Pentest Swarm AI** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Cybersecurity | Swarm of agents covering recon, classification, exploitation and reporting for penetration tests | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Armur-Ai/Pentest-Swarm-AI) |
+| **Geo Sleuth** | <img src="images/industries/cybersecurity.svg" width="40" alt=""><br>Geolocation / OSINT | Finds where a photo was taken using map geometry, elevation skylines and satellite imagery | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Oldcircle/geo-sleuth) |
+| **E-commerce Personal Shopper Agent** | <img src="images/industries/e-commerce.svg" width="40" alt=""><br>E-commerce | Helps customers find products they'll love | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Hoanganhvu123/ShoppingGPT) |
+| **Logistics Optimization Agent** | <img src="images/industries/supply-chain.svg" width="40" alt=""><br>Supply Chain | Plans efficient delivery routes and manages inventory | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/microsoft/OptiGuide) |
+| **Citadel** | <img src="images/industries/software-development.svg" width="40" alt=""><br>Software Development | Orchestrates Claude Code agent fleets with lifecycle hooks, skills, campaign management, and postmortem-driven architecture | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/SethGammon/Citadel) |
+| **Membase** | <img src="images/industries/software-development.svg" width="40" alt=""><br>Software Development | Memory layer for AI agents: one persistent memory shared across Claude, ChatGPT, Cursor and custom agents via MCP or Python/TS SDK | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/unibaseio/membase) |
+| **AI Data Science Team** | <img src="images/industries/data-science.svg" width="40" alt=""><br>Data Science | Agents that clean data, engineer features, build models and produce visualizations | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/business-science/ai-data-science-team) |
+| **DeepAnalyze** | <img src="images/industries/data-science.svg" width="40" alt=""><br>Data Science | Agentic LLM that autonomously analyzes large datasets end to end | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/ruc-datalab/DeepAnalyze) |
+| **TimeCopilot** | <img src="images/industries/data-science.svg" width="40" alt=""><br>Forecasting | Agentic forecasting framework built on LLMs and time-series foundation models | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/TimeCopilot/timecopilot) |
+| **Azure AI Travel Agents** | <img src="images/industries/travel.svg" width="40" alt=""><br>Travel | Enterprise sample of orchestrated MCP agents that plan trips | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Azure-Samples/azure-ai-travel-agents) |
+| **LetsFG** | <img src="images/industries/travel.svg" width="40" alt=""><br>Travel | Agent-native flight and hotel search and booking through MCP, CLI and SDKs | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/LetsFG/LetsFG) |
+| **OpenTakeoff** | <img src="images/industries/construction.svg" width="40" alt=""><br>Construction | PDF takeoff for construction and flooring that an AI agent drives over MCP | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Kentucky-ai/opentakeoff) |
+| **OpenSRE** | <img src="images/industries/devops.svg" width="40" alt=""><br>DevOps | Agent that investigates incidents and improves CI/CD reliability | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/Tracer-Cloud/opensre) |
+| **Social Media Agent** | <img src="images/industries/social-media.svg" width="40" alt=""><br>Social Media | Sources, curates and schedules posts with a human-in-the-loop approval step | [![GitHub](https://img.shields.io/badge/Code-GitHub-black?logo=github)](https://github.com/langchain-ai/social-media-agent) |
 
 ---
 
@@ -229,23 +300,11 @@ Lightweight, fast agent framework. Best for single-agent tools and rapid prototy
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|
-| 🤖 Support Agent | AI Framework Support | Real-time answers, explanations, and code examples for Agno framework | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/agno_support_agent.py) |
-| 🎥 YouTube Agent | Media & Content | Analyzes YouTube videos: summaries, timestamps, themes | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/youtube_agent.py) |
-| 📊 Finance Agent (Thinking) | Finance | Real-time stock insights, analyst recommendations, financial deep-dives | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/thinking_finance_agent.py) |
-| 📚 Study Partner | Education | Finds resources, answers questions, creates study plans | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/study_partner.py) |
-| 🛍️ Shopping Partner Agent | E-commerce | Product recommender based on preferences from Amazon, Flipkart | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/shopping_partner.py) |
-| 🎓 Research Scholar Agent | Education / Research | Advanced academic searches, publication analysis, structured reports | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/research_agent_exa.py) |
-| 🧠 Research Agent | Media & Journalism | Deep investigations, NYT-style reports | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/research_agent.py) |
-| 🍳 Recipe Creator | Food & Culinary | Personalized recipes based on ingredients and preferences | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/recipe_creator.py) |
-| 🧠 Financial Reasoning Agent | Finance | Claude 3.5 Sonnet-based stock analysis with Yahoo Finance data | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/reasoning_finance_agent.py) |
-| 🤖 Readme Generator Agent | Software Dev | Generates high-quality READMEs for GitHub repos | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/readme_generator.py) |
-| 🎬 Movie Recommendation Agent | Entertainment | Personalized movie recommendations using Exa and GPT-4o | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/movie_recommedation.py) |
-| 🔍 Media Trend Analysis Agent | Media & News | Analyzes emerging trends and influencers from digital platforms | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/media_trend_analysis_agent.py) |
-| ⚖️ Legal Document Analysis Agent | Legal Tech | Analyzes legal PDFs and provides insights using vector embeddings | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/legal_consultant.py) |
-| 🤔 DeepKnowledge | Research | Iterative search through knowledge base with deep reasoning | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/deep_knowledge.py) |
-| 📚 Book Recommendation Agent | Publishing & Media | Personalized book suggestions using literary data and reader preferences | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/book_recommendation.py) |
-| 🏠 MCP Airbnb Agent | Hospitality | Search Airbnb listings with MCP and Llama 4 | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/airbnb_mcp.py) |
-| 🤖 Agno Assist Agent | AI Framework | GPT-4o agent for Agno framework Q&A with hybrid search | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/examples/agents/agno_assist.py) |
+| 🎓 Research Scholar Agent | Education / Research | Advanced academic searches, publication analysis, structured reports | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/90_models/groq/research_agent_exa.py) |
+| 🧠 Financial Reasoning Agent | Finance | Claude 3.5 Sonnet-based stock analysis with Yahoo Finance data | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/10_reasoning/agents/finance_agent.py) |
+| 🤔 DeepKnowledge | Research | Iterative search through knowledge base with deep reasoning | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/90_models/groq/deep_knowledge.py) |
+| 🏠 MCP Airbnb Agent | Hospitality | Search Airbnb listings with MCP and Llama 4 | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/91_tools/mcp/airbnb.py) |
+| 🌐 Parallel Search MCP Agent | Research | Web search and page extraction through Parallel MCP; no Parallel API key required (rate limited), model-provider key required | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/agno-agi/agno/blob/main/cookbook/91_tools/mcp/parallel.py) |
 
 ---
 
@@ -255,24 +314,23 @@ State-machine framework for complex, stateful agent workflows and RAG pipelines.
 
 | Use Case | Industry | Description | Code |
 |---|---|---|---|
-| 🤖 Chatbot Simulation Evaluation | AI / QA | Simulate user interactions to evaluate chatbot performance | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/chatbot-simulation-evaluation/agent-simulation-evaluation.ipynb) |
-| 🧠 Information Gathering via Prompting | Research | LangGraph workflow using prompting to gather information | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/chatbots/information-gather-prompting.ipynb) |
-| 🧠 Code Assistant with LangGraph | Software Development | Resilient code assistant with error checking and iterative refinement | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/code_assistant/langgraph_code_assistant.ipynb) |
-| 🧑‍💼 Customer Support Agent | Customer Support | Graph-based agent for handling customer inquiries | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/customer-support/customer-support.ipynb) |
-| 🔁 Extraction with Retries | Data Extraction | Retry mechanisms for robust data extraction | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/extraction/retries.ipynb) |
-| 🧠 Multi-Agent Workflow (Supervisor) | Workflow Orchestration | Supervisor agent orchestrating multiple specialized agents | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/multi_agent/agent_supervisor.ipynb) |
-| 🧠 Hierarchical Agent Teams | Workflow Orchestration | Top-level supervisor delegates to specialized sub-agents | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/multi_agent/hierarchical_agent_teams.ipynb) |
-| 🤝 Multi-Agent Collaboration | Workflow Orchestration | Multiple specialized agents working together on complex tasks | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/multi_agent/multi-agent-collaboration.ipynb) |
-| 🧠 Plan-and-Execute Agent | Workflow Orchestration | Agent generates multi-step plan then executes sequentially | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/plan-and-execute/plan-and-execute.ipynb) |
-| 🧠 SQL Agent | Database Interaction | Agent answers questions about SQL databases | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/sql-agent.ipynb) |
-| 🧠 Reflection Agent | Workflow Orchestration | Agent critiques and revises its own outputs | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/reflection/reflection.ipynb) |
-| 🧠 Reflexion Agent | Workflow Orchestration | Agent reflects on actions for iterative improvement | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/reflexion/reflexion.ipynb) |
-| 🧠 Adaptive RAG | Information Retrieval | Dynamic retrieval adjusting based on query complexity | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_adaptive_rag.ipynb) |
-| 🤖 Agentic RAG | Intelligent Agents | Agent determines best retrieval strategy before generating response | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_agentic_rag.ipynb) |
-| 🧠 Corrective RAG (CRAG) | Information Retrieval | Evaluates and refines retrieved documents before generation | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_crag.ipynb) |
-| 🧠 Self-RAG | Information Retrieval | System reflects on responses and retrieves additional info if needed | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_self_rag.ipynb) |
-| 🧠 Adaptive RAG (Local) | Information Retrieval | Adaptive RAG with local models for offline use | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_adaptive_rag_local.ipynb) |
-| 🧠 Self-RAG (Local) | Information Retrieval | Self-RAG using local models and data sources | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/docs/docs/tutorials/rag/langgraph_self_rag_local.ipynb) |
+| 🤖 Chatbot Simulation Evaluation | AI / QA | Simulate user interactions to evaluate chatbot performance | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/chatbot-simulation-evaluation/agent-simulation-evaluation.ipynb) |
+| 🧠 Information Gathering via Prompting | Research | LangGraph workflow using prompting to gather information | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/chatbots/information-gather-prompting.ipynb) |
+| 🧠 Code Assistant with LangGraph | Software Development | Resilient code assistant with error checking and iterative refinement | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/code_assistant/langgraph_code_assistant.ipynb) |
+| 🧑‍💼 Customer Support Agent | Customer Support | Graph-based agent for handling customer inquiries | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/customer-support/customer-support.ipynb) |
+| 🔁 Extraction with Retries | Data Extraction | Retry mechanisms for robust data extraction | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/extraction/retries.ipynb) |
+| 🧠 Hierarchical Agent Teams | Workflow Orchestration | Top-level supervisor delegates to specialized sub-agents | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/multi_agent/hierarchical_agent_teams.ipynb) |
+| 🤝 Multi-Agent Collaboration | Workflow Orchestration | Multiple specialized agents working together on complex tasks | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/multi_agent/multi-agent-collaboration.ipynb) |
+| 🧠 Plan-and-Execute Agent | Workflow Orchestration | Agent generates multi-step plan then executes sequentially | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/plan-and-execute/plan-and-execute.ipynb) |
+| 🧠 SQL Agent | Database Interaction | Agent answers questions about SQL databases | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/tutorials/sql-agent.ipynb) |
+| 🧠 Reflection Agent | Workflow Orchestration | Agent critiques and revises its own outputs | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/reflection/reflection.ipynb) |
+| 🧠 Reflexion Agent | Workflow Orchestration | Agent reflects on actions for iterative improvement | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/reflexion/reflexion.ipynb) |
+| 🧠 Adaptive RAG | Information Retrieval | Dynamic retrieval adjusting based on query complexity | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_adaptive_rag.ipynb) |
+| 🤖 Agentic RAG | Intelligent Agents | Agent determines best retrieval strategy before generating response | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_agentic_rag.ipynb) |
+| 🧠 Corrective RAG (CRAG) | Information Retrieval | Evaluates and refines retrieved documents before generation | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_crag.ipynb) |
+| 🧠 Self-RAG | Information Retrieval | System reflects on responses and retrieves additional info if needed | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_self_rag.ipynb) |
+| 🧠 Adaptive RAG (Local) | Information Retrieval | Adaptive RAG with local models for offline use | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_adaptive_rag_local.ipynb) |
+| 🧠 Self-RAG (Local) | Information Retrieval | Self-RAG using local models and data sources | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/langchain-ai/langgraph/blob/main/examples/rag/langgraph_self_rag_local.ipynb) |
 
 ---
 
@@ -298,9 +356,9 @@ See [CONTRIBUTION.md](CONTRIBUTION.md) for full requirements (metadata.yaml, req
 
 ## Star History
 
-[![Star History Chart](images/star-history.svg)](https://star-history.com/#ashishpatel26/500-AI-Agents-Projects&Date)
+[![Star History Chart](https://raw.githubusercontent.com/ashishpatel26/500-AI-Agents-Projects/star-chart/star-history.svg)](https://star-history.com/#ashishpatel26/500-AI-Agents-Projects&Date)
 
-<sub>Regenerated weekly from the GitHub API by [`.github/workflows/star-history.yml`](.github/workflows/star-history.yml). Click the chart for the interactive version.</sub>
+<sub>Updates automatically with each new star, using [`.github/workflows/star-history.yml`](.github/workflows/star-history.yml). Click the chart for the interactive version.</sub>
 
 ---
 
