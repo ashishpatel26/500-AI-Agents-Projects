@@ -222,6 +222,7 @@ Role-based multi-agent framework. Great for business automation.
 | 🗂️ Prep for a Meeting | Productivity | Prepares meeting materials and sets agendas | [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/crewAIInc/crewAI-examples/tree/main/crews/prep-for-a-meeting) |
 | 🛠️ Starter Template | Development | Starter template for new CrewAI projects | [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/crewAIInc/crewAI-examples/tree/main/crews/starter_template) |
 | 🔗 CrewAI + LangGraph Integration | AI Integration | Integration between CrewAI and LangGraph | [![GitHub](https://img.shields.io/badge/GitHub-Repository-blue)](https://github.com/crewAIInc/crewAI-examples/tree/main/integrations/CrewAI-LangGraph) |
+| ⚡ Parallel MicroVM Agent Swarm (ChronoVM) | Developer Tools / Research | Zero-dependency CrewAI & Google ADK parallel specialist swarm forked in hardware-isolated Linux microVMs (`11.45 ms` CoW fork, SHA-256 receipts, `--dry-run` & `--live`) | [![Python](https://img.shields.io/static/v1?label=AI+Agent+Code&message=Python&color=%23244cd1)](https://github.com/apenugon/chronovm/blob/main/examples/crewai-google-adk-swarm/swarm_crewai_adk.py) |
 
 ---
 
