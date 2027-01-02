@@ -1,0 +1,2 @@
+# Python 3.9+ standard library only — no third-party dependencies required.
+# This file is kept for uniform `pip install -r requirements.txt` compatibility.
