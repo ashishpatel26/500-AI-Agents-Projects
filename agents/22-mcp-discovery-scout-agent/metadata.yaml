@@ -1,0 +1,11 @@
+title: mcp-discovery-scout-agent
+description: Zero-key Streamable HTTP MCP and ARD 1.0 agent that discovers public tools, searches proof-ranked AI agents, open tenders, and free courses, and builds a portable human-review handoff shortlist
+author: ambayme-a11y
+language: python
+framework: other
+tags: [mcp, a2a, ard, discovery, agent-search, zero-auth]
+industry: general
+difficulty: beginner
+llm: none
+entrypoint: agent.py
+requirements: requirements.txt

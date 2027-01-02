@@ -35,6 +35,7 @@ python agent.py
 | 18 | [Job Application Agent](18-job-application-agent/) | CrewAI | GPT-4o | HR | ⭐⭐ |
 | 19 | [Competitive Analysis Agent](19-competitive-analysis-agent/) | LangGraph | GPT-4o | Business | ⭐⭐⭐ |
 | 20 | [Multi-Agent Debate System](20-multi-agent-debate/) | LangChain | GPT-4o | Research | ⭐⭐⭐ |
+| 22 | [MCP Discovery Scout Agent](22-mcp-discovery-scout-agent/) | Stdlib / MCP | None (zero-key) | General | ⭐ |
 
 ## Adding Your Agent
 
